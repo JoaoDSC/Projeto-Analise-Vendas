@@ -1,0 +1,101 @@
+﻿cliente_id,nome,cidade,idade
+1,Cliente 001,Betim,57
+2,Cliente 002,Sabará,27
+3,Cliente 003,Nova Lima,56
+4,Cliente 004,Ibirité,18
+5,Cliente 005,Ibirité,56
+6,Cliente 006,Ribeirão das Neves,55
+7,Cliente 007,Betim,55
+8,Cliente 008,Nova Lima,49
+9,Cliente 009,Belo Horizonte,40
+10,Cliente 010,Betim,51
+11,Cliente 011,Ibirité,31
+12,Cliente 012,Ribeirão das Neves,55
+13,Cliente 013,Sabará,44
+14,Cliente 014,Sabará,40
+15,Cliente 015,Sabará,42
+16,Cliente 016,Sabará,45
+17,Cliente 017,Ibirité,19
+18,Cliente 018,Betim,24
+19,Cliente 019,Sabará,29
+20,Cliente 020,Ibirité,23
+21,Cliente 021,Ibirité,39
+22,Cliente 022,Contagem,50
+23,Cliente 023,Belo Horizonte,49
+24,Cliente 024,Ribeirão das Neves,40
+25,Cliente 025,Sabará,59
+26,Cliente 026,Nova Lima,45
+27,Cliente 027,Contagem,21
+28,Cliente 028,Sabará,54
+29,Cliente 029,Ibirité,45
+30,Cliente 030,Ibirité,48
+31,Cliente 031,Ibirité,45
+32,Cliente 032,Belo Horizonte,44
+33,Cliente 033,Betim,22
+34,Cliente 034,Ibirité,44
+35,Cliente 035,Ribeirão das Neves,56
+36,Cliente 036,Betim,32
+37,Cliente 037,Ribeirão das Neves,46
+38,Cliente 038,Sabará,19
+39,Cliente 039,Belo Horizonte,34
+40,Cliente 040,Nova Lima,38
+41,Cliente 041,Belo Horizonte,65
+42,Cliente 042,Sabará,28
+43,Cliente 043,Nova Lima,31
+44,Cliente 044,Contagem,37
+45,Cliente 045,Betim,65
+46,Cliente 046,Ribeirão das Neves,58
+47,Cliente 047,Ibirité,19
+48,Cliente 048,Ribeirão das Neves,29
+49,Cliente 049,Nova Lima,57
+50,Cliente 050,Sabará,20
+51,Cliente 051,Sabará,59
+52,Cliente 052,Belo Horizonte,31
+53,Cliente 053,Contagem,62
+54,Cliente 054,Ibirité,32
+55,Cliente 055,Ibirité,38
+56,Cliente 056,Betim,49
+57,Cliente 057,Ibirité,24
+58,Cliente 058,Belo Horizonte,44
+59,Cliente 059,Sabará,42
+60,Cliente 060,Nova Lima,55
+61,Cliente 061,Ribeirão das Neves,65
+62,Cliente 062,Sabará,49
+63,Cliente 063,Contagem,37
+64,Cliente 064,Ribeirão das Neves,37
+65,Cliente 065,Contagem,38
+66,Cliente 066,Contagem,57
+67,Cliente 067,Ribeirão das Neves,33
+68,Cliente 068,Contagem,26
+69,Cliente 069,Betim,34
+70,Cliente 070,Ibirité,19
+71,Cliente 071,Sabará,23
+72,Cliente 072,Belo Horizonte,22
+73,Cliente 073,Ibirité,55
+74,Cliente 074,Betim,52
+75,Cliente 075,Nova Lima,51
+76,Cliente 076,Ibirité,40
+77,Cliente 077,Contagem,52
+78,Cliente 078,Belo Horizonte,25
+79,Cliente 079,Ibirité,61
+80,Cliente 080,Nova Lima,42
+81,Cliente 081,Ribeirão das Neves,63
+82,Cliente 082,Ibirité,25
+83,Cliente 083,Belo Horizonte,41
+84,Cliente 084,Sabará,51
+85,Cliente 085,Nova Lima,41
+86,Cliente 086,Nova Lima,39
+87,Cliente 087,Betim,25
+88,Cliente 088,Contagem,36
+89,Cliente 089,Sabará,29
+90,Cliente 090,Sabará,32
+91,Cliente 091,Ibirité,50
+92,Cliente 092,Sabará,48
+93,Cliente 093,Sabará,47
+94,Cliente 094,Contagem,35
+95,Cliente 095,Ribeirão das Neves,64
+96,Cliente 096,Contagem,22
+97,Cliente 097,Belo Horizonte,34
+98,Cliente 098,Nova Lima,23
+99,Cliente 099,Nova Lima,34
+100,Cliente 100,Betim,64

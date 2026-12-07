@@ -1,0 +1,21 @@
+﻿produto_id,produto,categoria,preco_base
+1,Notebook,Eletrônicos,3200.0
+2,Mouse,Eletrônicos,65.0
+3,Teclado,Eletrônicos,150.0
+4,Monitor,Eletrônicos,950.0
+5,Fone Bluetooth,Eletrônicos,220.0
+6,Cadeira,Móveis,780.0
+7,Mesa,Móveis,650.0
+8,Luminária,Casa,95.0
+9,Garrafa térmica,Casa,80.0
+10,Mochila,Acessórios,180.0
+11,Caderno,Papelaria,28.0
+12,Caneta (kit),Papelaria,18.0
+13,Agenda,Papelaria,45.0
+14,Camiseta,Vestuário,75.0
+15,Moletom,Vestuário,160.0
+16,Tênis,Vestuário,290.0
+17,Smartwatch,Eletrônicos,540.0
+18,Suporte notebook,Acessórios,110.0
+19,Webcam,Eletrônicos,260.0
+20,Headset,Eletrônicos,310.0

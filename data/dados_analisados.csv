@@ -1,0 +1,1201 @@
+venda_id,data_venda,cliente_id,produto_id,quantidade,desconto,forma_pagamento,valor_unitario,valor_total,mes,ano,nome,cidade,idade,produto,categoria,preco_base
+1,2025-05-14,87,18,4,0.0,Cartão de débito,110.0,440.0,5,2025,Cliente 087,Betim,25,Suporte notebook,Acessórios,110.0
+2,2025-11-28,22,5,3,0.05,Pix,220.0,627.0,11,2025,Cliente 022,Contagem,50,Fone Bluetooth,Eletrônicos,220.0
+3,2025-06-30,79,6,4,0.15,Cartão de crédito,780.0,2652.0,6,2025,Cliente 079,Ibirité,61,Cadeira,Móveis,780.0
+4,2025-09-13,57,7,1,0.1,Cartão de crédito,650.0,585.0,9,2025,Cliente 057,Ibirité,24,Mesa,Móveis,650.0
+5,2025-06-16,76,4,1,0.0,Pix,950.0,950.0,6,2025,Cliente 076,Ibirité,40,Monitor,Eletrônicos,950.0
+6,2025-04-08,76,4,4,0.0,Pix,950.0,3800.0,4,2025,Cliente 076,Ibirité,40,Monitor,Eletrônicos,950.0
+7,2025-10-06,54,7,1,0.1,Pix,650.0,585.0,10,2025,Cliente 054,Ibirité,32,Mesa,Móveis,650.0
+8,2025-12-20,26,18,1,0.1,Cartão de crédito,110.0,99.0,12,2025,Cliente 026,Nova Lima,45,Suporte notebook,Acessórios,110.0
+9,2025-04-07,53,1,3,0.0,Cartão de crédito,3200.0,9600.0,4,2025,Cliente 053,Contagem,62,Notebook,Eletrônicos,3200.0
+10,2025-10-12,83,6,3,0.05,Cartão de crédito,780.0,2223.0,10,2025,Cliente 083,Belo Horizonte,41,Cadeira,Móveis,780.0
+11,2025-04-06,98,2,1,0.0,Cartão de débito,65.0,65.0,4,2025,Cliente 098,Nova Lima,23,Mouse,Eletrônicos,65.0
+12,2025-09-19,93,12,2,0.0,Cartão de débito,18.0,36.0,9,2025,Cliente 093,Sabará,47,Caneta (kit),Papelaria,18.0
+13,2025-10-15,19,6,3,0.0,Dinheiro,780.0,2340.0,10,2025,Cliente 019,Sabará,29,Cadeira,Móveis,780.0
+14,2025-06-14,60,16,2,0.0,Cartão de débito,290.0,580.0,6,2025,Cliente 060,Nova Lima,55,Tênis,Vestuário,290.0
+15,2025-09-26,11,12,2,0.0,Cartão de débito,18.0,36.0,9,2025,Cliente 011,Ibirité,31,Caneta (kit),Papelaria,18.0
+16,2025-04-10,67,16,1,0.1,Cartão de débito,290.0,261.0,4,2025,Cliente 067,Ribeirão das Neves,33,Tênis,Vestuário,290.0
+17,2025-01-29,100,13,2,0.0,Cartão de crédito,45.0,90.0,1,2025,Cliente 100,Betim,64,Agenda,Papelaria,45.0
+18,2025-02-05,6,9,4,0.0,Cartão de débito,80.0,320.0,2,2025,Cliente 006,Ribeirão das Neves,55,Garrafa térmica,Casa,80.0
+19,2025-06-13,66,18,3,0.0,Cartão de débito,110.0,330.0,6,2025,Cliente 066,Contagem,57,Suporte notebook,Acessórios,110.0
+20,2025-11-26,95,10,4,0.0,Cartão de crédito,180.0,720.0,11,2025,Cliente 095,Ribeirão das Neves,64,Mochila,Acessórios,180.0
+21,2025-02-16,85,19,1,0.0,Cartão de crédito,260.0,260.0,2,2025,Cliente 085,Nova Lima,41,Webcam,Eletrônicos,260.0
+22,2025-06-16,40,20,1,0.0,Cartão de crédito,310.0,310.0,6,2025,Cliente 040,Nova Lima,38,Headset,Eletrônicos,310.0
+23,2025-09-14,11,12,3,0.0,Cartão de débito,18.0,54.0,9,2025,Cliente 011,Ibirité,31,Caneta (kit),Papelaria,18.0
+24,2025-03-15,93,14,1,0.05,Cartão de crédito,75.0,71.25,3,2025,Cliente 093,Sabará,47,Camiseta,Vestuário,75.0
+25,2025-09-21,93,6,3,0.1,Cartão de débito,780.0,2106.0,9,2025,Cliente 093,Sabará,47,Cadeira,Móveis,780.0
+26,2025-04-22,58,17,4,0.0,Cartão de débito,540.0,2160.0,4,2025,Cliente 058,Belo Horizonte,44,Smartwatch,Eletrônicos,540.0
+27,2025-10-23,98,14,2,0.1,Dinheiro,75.0,135.0,10,2025,Cliente 098,Nova Lima,23,Camiseta,Vestuário,75.0
+28,2025-07-31,1,19,3,0.1,Pix,260.0,702.0,7,2025,Cliente 001,Betim,57,Webcam,Eletrônicos,260.0
+29,2025-07-19,62,6,3,0.1,Cartão de crédito,780.0,2106.0,7,2025,Cliente 062,Sabará,49,Cadeira,Móveis,780.0
+30,2025-03-06,4,16,1,0.05,Cartão de débito,290.0,275.5,3,2025,Cliente 004,Ibirité,18,Tênis,Vestuário,290.0
+31,2025-06-19,94,10,4,0.05,Cartão de débito,180.0,684.0,6,2025,Cliente 094,Contagem,35,Mochila,Acessórios,180.0
+32,2025-11-09,69,4,1,0.05,Cartão de débito,950.0,902.5,11,2025,Cliente 069,Betim,34,Monitor,Eletrônicos,950.0
+33,2025-01-08,92,4,4,0.05,Cartão de crédito,950.0,3610.0,1,2025,Cliente 092,Sabará,48,Monitor,Eletrônicos,950.0
+34,2025-10-04,57,12,3,0.0,Cartão de crédito,18.0,54.0,10,2025,Cliente 057,Ibirité,24,Caneta (kit),Papelaria,18.0
+35,2025-06-29,9,7,1,0.15,Pix,650.0,552.5,6,2025,Cliente 009,Belo Horizonte,40,Mesa,Móveis,650.0
+36,2025-09-20,3,3,3,0.0,Dinheiro,150.0,450.0,9,2025,Cliente 003,Nova Lima,56,Teclado,Eletrônicos,150.0
+37,2025-08-31,34,9,1,0.05,Pix,80.0,76.0,8,2025,Cliente 034,Ibirité,44,Garrafa térmica,Casa,80.0
+38,2025-06-07,75,14,3,0.0,Cartão de crédito,75.0,225.0,6,2025,Cliente 075,Nova Lima,51,Camiseta,Vestuário,75.0
+39,2025-04-23,16,7,4,0.0,Cartão de débito,650.0,2600.0,4,2025,Cliente 016,Sabará,45,Mesa,Móveis,650.0
+40,2025-08-17,86,20,4,0.0,Cartão de crédito,310.0,1240.0,8,2025,Cliente 086,Nova Lima,39,Headset,Eletrônicos,310.0
+41,2025-02-21,24,16,4,0.0,Pix,290.0,1160.0,2,2025,Cliente 024,Ribeirão das Neves,40,Tênis,Vestuário,290.0
+42,2025-08-02,50,11,2,0.0,Pix,28.0,56.0,8,2025,Cliente 050,Sabará,20,Caderno,Papelaria,28.0
+43,2025-02-04,21,19,3,0.0,Cartão de débito,260.0,780.0,2,2025,Cliente 021,Ibirité,39,Webcam,Eletrônicos,260.0
+44,2025-08-26,47,9,2,0.0,Cartão de crédito,80.0,160.0,8,2025,Cliente 047,Ibirité,19,Garrafa térmica,Casa,80.0
+45,2025-08-18,46,3,4,0.0,Pix,150.0,600.0,8,2025,Cliente 046,Ribeirão das Neves,58,Teclado,Eletrônicos,150.0
+46,2025-01-31,1,1,2,0.0,Cartão de crédito,3200.0,6400.0,1,2025,Cliente 001,Betim,57,Notebook,Eletrônicos,3200.0
+47,2025-10-04,57,19,4,0.15,Pix,260.0,884.0,10,2025,Cliente 057,Ibirité,24,Webcam,Eletrônicos,260.0
+48,2025-06-01,79,20,2,0.0,Cartão de débito,310.0,620.0,6,2025,Cliente 079,Ibirité,61,Headset,Eletrônicos,310.0
+49,2025-10-15,94,15,3,0.0,Pix,160.0,480.0,10,2025,Cliente 094,Contagem,35,Moletom,Vestuário,160.0
+50,2025-01-16,34,3,1,0.0,Pix,150.0,150.0,1,2025,Cliente 034,Ibirité,44,Teclado,Eletrônicos,150.0
+51,2025-03-07,89,6,3,0.0,Pix,780.0,2340.0,3,2025,Cliente 089,Sabará,29,Cadeira,Móveis,780.0
+52,2025-06-30,88,1,1,0.0,Cartão de crédito,3200.0,3200.0,6,2025,Cliente 088,Contagem,36,Notebook,Eletrônicos,3200.0
+53,2025-03-10,99,2,1,0.05,Cartão de crédito,65.0,61.75,3,2025,Cliente 099,Nova Lima,34,Mouse,Eletrônicos,65.0
+54,2025-05-01,38,5,2,0.15,Cartão de débito,220.0,374.0,5,2025,Cliente 038,Sabará,19,Fone Bluetooth,Eletrônicos,220.0
+55,2025-08-30,86,12,2,0.0,Cartão de crédito,18.0,36.0,8,2025,Cliente 086,Nova Lima,39,Caneta (kit),Papelaria,18.0
+56,2025-02-22,57,2,3,0.05,Pix,65.0,185.25,2,2025,Cliente 057,Ibirité,24,Mouse,Eletrônicos,65.0
+57,2025-09-05,6,20,2,0.0,Pix,310.0,620.0,9,2025,Cliente 006,Ribeirão das Neves,55,Headset,Eletrônicos,310.0
+58,2025-02-07,28,10,1,0.0,Pix,180.0,180.0,2,2025,Cliente 028,Sabará,54,Mochila,Acessórios,180.0
+59,2025-03-05,68,6,2,0.0,Cartão de débito,780.0,1560.0,3,2025,Cliente 068,Contagem,26,Cadeira,Móveis,780.0
+60,2025-08-03,17,11,2,0.0,Pix,28.0,56.0,8,2025,Cliente 017,Ibirité,19,Caderno,Papelaria,28.0
+61,2025-10-17,44,16,3,0.05,Dinheiro,290.0,826.5,10,2025,Cliente 044,Contagem,37,Tênis,Vestuário,290.0
+62,2025-03-04,78,7,3,0.05,Pix,650.0,1852.5,3,2025,Cliente 078,Belo Horizonte,25,Mesa,Móveis,650.0
+63,2025-04-20,15,1,1,0.05,Pix,3200.0,3040.0,4,2025,Cliente 015,Sabará,42,Notebook,Eletrônicos,3200.0
+64,2025-12-04,50,2,3,0.0,Pix,65.0,195.0,12,2025,Cliente 050,Sabará,20,Mouse,Eletrônicos,65.0
+65,2025-12-28,22,18,3,0.05,Pix,110.0,313.5,12,2025,Cliente 022,Contagem,50,Suporte notebook,Acessórios,110.0
+66,2025-08-01,54,3,4,0.0,Cartão de débito,150.0,600.0,8,2025,Cliente 054,Ibirité,32,Teclado,Eletrônicos,150.0
+67,2025-06-13,25,13,3,0.0,Cartão de crédito,45.0,135.0,6,2025,Cliente 025,Sabará,59,Agenda,Papelaria,45.0
+68,2025-05-07,97,8,4,0.0,Pix,95.0,380.0,5,2025,Cliente 097,Belo Horizonte,34,Luminária,Casa,95.0
+69,2025-08-12,8,16,1,0.05,Cartão de crédito,290.0,275.5,8,2025,Cliente 008,Nova Lima,49,Tênis,Vestuário,290.0
+70,2025-08-04,97,2,3,0.15,Cartão de crédito,65.0,165.75,8,2025,Cliente 097,Belo Horizonte,34,Mouse,Eletrônicos,65.0
+71,2025-04-18,80,18,1,0.0,Cartão de débito,110.0,110.0,4,2025,Cliente 080,Nova Lima,42,Suporte notebook,Acessórios,110.0
+72,2025-01-09,86,14,1,0.0,Dinheiro,75.0,75.0,1,2025,Cliente 086,Nova Lima,39,Camiseta,Vestuário,75.0
+73,2025-02-25,86,9,4,0.05,Cartão de crédito,80.0,304.0,2,2025,Cliente 086,Nova Lima,39,Garrafa térmica,Casa,80.0
+74,2025-12-16,19,5,2,0.1,Cartão de débito,220.0,396.0,12,2025,Cliente 019,Sabará,29,Fone Bluetooth,Eletrônicos,220.0
+75,2025-06-02,94,20,3,0.0,Cartão de débito,310.0,930.0,6,2025,Cliente 094,Contagem,35,Headset,Eletrônicos,310.0
+76,2025-06-26,60,7,3,0.05,Cartão de crédito,650.0,1852.5,6,2025,Cliente 060,Nova Lima,55,Mesa,Móveis,650.0
+77,2025-06-20,97,10,3,0.05,Cartão de crédito,180.0,513.0,6,2025,Cliente 097,Belo Horizonte,34,Mochila,Acessórios,180.0
+78,2025-10-13,88,8,1,0.1,Pix,95.0,85.5,10,2025,Cliente 088,Contagem,36,Luminária,Casa,95.0
+79,2025-01-24,58,5,1,0.0,Cartão de débito,220.0,220.0,1,2025,Cliente 058,Belo Horizonte,44,Fone Bluetooth,Eletrônicos,220.0
+80,2025-01-31,38,9,1,0.1,Dinheiro,80.0,72.0,1,2025,Cliente 038,Sabará,19,Garrafa térmica,Casa,80.0
+81,2025-04-11,12,4,4,0.0,Pix,950.0,3800.0,4,2025,Cliente 012,Ribeirão das Neves,55,Monitor,Eletrônicos,950.0
+82,2025-06-27,11,1,1,0.1,Cartão de débito,3200.0,2880.0,6,2025,Cliente 011,Ibirité,31,Notebook,Eletrônicos,3200.0
+83,2025-09-02,39,6,3,0.0,Cartão de débito,780.0,2340.0,9,2025,Cliente 039,Belo Horizonte,34,Cadeira,Móveis,780.0
+84,2025-06-29,82,3,2,0.0,Pix,150.0,300.0,6,2025,Cliente 082,Ibirité,25,Teclado,Eletrônicos,150.0
+85,2025-06-11,51,9,1,0.0,Cartão de crédito,80.0,80.0,6,2025,Cliente 051,Sabará,59,Garrafa térmica,Casa,80.0
+86,2025-12-09,49,18,2,0.0,Cartão de débito,110.0,220.0,12,2025,Cliente 049,Nova Lima,57,Suporte notebook,Acessórios,110.0
+87,2025-02-28,25,4,1,0.0,Dinheiro,950.0,950.0,2,2025,Cliente 025,Sabará,59,Monitor,Eletrônicos,950.0
+88,2025-07-28,57,1,1,0.0,Pix,3200.0,3200.0,7,2025,Cliente 057,Ibirité,24,Notebook,Eletrônicos,3200.0
+89,2025-07-17,64,3,1,0.0,Pix,150.0,150.0,7,2025,Cliente 064,Ribeirão das Neves,37,Teclado,Eletrônicos,150.0
+90,2025-06-22,99,11,4,0.0,Cartão de crédito,28.0,112.0,6,2025,Cliente 099,Nova Lima,34,Caderno,Papelaria,28.0
+91,2025-10-22,73,6,3,0.05,Pix,780.0,2223.0,10,2025,Cliente 073,Ibirité,55,Cadeira,Móveis,780.0
+92,2025-04-08,61,10,4,0.1,Pix,180.0,648.0,4,2025,Cliente 061,Ribeirão das Neves,65,Mochila,Acessórios,180.0
+93,2025-12-15,92,1,2,0.05,Pix,3200.0,6080.0,12,2025,Cliente 092,Sabará,48,Notebook,Eletrônicos,3200.0
+94,2025-05-02,43,7,1,0.0,Pix,650.0,650.0,5,2025,Cliente 043,Nova Lima,31,Mesa,Móveis,650.0
+95,2025-07-18,94,9,3,0.0,Cartão de crédito,80.0,240.0,7,2025,Cliente 094,Contagem,35,Garrafa térmica,Casa,80.0
+96,2025-07-10,37,9,4,0.1,Cartão de crédito,80.0,288.0,7,2025,Cliente 037,Ribeirão das Neves,46,Garrafa térmica,Casa,80.0
+97,2025-11-07,13,12,3,0.0,Cartão de crédito,18.0,54.0,11,2025,Cliente 013,Sabará,44,Caneta (kit),Papelaria,18.0
+98,2025-06-10,42,16,1,0.0,Cartão de débito,290.0,290.0,6,2025,Cliente 042,Sabará,28,Tênis,Vestuário,290.0
+99,2025-04-14,13,10,2,0.1,Cartão de crédito,180.0,324.0,4,2025,Cliente 013,Sabará,44,Mochila,Acessórios,180.0
+100,2025-01-08,12,17,4,0.15,Pix,540.0,1836.0,1,2025,Cliente 012,Ribeirão das Neves,55,Smartwatch,Eletrônicos,540.0
+101,2025-05-13,89,11,3,0.0,Pix,28.0,84.0,5,2025,Cliente 089,Sabará,29,Caderno,Papelaria,28.0
+102,2025-10-29,80,6,4,0.05,Pix,780.0,2964.0,10,2025,Cliente 080,Nova Lima,42,Cadeira,Móveis,780.0
+103,2025-01-04,23,5,3,0.0,Pix,220.0,660.0,1,2025,Cliente 023,Belo Horizonte,49,Fone Bluetooth,Eletrônicos,220.0
+104,2025-11-24,84,7,1,0.05,Pix,650.0,617.5,11,2025,Cliente 084,Sabará,51,Mesa,Móveis,650.0
+105,2025-07-18,7,12,4,0.0,Pix,18.0,72.0,7,2025,Cliente 007,Betim,55,Caneta (kit),Papelaria,18.0
+106,2025-02-21,29,5,4,0.0,Pix,220.0,880.0,2,2025,Cliente 029,Ibirité,45,Fone Bluetooth,Eletrônicos,220.0
+107,2025-04-21,71,19,3,0.05,Cartão de crédito,260.0,741.0,4,2025,Cliente 071,Sabará,23,Webcam,Eletrônicos,260.0
+108,2025-07-22,31,10,4,0.0,Cartão de crédito,180.0,720.0,7,2025,Cliente 031,Ibirité,45,Mochila,Acessórios,180.0
+109,2025-04-26,74,18,1,0.05,Cartão de débito,110.0,104.5,4,2025,Cliente 074,Betim,52,Suporte notebook,Acessórios,110.0
+110,2025-02-09,88,14,4,0.0,Cartão de débito,75.0,300.0,2,2025,Cliente 088,Contagem,36,Camiseta,Vestuário,75.0
+111,2025-09-01,7,7,1,0.1,Cartão de crédito,650.0,585.0,9,2025,Cliente 007,Betim,55,Mesa,Móveis,650.0
+112,2025-09-03,3,5,4,0.1,Pix,220.0,792.0,9,2025,Cliente 003,Nova Lima,56,Fone Bluetooth,Eletrônicos,220.0
+113,2025-02-13,95,15,1,0.0,Cartão de crédito,160.0,160.0,2,2025,Cliente 095,Ribeirão das Neves,64,Moletom,Vestuário,160.0
+114,2025-04-13,53,7,3,0.05,Pix,650.0,1852.5,4,2025,Cliente 053,Contagem,62,Mesa,Móveis,650.0
+115,2025-03-31,51,5,4,0.0,Cartão de crédito,220.0,880.0,3,2025,Cliente 051,Sabará,59,Fone Bluetooth,Eletrônicos,220.0
+116,2025-08-29,47,19,1,0.0,Cartão de crédito,260.0,260.0,8,2025,Cliente 047,Ibirité,19,Webcam,Eletrônicos,260.0
+117,2025-09-24,44,10,1,0.0,Cartão de crédito,180.0,180.0,9,2025,Cliente 044,Contagem,37,Mochila,Acessórios,180.0
+118,2025-09-23,70,1,4,0.1,Pix,3200.0,11520.0,9,2025,Cliente 070,Ibirité,19,Notebook,Eletrônicos,3200.0
+119,2025-12-09,58,10,1,0.1,Cartão de crédito,180.0,162.0,12,2025,Cliente 058,Belo Horizonte,44,Mochila,Acessórios,180.0
+120,2025-10-08,17,10,3,0.1,Cartão de débito,180.0,486.0,10,2025,Cliente 017,Ibirité,19,Mochila,Acessórios,180.0
+121,2025-04-28,63,18,4,0.1,Cartão de débito,110.0,396.0,4,2025,Cliente 063,Contagem,37,Suporte notebook,Acessórios,110.0
+122,2025-02-09,67,15,3,0.15,Cartão de crédito,160.0,408.0,2,2025,Cliente 067,Ribeirão das Neves,33,Moletom,Vestuário,160.0
+123,2025-08-13,12,4,2,0.0,Cartão de crédito,950.0,1900.0,8,2025,Cliente 012,Ribeirão das Neves,55,Monitor,Eletrônicos,950.0
+124,2025-12-01,38,4,2,0.1,Pix,950.0,1710.0,12,2025,Cliente 038,Sabará,19,Monitor,Eletrônicos,950.0
+125,2025-12-22,80,13,3,0.0,Cartão de crédito,45.0,135.0,12,2025,Cliente 080,Nova Lima,42,Agenda,Papelaria,45.0
+126,2025-03-26,62,1,3,0.0,Cartão de crédito,3200.0,9600.0,3,2025,Cliente 062,Sabará,49,Notebook,Eletrônicos,3200.0
+127,2025-03-28,14,7,3,0.0,Pix,650.0,1950.0,3,2025,Cliente 014,Sabará,40,Mesa,Móveis,650.0
+128,2025-01-14,5,3,1,0.0,Pix,150.0,150.0,1,2025,Cliente 005,Ibirité,56,Teclado,Eletrônicos,150.0
+129,2025-02-21,59,1,3,0.0,Cartão de débito,3200.0,9600.0,2,2025,Cliente 059,Sabará,42,Notebook,Eletrônicos,3200.0
+130,2025-07-22,47,19,3,0.0,Cartão de crédito,260.0,780.0,7,2025,Cliente 047,Ibirité,19,Webcam,Eletrônicos,260.0
+131,2025-07-19,97,2,3,0.0,Cartão de crédito,65.0,195.0,7,2025,Cliente 097,Belo Horizonte,34,Mouse,Eletrônicos,65.0
+132,2025-05-16,53,1,1,0.0,Cartão de crédito,3200.0,3200.0,5,2025,Cliente 053,Contagem,62,Notebook,Eletrônicos,3200.0
+133,2025-04-24,94,19,3,0.1,Cartão de crédito,260.0,702.0,4,2025,Cliente 094,Contagem,35,Webcam,Eletrônicos,260.0
+134,2025-10-30,22,4,3,0.05,Cartão de crédito,950.0,2707.5,10,2025,Cliente 022,Contagem,50,Monitor,Eletrônicos,950.0
+135,2025-06-17,45,17,1,0.0,Pix,540.0,540.0,6,2025,Cliente 045,Betim,65,Smartwatch,Eletrônicos,540.0
+136,2025-10-23,14,1,4,0.0,Cartão de crédito,3200.0,12800.0,10,2025,Cliente 014,Sabará,40,Notebook,Eletrônicos,3200.0
+137,2025-12-18,58,4,3,0.0,Cartão de crédito,950.0,2850.0,12,2025,Cliente 058,Belo Horizonte,44,Monitor,Eletrônicos,950.0
+138,2025-04-26,19,3,2,0.0,Pix,150.0,300.0,4,2025,Cliente 019,Sabará,29,Teclado,Eletrônicos,150.0
+139,2025-03-15,50,15,3,0.1,Cartão de débito,160.0,432.0,3,2025,Cliente 050,Sabará,20,Moletom,Vestuário,160.0
+140,2025-12-14,35,13,3,0.0,Pix,45.0,135.0,12,2025,Cliente 035,Ribeirão das Neves,56,Agenda,Papelaria,45.0
+141,2025-08-20,19,10,3,0.05,Cartão de crédito,180.0,513.0,8,2025,Cliente 019,Sabará,29,Mochila,Acessórios,180.0
+142,2025-04-17,10,5,2,0.05,Cartão de crédito,220.0,418.0,4,2025,Cliente 010,Betim,51,Fone Bluetooth,Eletrônicos,220.0
+143,2025-08-15,52,2,4,0.0,Cartão de crédito,65.0,260.0,8,2025,Cliente 052,Belo Horizonte,31,Mouse,Eletrônicos,65.0
+144,2025-07-07,95,12,4,0.1,Cartão de crédito,18.0,64.8,7,2025,Cliente 095,Ribeirão das Neves,64,Caneta (kit),Papelaria,18.0
+145,2025-11-27,20,5,1,0.0,Dinheiro,220.0,220.0,11,2025,Cliente 020,Ibirité,23,Fone Bluetooth,Eletrônicos,220.0
+146,2025-04-04,41,12,3,0.1,Cartão de crédito,18.0,48.6,4,2025,Cliente 041,Belo Horizonte,65,Caneta (kit),Papelaria,18.0
+147,2025-12-28,23,14,1,0.05,Cartão de crédito,75.0,71.25,12,2025,Cliente 023,Belo Horizonte,49,Camiseta,Vestuário,75.0
+148,2025-12-08,81,17,2,0.05,Cartão de crédito,540.0,1026.0,12,2025,Cliente 081,Ribeirão das Neves,63,Smartwatch,Eletrônicos,540.0
+149,2025-03-07,42,10,4,0.05,Pix,180.0,684.0,3,2025,Cliente 042,Sabará,28,Mochila,Acessórios,180.0
+150,2025-03-02,98,1,1,0.1,Pix,3200.0,2880.0,3,2025,Cliente 098,Nova Lima,23,Notebook,Eletrônicos,3200.0
+151,2025-07-14,25,6,2,0.15,Cartão de crédito,780.0,1326.0,7,2025,Cliente 025,Sabará,59,Cadeira,Móveis,780.0
+152,2025-01-17,9,18,1,0.0,Pix,110.0,110.0,1,2025,Cliente 009,Belo Horizonte,40,Suporte notebook,Acessórios,110.0
+153,2025-04-20,59,11,3,0.1,Cartão de crédito,28.0,75.6,4,2025,Cliente 059,Sabará,42,Caderno,Papelaria,28.0
+154,2025-06-08,66,13,2,0.05,Cartão de crédito,45.0,85.5,6,2025,Cliente 066,Contagem,57,Agenda,Papelaria,45.0
+155,2025-12-20,100,10,3,0.0,Cartão de crédito,180.0,540.0,12,2025,Cliente 100,Betim,64,Mochila,Acessórios,180.0
+156,2025-12-29,88,4,4,0.1,Pix,950.0,3420.0,12,2025,Cliente 088,Contagem,36,Monitor,Eletrônicos,950.0
+157,2025-02-25,89,18,3,0.0,Cartão de débito,110.0,330.0,2,2025,Cliente 089,Sabará,29,Suporte notebook,Acessórios,110.0
+158,2025-11-22,64,16,3,0.0,Cartão de crédito,290.0,870.0,11,2025,Cliente 064,Ribeirão das Neves,37,Tênis,Vestuário,290.0
+159,2025-02-03,36,20,1,0.0,Cartão de crédito,310.0,310.0,2,2025,Cliente 036,Betim,32,Headset,Eletrônicos,310.0
+160,2025-10-01,43,18,1,0.0,Pix,110.0,110.0,10,2025,Cliente 043,Nova Lima,31,Suporte notebook,Acessórios,110.0
+161,2025-11-05,14,6,4,0.1,Cartão de crédito,780.0,2808.0,11,2025,Cliente 014,Sabará,40,Cadeira,Móveis,780.0
+162,2025-11-22,44,6,4,0.0,Pix,780.0,3120.0,11,2025,Cliente 044,Contagem,37,Cadeira,Móveis,780.0
+163,2025-03-23,37,5,3,0.0,Cartão de crédito,220.0,660.0,3,2025,Cliente 037,Ribeirão das Neves,46,Fone Bluetooth,Eletrônicos,220.0
+164,2025-11-23,4,19,2,0.0,Pix,260.0,520.0,11,2025,Cliente 004,Ibirité,18,Webcam,Eletrônicos,260.0
+165,2025-02-12,21,12,1,0.0,Cartão de débito,18.0,18.0,2,2025,Cliente 021,Ibirité,39,Caneta (kit),Papelaria,18.0
+166,2025-07-09,54,10,4,0.1,Pix,180.0,648.0,7,2025,Cliente 054,Ibirité,32,Mochila,Acessórios,180.0
+167,2025-06-21,37,20,4,0.1,Cartão de crédito,310.0,1116.0,6,2025,Cliente 037,Ribeirão das Neves,46,Headset,Eletrônicos,310.0
+168,2025-04-26,100,13,1,0.0,Pix,45.0,45.0,4,2025,Cliente 100,Betim,64,Agenda,Papelaria,45.0
+169,2025-01-09,48,19,3,0.0,Cartão de crédito,260.0,780.0,1,2025,Cliente 048,Ribeirão das Neves,29,Webcam,Eletrônicos,260.0
+170,2025-10-09,96,20,3,0.0,Cartão de crédito,310.0,930.0,10,2025,Cliente 096,Contagem,22,Headset,Eletrônicos,310.0
+171,2025-05-03,67,2,2,0.05,Cartão de crédito,65.0,123.5,5,2025,Cliente 067,Ribeirão das Neves,33,Mouse,Eletrônicos,65.0
+172,2025-08-30,5,8,4,0.0,Pix,95.0,380.0,8,2025,Cliente 005,Ibirité,56,Luminária,Casa,95.0
+173,2025-05-30,21,15,1,0.0,Pix,160.0,160.0,5,2025,Cliente 021,Ibirité,39,Moletom,Vestuário,160.0
+174,2025-05-17,71,17,2,0.0,Pix,540.0,1080.0,5,2025,Cliente 071,Sabará,23,Smartwatch,Eletrônicos,540.0
+175,2025-11-20,55,3,1,0.0,Dinheiro,150.0,150.0,11,2025,Cliente 055,Ibirité,38,Teclado,Eletrônicos,150.0
+176,2025-02-04,31,7,3,0.0,Cartão de crédito,650.0,1950.0,2,2025,Cliente 031,Ibirité,45,Mesa,Móveis,650.0
+177,2025-09-26,53,11,3,0.0,Pix,28.0,84.0,9,2025,Cliente 053,Contagem,62,Caderno,Papelaria,28.0
+178,2025-09-30,91,16,4,0.1,Dinheiro,290.0,1044.0,9,2025,Cliente 091,Ibirité,50,Tênis,Vestuário,290.0
+179,2025-05-19,39,3,3,0.05,Pix,150.0,427.5,5,2025,Cliente 039,Belo Horizonte,34,Teclado,Eletrônicos,150.0
+180,2025-04-06,5,13,1,0.0,Cartão de crédito,45.0,45.0,4,2025,Cliente 005,Ibirité,56,Agenda,Papelaria,45.0
+181,2025-01-02,32,6,2,0.1,Cartão de crédito,780.0,1404.0,1,2025,Cliente 032,Belo Horizonte,44,Cadeira,Móveis,780.0
+182,2025-12-08,94,5,1,0.1,Cartão de débito,220.0,198.0,12,2025,Cliente 094,Contagem,35,Fone Bluetooth,Eletrônicos,220.0
+183,2025-12-12,77,11,3,0.0,Cartão de crédito,28.0,84.0,12,2025,Cliente 077,Contagem,52,Caderno,Papelaria,28.0
+184,2025-03-29,84,9,3,0.0,Cartão de crédito,80.0,240.0,3,2025,Cliente 084,Sabará,51,Garrafa térmica,Casa,80.0
+185,2025-01-12,92,13,4,0.0,Dinheiro,45.0,180.0,1,2025,Cliente 092,Sabará,48,Agenda,Papelaria,45.0
+186,2025-02-14,12,7,2,0.05,Pix,650.0,1235.0,2,2025,Cliente 012,Ribeirão das Neves,55,Mesa,Móveis,650.0
+187,2025-01-25,29,17,2,0.0,Dinheiro,540.0,1080.0,1,2025,Cliente 029,Ibirité,45,Smartwatch,Eletrônicos,540.0
+188,2025-10-31,6,2,1,0.05,Cartão de débito,65.0,61.75,10,2025,Cliente 006,Ribeirão das Neves,55,Mouse,Eletrônicos,65.0
+189,2025-11-22,1,18,2,0.0,Cartão de débito,110.0,220.0,11,2025,Cliente 001,Betim,57,Suporte notebook,Acessórios,110.0
+190,2025-02-25,84,1,2,0.0,Pix,3200.0,6400.0,2,2025,Cliente 084,Sabará,51,Notebook,Eletrônicos,3200.0
+191,2025-09-30,94,15,4,0.1,Pix,160.0,576.0,9,2025,Cliente 094,Contagem,35,Moletom,Vestuário,160.0
+192,2025-03-07,16,7,4,0.0,Cartão de crédito,650.0,2600.0,3,2025,Cliente 016,Sabará,45,Mesa,Móveis,650.0
+193,2025-05-15,73,8,1,0.1,Cartão de crédito,95.0,85.5,5,2025,Cliente 073,Ibirité,55,Luminária,Casa,95.0
+194,2025-08-07,54,1,2,0.15,Cartão de crédito,3200.0,5440.0,8,2025,Cliente 054,Ibirité,32,Notebook,Eletrônicos,3200.0
+195,2025-09-20,7,15,3,0.1,Cartão de débito,160.0,432.0,9,2025,Cliente 007,Betim,55,Moletom,Vestuário,160.0
+196,2025-11-16,92,4,2,0.0,Cartão de crédito,950.0,1900.0,11,2025,Cliente 092,Sabará,48,Monitor,Eletrônicos,950.0
+197,2025-01-17,88,14,1,0.1,Pix,75.0,67.5,1,2025,Cliente 088,Contagem,36,Camiseta,Vestuário,75.0
+198,2025-03-13,57,15,4,0.0,Cartão de crédito,160.0,640.0,3,2025,Cliente 057,Ibirité,24,Moletom,Vestuário,160.0
+199,2025-04-13,71,17,3,0.0,Pix,540.0,1620.0,4,2025,Cliente 071,Sabará,23,Smartwatch,Eletrônicos,540.0
+200,2025-04-24,40,15,3,0.1,Pix,160.0,432.0,4,2025,Cliente 040,Nova Lima,38,Moletom,Vestuário,160.0
+201,2025-12-31,80,7,2,0.05,Pix,650.0,1235.0,12,2025,Cliente 080,Nova Lima,42,Mesa,Móveis,650.0
+202,2025-10-11,45,15,4,0.0,Cartão de débito,160.0,640.0,10,2025,Cliente 045,Betim,65,Moletom,Vestuário,160.0
+203,2025-04-27,99,17,1,0.0,Cartão de crédito,540.0,540.0,4,2025,Cliente 099,Nova Lima,34,Smartwatch,Eletrônicos,540.0
+204,2025-12-21,7,7,2,0.1,Cartão de crédito,650.0,1170.0,12,2025,Cliente 007,Betim,55,Mesa,Móveis,650.0
+205,2025-07-02,18,3,4,0.05,Cartão de crédito,150.0,570.0,7,2025,Cliente 018,Betim,24,Teclado,Eletrônicos,150.0
+206,2025-07-02,97,18,4,0.0,Cartão de crédito,110.0,440.0,7,2025,Cliente 097,Belo Horizonte,34,Suporte notebook,Acessórios,110.0
+207,2025-06-08,29,3,2,0.1,Cartão de débito,150.0,270.0,6,2025,Cliente 029,Ibirité,45,Teclado,Eletrônicos,150.0
+208,2025-02-22,32,12,3,0.0,Cartão de débito,18.0,54.0,2,2025,Cliente 032,Belo Horizonte,44,Caneta (kit),Papelaria,18.0
+209,2025-12-08,80,5,1,0.0,Cartão de crédito,220.0,220.0,12,2025,Cliente 080,Nova Lima,42,Fone Bluetooth,Eletrônicos,220.0
+210,2025-01-06,19,3,1,0.05,Cartão de débito,150.0,142.5,1,2025,Cliente 019,Sabará,29,Teclado,Eletrônicos,150.0
+211,2025-03-05,52,16,2,0.15,Cartão de crédito,290.0,493.0,3,2025,Cliente 052,Belo Horizonte,31,Tênis,Vestuário,290.0
+212,2025-03-25,29,3,4,0.0,Cartão de crédito,150.0,600.0,3,2025,Cliente 029,Ibirité,45,Teclado,Eletrônicos,150.0
+213,2025-04-12,20,14,3,0.0,Cartão de débito,75.0,225.0,4,2025,Cliente 020,Ibirité,23,Camiseta,Vestuário,75.0
+214,2025-02-18,97,14,2,0.0,Cartão de crédito,75.0,150.0,2,2025,Cliente 097,Belo Horizonte,34,Camiseta,Vestuário,75.0
+215,2025-01-07,20,2,2,0.1,Cartão de crédito,65.0,117.0,1,2025,Cliente 020,Ibirité,23,Mouse,Eletrônicos,65.0
+216,2025-09-05,10,4,1,0.0,Pix,950.0,950.0,9,2025,Cliente 010,Betim,51,Monitor,Eletrônicos,950.0
+217,2025-12-20,68,16,2,0.0,Cartão de crédito,290.0,580.0,12,2025,Cliente 068,Contagem,26,Tênis,Vestuário,290.0
+218,2025-02-14,87,11,1,0.15,Cartão de crédito,28.0,23.8,2,2025,Cliente 087,Betim,25,Caderno,Papelaria,28.0
+219,2025-04-19,13,3,1,0.0,Cartão de crédito,150.0,150.0,4,2025,Cliente 013,Sabará,44,Teclado,Eletrônicos,150.0
+220,2025-07-04,71,20,3,0.0,Cartão de crédito,310.0,930.0,7,2025,Cliente 071,Sabará,23,Headset,Eletrônicos,310.0
+221,2025-12-05,55,6,1,0.0,Pix,780.0,780.0,12,2025,Cliente 055,Ibirité,38,Cadeira,Móveis,780.0
+222,2025-09-11,84,1,1,0.1,Cartão de débito,3200.0,2880.0,9,2025,Cliente 084,Sabará,51,Notebook,Eletrônicos,3200.0
+223,2025-10-07,13,19,3,0.0,Pix,260.0,780.0,10,2025,Cliente 013,Sabará,44,Webcam,Eletrônicos,260.0
+224,2025-08-01,98,1,2,0.0,Cartão de débito,3200.0,6400.0,8,2025,Cliente 098,Nova Lima,23,Notebook,Eletrônicos,3200.0
+225,2025-06-02,62,12,2,0.0,Pix,18.0,36.0,6,2025,Cliente 062,Sabará,49,Caneta (kit),Papelaria,18.0
+226,2025-03-14,85,20,1,0.05,Cartão de crédito,310.0,294.5,3,2025,Cliente 085,Nova Lima,41,Headset,Eletrônicos,310.0
+227,2025-11-12,37,12,1,0.05,Cartão de crédito,18.0,17.1,11,2025,Cliente 037,Ribeirão das Neves,46,Caneta (kit),Papelaria,18.0
+228,2025-10-21,95,12,2,0.0,Cartão de débito,18.0,36.0,10,2025,Cliente 095,Ribeirão das Neves,64,Caneta (kit),Papelaria,18.0
+229,2025-01-10,63,8,3,0.0,Pix,95.0,285.0,1,2025,Cliente 063,Contagem,37,Luminária,Casa,95.0
+230,2025-09-19,13,3,2,0.1,Cartão de débito,150.0,270.0,9,2025,Cliente 013,Sabará,44,Teclado,Eletrônicos,150.0
+231,2025-01-31,93,12,3,0.0,Cartão de crédito,18.0,54.0,1,2025,Cliente 093,Sabará,47,Caneta (kit),Papelaria,18.0
+232,2025-09-27,80,18,3,0.0,Cartão de crédito,110.0,330.0,9,2025,Cliente 080,Nova Lima,42,Suporte notebook,Acessórios,110.0
+233,2025-10-29,31,2,2,0.0,Cartão de crédito,65.0,130.0,10,2025,Cliente 031,Ibirité,45,Mouse,Eletrônicos,65.0
+234,2025-02-17,55,18,2,0.0,Pix,110.0,220.0,2,2025,Cliente 055,Ibirité,38,Suporte notebook,Acessórios,110.0
+235,2025-06-08,39,9,2,0.0,Cartão de crédito,80.0,160.0,6,2025,Cliente 039,Belo Horizonte,34,Garrafa térmica,Casa,80.0
+236,2025-02-15,55,11,1,0.0,Pix,28.0,28.0,2,2025,Cliente 055,Ibirité,38,Caderno,Papelaria,28.0
+237,2025-07-27,97,4,3,0.0,Pix,950.0,2850.0,7,2025,Cliente 097,Belo Horizonte,34,Monitor,Eletrônicos,950.0
+238,2025-12-05,90,13,3,0.0,Cartão de crédito,45.0,135.0,12,2025,Cliente 090,Sabará,32,Agenda,Papelaria,45.0
+239,2025-01-30,22,4,2,0.05,Cartão de crédito,950.0,1805.0,1,2025,Cliente 022,Contagem,50,Monitor,Eletrônicos,950.0
+240,2025-05-26,98,6,2,0.0,Pix,780.0,1560.0,5,2025,Cliente 098,Nova Lima,23,Cadeira,Móveis,780.0
+241,2025-12-22,44,15,2,0.0,Pix,160.0,320.0,12,2025,Cliente 044,Contagem,37,Moletom,Vestuário,160.0
+242,2025-04-20,71,2,3,0.1,Pix,65.0,175.5,4,2025,Cliente 071,Sabará,23,Mouse,Eletrônicos,65.0
+243,2025-02-18,77,9,4,0.0,Pix,80.0,320.0,2,2025,Cliente 077,Contagem,52,Garrafa térmica,Casa,80.0
+244,2025-06-28,49,12,1,0.05,Cartão de crédito,18.0,17.1,6,2025,Cliente 049,Nova Lima,57,Caneta (kit),Papelaria,18.0
+245,2025-07-05,46,3,2,0.0,Pix,150.0,300.0,7,2025,Cliente 046,Ribeirão das Neves,58,Teclado,Eletrônicos,150.0
+246,2025-08-30,46,6,1,0.05,Cartão de débito,780.0,741.0,8,2025,Cliente 046,Ribeirão das Neves,58,Cadeira,Móveis,780.0
+247,2025-04-25,87,7,2,0.0,Pix,650.0,1300.0,4,2025,Cliente 087,Betim,25,Mesa,Móveis,650.0
+248,2025-12-15,39,14,1,0.0,Pix,75.0,75.0,12,2025,Cliente 039,Belo Horizonte,34,Camiseta,Vestuário,75.0
+249,2025-07-10,28,20,2,0.0,Cartão de débito,310.0,620.0,7,2025,Cliente 028,Sabará,54,Headset,Eletrônicos,310.0
+250,2025-04-15,37,17,2,0.0,Pix,540.0,1080.0,4,2025,Cliente 037,Ribeirão das Neves,46,Smartwatch,Eletrônicos,540.0
+251,2025-12-17,20,4,2,0.0,Cartão de crédito,950.0,1900.0,12,2025,Cliente 020,Ibirité,23,Monitor,Eletrônicos,950.0
+252,2025-12-04,40,1,2,0.05,Dinheiro,3200.0,6080.0,12,2025,Cliente 040,Nova Lima,38,Notebook,Eletrônicos,3200.0
+253,2025-07-02,12,2,4,0.1,Cartão de débito,65.0,234.0,7,2025,Cliente 012,Ribeirão das Neves,55,Mouse,Eletrônicos,65.0
+254,2025-01-10,9,12,4,0.0,Cartão de crédito,18.0,72.0,1,2025,Cliente 009,Belo Horizonte,40,Caneta (kit),Papelaria,18.0
+255,2025-08-06,73,4,1,0.1,Pix,950.0,855.0,8,2025,Cliente 073,Ibirité,55,Monitor,Eletrônicos,950.0
+256,2025-07-22,8,5,2,0.05,Cartão de crédito,220.0,418.0,7,2025,Cliente 008,Nova Lima,49,Fone Bluetooth,Eletrônicos,220.0
+257,2025-02-24,57,17,4,0.1,Dinheiro,540.0,1944.0,2,2025,Cliente 057,Ibirité,24,Smartwatch,Eletrônicos,540.0
+258,2025-08-20,78,18,3,0.05,Cartão de débito,110.0,313.5,8,2025,Cliente 078,Belo Horizonte,25,Suporte notebook,Acessórios,110.0
+259,2025-11-03,73,17,1,0.05,Pix,540.0,513.0,11,2025,Cliente 073,Ibirité,55,Smartwatch,Eletrônicos,540.0
+260,2025-02-08,45,6,3,0.0,Cartão de crédito,780.0,2340.0,2,2025,Cliente 045,Betim,65,Cadeira,Móveis,780.0
+261,2025-09-22,20,13,1,0.05,Pix,45.0,42.75,9,2025,Cliente 020,Ibirité,23,Agenda,Papelaria,45.0
+262,2025-02-21,94,13,1,0.1,Pix,45.0,40.5,2,2025,Cliente 094,Contagem,35,Agenda,Papelaria,45.0
+263,2025-10-01,84,4,3,0.0,Cartão de crédito,950.0,2850.0,10,2025,Cliente 084,Sabará,51,Monitor,Eletrônicos,950.0
+264,2025-06-02,62,12,3,0.0,Pix,18.0,54.0,6,2025,Cliente 062,Sabará,49,Caneta (kit),Papelaria,18.0
+265,2025-01-03,9,11,4,0.0,Pix,28.0,112.0,1,2025,Cliente 009,Belo Horizonte,40,Caderno,Papelaria,28.0
+266,2025-12-19,4,8,2,0.1,Pix,95.0,171.0,12,2025,Cliente 004,Ibirité,18,Luminária,Casa,95.0
+267,2025-03-02,32,16,4,0.0,Cartão de crédito,290.0,1160.0,3,2025,Cliente 032,Belo Horizonte,44,Tênis,Vestuário,290.0
+268,2025-08-06,16,14,2,0.05,Pix,75.0,142.5,8,2025,Cliente 016,Sabará,45,Camiseta,Vestuário,75.0
+269,2025-03-08,87,11,3,0.1,Cartão de crédito,28.0,75.6,3,2025,Cliente 087,Betim,25,Caderno,Papelaria,28.0
+270,2025-12-07,21,15,1,0.15,Pix,160.0,136.0,12,2025,Cliente 021,Ibirité,39,Moletom,Vestuário,160.0
+271,2025-09-27,29,16,1,0.0,Dinheiro,290.0,290.0,9,2025,Cliente 029,Ibirité,45,Tênis,Vestuário,290.0
+272,2025-10-21,98,12,4,0.05,Pix,18.0,68.4,10,2025,Cliente 098,Nova Lima,23,Caneta (kit),Papelaria,18.0
+273,2025-06-07,82,6,4,0.1,Cartão de crédito,780.0,2808.0,6,2025,Cliente 082,Ibirité,25,Cadeira,Móveis,780.0
+274,2025-06-20,22,16,4,0.0,Pix,290.0,1160.0,6,2025,Cliente 022,Contagem,50,Tênis,Vestuário,290.0
+275,2025-08-20,39,15,2,0.05,Pix,160.0,304.0,8,2025,Cliente 039,Belo Horizonte,34,Moletom,Vestuário,160.0
+276,2025-10-14,52,20,1,0.0,Pix,310.0,310.0,10,2025,Cliente 052,Belo Horizonte,31,Headset,Eletrônicos,310.0
+277,2025-11-06,67,3,4,0.05,Pix,150.0,570.0,11,2025,Cliente 067,Ribeirão das Neves,33,Teclado,Eletrônicos,150.0
+278,2025-01-07,94,9,3,0.0,Pix,80.0,240.0,1,2025,Cliente 094,Contagem,35,Garrafa térmica,Casa,80.0
+279,2025-08-31,88,19,1,0.0,Cartão de crédito,260.0,260.0,8,2025,Cliente 088,Contagem,36,Webcam,Eletrônicos,260.0
+280,2025-02-09,98,11,4,0.0,Cartão de crédito,28.0,112.0,2,2025,Cliente 098,Nova Lima,23,Caderno,Papelaria,28.0
+281,2025-04-16,5,19,4,0.0,Pix,260.0,1040.0,4,2025,Cliente 005,Ibirité,56,Webcam,Eletrônicos,260.0
+282,2025-10-30,24,1,2,0.0,Cartão de crédito,3200.0,6400.0,10,2025,Cliente 024,Ribeirão das Neves,40,Notebook,Eletrônicos,3200.0
+283,2025-04-02,57,1,4,0.05,Cartão de crédito,3200.0,12160.0,4,2025,Cliente 057,Ibirité,24,Notebook,Eletrônicos,3200.0
+284,2025-10-18,5,16,4,0.0,Pix,290.0,1160.0,10,2025,Cliente 005,Ibirité,56,Tênis,Vestuário,290.0
+285,2025-06-18,36,8,3,0.0,Cartão de crédito,95.0,285.0,6,2025,Cliente 036,Betim,32,Luminária,Casa,95.0
+286,2025-03-26,16,11,3,0.05,Pix,28.0,79.8,3,2025,Cliente 016,Sabará,45,Caderno,Papelaria,28.0
+287,2025-05-02,94,9,2,0.05,Pix,80.0,152.0,5,2025,Cliente 094,Contagem,35,Garrafa térmica,Casa,80.0
+288,2025-07-13,7,9,4,0.0,Cartão de crédito,80.0,320.0,7,2025,Cliente 007,Betim,55,Garrafa térmica,Casa,80.0
+289,2025-10-07,15,19,4,0.1,Dinheiro,260.0,936.0,10,2025,Cliente 015,Sabará,42,Webcam,Eletrônicos,260.0
+290,2025-08-10,20,2,4,0.0,Dinheiro,65.0,260.0,8,2025,Cliente 020,Ibirité,23,Mouse,Eletrônicos,65.0
+291,2025-12-07,15,16,3,0.1,Dinheiro,290.0,783.0,12,2025,Cliente 015,Sabará,42,Tênis,Vestuário,290.0
+292,2025-11-13,57,18,1,0.0,Cartão de crédito,110.0,110.0,11,2025,Cliente 057,Ibirité,24,Suporte notebook,Acessórios,110.0
+293,2025-10-02,37,14,2,0.05,Pix,75.0,142.5,10,2025,Cliente 037,Ribeirão das Neves,46,Camiseta,Vestuário,75.0
+294,2025-08-09,92,8,2,0.15,Pix,95.0,161.5,8,2025,Cliente 092,Sabará,48,Luminária,Casa,95.0
+295,2025-04-16,27,4,4,0.1,Pix,950.0,3420.0,4,2025,Cliente 027,Contagem,21,Monitor,Eletrônicos,950.0
+296,2025-05-31,54,14,3,0.0,Pix,75.0,225.0,5,2025,Cliente 054,Ibirité,32,Camiseta,Vestuário,75.0
+297,2025-02-13,67,10,3,0.05,Pix,180.0,513.0,2,2025,Cliente 067,Ribeirão das Neves,33,Mochila,Acessórios,180.0
+298,2025-05-17,63,3,1,0.0,Cartão de crédito,150.0,150.0,5,2025,Cliente 063,Contagem,37,Teclado,Eletrônicos,150.0
+299,2025-12-05,80,8,4,0.05,Pix,95.0,361.0,12,2025,Cliente 080,Nova Lima,42,Luminária,Casa,95.0
+300,2025-06-05,21,20,2,0.05,Pix,310.0,589.0,6,2025,Cliente 021,Ibirité,39,Headset,Eletrônicos,310.0
+301,2025-02-11,51,6,1,0.15,Cartão de crédito,780.0,663.0,2,2025,Cliente 051,Sabará,59,Cadeira,Móveis,780.0
+302,2025-08-26,81,4,4,0.0,Cartão de crédito,950.0,3800.0,8,2025,Cliente 081,Ribeirão das Neves,63,Monitor,Eletrônicos,950.0
+303,2025-12-18,87,14,1,0.0,Cartão de débito,75.0,75.0,12,2025,Cliente 087,Betim,25,Camiseta,Vestuário,75.0
+304,2025-11-13,62,4,1,0.0,Pix,950.0,950.0,11,2025,Cliente 062,Sabará,49,Monitor,Eletrônicos,950.0
+305,2025-04-11,66,19,1,0.0,Cartão de crédito,260.0,260.0,4,2025,Cliente 066,Contagem,57,Webcam,Eletrônicos,260.0
+306,2025-06-15,87,18,2,0.0,Pix,110.0,220.0,6,2025,Cliente 087,Betim,25,Suporte notebook,Acessórios,110.0
+307,2025-07-13,63,20,1,0.0,Cartão de crédito,310.0,310.0,7,2025,Cliente 063,Contagem,37,Headset,Eletrônicos,310.0
+308,2025-04-01,95,19,4,0.05,Pix,260.0,988.0,4,2025,Cliente 095,Ribeirão das Neves,64,Webcam,Eletrônicos,260.0
+309,2025-04-09,13,5,3,0.0,Pix,220.0,660.0,4,2025,Cliente 013,Sabará,44,Fone Bluetooth,Eletrônicos,220.0
+310,2025-03-28,35,5,2,0.0,Cartão de crédito,220.0,440.0,3,2025,Cliente 035,Ribeirão das Neves,56,Fone Bluetooth,Eletrônicos,220.0
+311,2025-12-30,12,7,1,0.0,Pix,650.0,650.0,12,2025,Cliente 012,Ribeirão das Neves,55,Mesa,Móveis,650.0
+312,2025-09-30,10,10,2,0.1,Pix,180.0,324.0,9,2025,Cliente 010,Betim,51,Mochila,Acessórios,180.0
+313,2025-11-03,48,18,1,0.05,Cartão de débito,110.0,104.5,11,2025,Cliente 048,Ribeirão das Neves,29,Suporte notebook,Acessórios,110.0
+314,2025-10-26,23,15,4,0.0,Pix,160.0,640.0,10,2025,Cliente 023,Belo Horizonte,49,Moletom,Vestuário,160.0
+315,2025-12-17,41,13,2,0.0,Cartão de crédito,45.0,90.0,12,2025,Cliente 041,Belo Horizonte,65,Agenda,Papelaria,45.0
+316,2025-02-08,44,18,2,0.0,Cartão de crédito,110.0,220.0,2,2025,Cliente 044,Contagem,37,Suporte notebook,Acessórios,110.0
+317,2025-11-18,63,13,1,0.0,Pix,45.0,45.0,11,2025,Cliente 063,Contagem,37,Agenda,Papelaria,45.0
+318,2025-01-25,95,8,1,0.0,Cartão de crédito,95.0,95.0,1,2025,Cliente 095,Ribeirão das Neves,64,Luminária,Casa,95.0
+319,2025-06-23,85,9,1,0.0,Pix,80.0,80.0,6,2025,Cliente 085,Nova Lima,41,Garrafa térmica,Casa,80.0
+320,2025-08-05,38,11,1,0.1,Cartão de crédito,28.0,25.2,8,2025,Cliente 038,Sabará,19,Caderno,Papelaria,28.0
+321,2025-05-11,33,2,3,0.0,Pix,65.0,195.0,5,2025,Cliente 033,Betim,22,Mouse,Eletrônicos,65.0
+322,2025-02-23,78,15,4,0.05,Pix,160.0,608.0,2,2025,Cliente 078,Belo Horizonte,25,Moletom,Vestuário,160.0
+323,2025-03-12,13,14,4,0.0,Pix,75.0,300.0,3,2025,Cliente 013,Sabará,44,Camiseta,Vestuário,75.0
+324,2025-10-29,55,15,2,0.15,Cartão de débito,160.0,272.0,10,2025,Cliente 055,Ibirité,38,Moletom,Vestuário,160.0
+325,2025-04-27,43,11,4,0.15,Cartão de débito,28.0,95.2,4,2025,Cliente 043,Nova Lima,31,Caderno,Papelaria,28.0
+326,2025-04-24,19,16,3,0.05,Cartão de débito,290.0,826.5,4,2025,Cliente 019,Sabará,29,Tênis,Vestuário,290.0
+327,2025-12-04,62,19,1,0.0,Cartão de crédito,260.0,260.0,12,2025,Cliente 062,Sabará,49,Webcam,Eletrônicos,260.0
+328,2025-02-22,33,12,1,0.0,Cartão de crédito,18.0,18.0,2,2025,Cliente 033,Betim,22,Caneta (kit),Papelaria,18.0
+329,2025-12-01,19,9,3,0.1,Cartão de crédito,80.0,216.0,12,2025,Cliente 019,Sabará,29,Garrafa térmica,Casa,80.0
+330,2025-12-03,66,3,2,0.05,Cartão de débito,150.0,285.0,12,2025,Cliente 066,Contagem,57,Teclado,Eletrônicos,150.0
+331,2025-08-07,18,16,1,0.0,Cartão de crédito,290.0,290.0,8,2025,Cliente 018,Betim,24,Tênis,Vestuário,290.0
+332,2025-03-02,68,19,4,0.0,Cartão de crédito,260.0,1040.0,3,2025,Cliente 068,Contagem,26,Webcam,Eletrônicos,260.0
+333,2025-02-26,17,14,3,0.0,Cartão de crédito,75.0,225.0,2,2025,Cliente 017,Ibirité,19,Camiseta,Vestuário,75.0
+334,2025-04-14,44,18,3,0.1,Cartão de crédito,110.0,297.0,4,2025,Cliente 044,Contagem,37,Suporte notebook,Acessórios,110.0
+335,2025-07-30,81,18,4,0.05,Pix,110.0,418.0,7,2025,Cliente 081,Ribeirão das Neves,63,Suporte notebook,Acessórios,110.0
+336,2025-02-26,23,16,4,0.05,Cartão de crédito,290.0,1102.0,2,2025,Cliente 023,Belo Horizonte,49,Tênis,Vestuário,290.0
+337,2025-06-16,77,11,4,0.05,Pix,28.0,106.4,6,2025,Cliente 077,Contagem,52,Caderno,Papelaria,28.0
+338,2025-02-12,73,2,2,0.0,Cartão de débito,65.0,130.0,2,2025,Cliente 073,Ibirité,55,Mouse,Eletrônicos,65.0
+339,2025-07-17,91,1,4,0.0,Cartão de crédito,3200.0,12800.0,7,2025,Cliente 091,Ibirité,50,Notebook,Eletrônicos,3200.0
+340,2025-01-08,17,5,3,0.0,Cartão de débito,220.0,660.0,1,2025,Cliente 017,Ibirité,19,Fone Bluetooth,Eletrônicos,220.0
+341,2025-09-16,72,9,3,0.05,Cartão de crédito,80.0,228.0,9,2025,Cliente 072,Belo Horizonte,22,Garrafa térmica,Casa,80.0
+342,2025-01-21,94,15,4,0.0,Cartão de débito,160.0,640.0,1,2025,Cliente 094,Contagem,35,Moletom,Vestuário,160.0
+343,2025-03-13,77,10,1,0.0,Pix,180.0,180.0,3,2025,Cliente 077,Contagem,52,Mochila,Acessórios,180.0
+344,2025-03-05,19,1,2,0.0,Cartão de débito,3200.0,6400.0,3,2025,Cliente 019,Sabará,29,Notebook,Eletrônicos,3200.0
+345,2025-10-31,83,5,1,0.0,Cartão de crédito,220.0,220.0,10,2025,Cliente 083,Belo Horizonte,41,Fone Bluetooth,Eletrônicos,220.0
+346,2025-01-20,11,20,2,0.0,Pix,310.0,620.0,1,2025,Cliente 011,Ibirité,31,Headset,Eletrônicos,310.0
+347,2025-06-06,59,20,2,0.0,Pix,310.0,620.0,6,2025,Cliente 059,Sabará,42,Headset,Eletrônicos,310.0
+348,2025-08-04,50,8,4,0.0,Pix,95.0,380.0,8,2025,Cliente 050,Sabará,20,Luminária,Casa,95.0
+349,2025-07-08,54,17,4,0.05,Cartão de crédito,540.0,2052.0,7,2025,Cliente 054,Ibirité,32,Smartwatch,Eletrônicos,540.0
+350,2025-09-06,52,15,2,0.0,Cartão de crédito,160.0,320.0,9,2025,Cliente 052,Belo Horizonte,31,Moletom,Vestuário,160.0
+351,2025-10-21,4,19,2,0.0,Cartão de débito,260.0,520.0,10,2025,Cliente 004,Ibirité,18,Webcam,Eletrônicos,260.0
+352,2025-05-24,51,18,3,0.0,Cartão de crédito,110.0,330.0,5,2025,Cliente 051,Sabará,59,Suporte notebook,Acessórios,110.0
+353,2025-10-30,94,13,4,0.1,Cartão de crédito,45.0,162.0,10,2025,Cliente 094,Contagem,35,Agenda,Papelaria,45.0
+354,2025-04-27,44,8,4,0.0,Cartão de crédito,95.0,380.0,4,2025,Cliente 044,Contagem,37,Luminária,Casa,95.0
+355,2025-12-26,28,13,1,0.05,Cartão de débito,45.0,42.75,12,2025,Cliente 028,Sabará,54,Agenda,Papelaria,45.0
+356,2025-07-04,100,7,1,0.1,Cartão de débito,650.0,585.0,7,2025,Cliente 100,Betim,64,Mesa,Móveis,650.0
+357,2025-09-26,10,7,3,0.05,Pix,650.0,1852.5,9,2025,Cliente 010,Betim,51,Mesa,Móveis,650.0
+358,2025-11-16,49,13,2,0.0,Dinheiro,45.0,90.0,11,2025,Cliente 049,Nova Lima,57,Agenda,Papelaria,45.0
+359,2025-10-17,52,12,1,0.05,Cartão de crédito,18.0,17.1,10,2025,Cliente 052,Belo Horizonte,31,Caneta (kit),Papelaria,18.0
+360,2025-11-07,48,12,1,0.0,Cartão de débito,18.0,18.0,11,2025,Cliente 048,Ribeirão das Neves,29,Caneta (kit),Papelaria,18.0
+361,2025-07-15,93,8,2,0.0,Dinheiro,95.0,190.0,7,2025,Cliente 093,Sabará,47,Luminária,Casa,95.0
+362,2025-01-16,43,9,2,0.0,Cartão de crédito,80.0,160.0,1,2025,Cliente 043,Nova Lima,31,Garrafa térmica,Casa,80.0
+363,2025-06-29,98,1,3,0.0,Pix,3200.0,9600.0,6,2025,Cliente 098,Nova Lima,23,Notebook,Eletrônicos,3200.0
+364,2025-03-08,7,13,1,0.0,Cartão de crédito,45.0,45.0,3,2025,Cliente 007,Betim,55,Agenda,Papelaria,45.0
+365,2025-11-21,74,12,3,0.0,Pix,18.0,54.0,11,2025,Cliente 074,Betim,52,Caneta (kit),Papelaria,18.0
+366,2025-03-28,60,19,3,0.0,Cartão de débito,260.0,780.0,3,2025,Cliente 060,Nova Lima,55,Webcam,Eletrônicos,260.0
+367,2025-03-25,25,11,2,0.0,Pix,28.0,56.0,3,2025,Cliente 025,Sabará,59,Caderno,Papelaria,28.0
+368,2025-04-02,23,10,1,0.0,Cartão de crédito,180.0,180.0,4,2025,Cliente 023,Belo Horizonte,49,Mochila,Acessórios,180.0
+369,2025-08-23,72,2,3,0.1,Cartão de débito,65.0,175.5,8,2025,Cliente 072,Belo Horizonte,22,Mouse,Eletrônicos,65.0
+370,2025-07-28,64,4,3,0.0,Pix,950.0,2850.0,7,2025,Cliente 064,Ribeirão das Neves,37,Monitor,Eletrônicos,950.0
+371,2025-12-13,62,7,2,0.05,Cartão de crédito,650.0,1235.0,12,2025,Cliente 062,Sabará,49,Mesa,Móveis,650.0
+372,2025-06-01,6,8,2,0.0,Cartão de crédito,95.0,190.0,6,2025,Cliente 006,Ribeirão das Neves,55,Luminária,Casa,95.0
+373,2025-04-14,60,8,3,0.0,Cartão de crédito,95.0,285.0,4,2025,Cliente 060,Nova Lima,55,Luminária,Casa,95.0
+374,2025-01-18,99,8,2,0.0,Pix,95.0,190.0,1,2025,Cliente 099,Nova Lima,34,Luminária,Casa,95.0
+375,2025-01-03,2,16,2,0.0,Pix,290.0,580.0,1,2025,Cliente 002,Sabará,27,Tênis,Vestuário,290.0
+376,2025-05-17,47,3,2,0.0,Cartão de crédito,150.0,300.0,5,2025,Cliente 047,Ibirité,19,Teclado,Eletrônicos,150.0
+377,2025-12-04,50,7,2,0.0,Cartão de crédito,650.0,1300.0,12,2025,Cliente 050,Sabará,20,Mesa,Móveis,650.0
+378,2025-07-11,90,4,3,0.0,Cartão de crédito,950.0,2850.0,7,2025,Cliente 090,Sabará,32,Monitor,Eletrônicos,950.0
+379,2025-11-23,29,7,2,0.0,Pix,650.0,1300.0,11,2025,Cliente 029,Ibirité,45,Mesa,Móveis,650.0
+380,2025-02-07,48,14,2,0.0,Cartão de crédito,75.0,150.0,2,2025,Cliente 048,Ribeirão das Neves,29,Camiseta,Vestuário,75.0
+381,2025-02-04,72,1,3,0.0,Cartão de crédito,3200.0,9600.0,2,2025,Cliente 072,Belo Horizonte,22,Notebook,Eletrônicos,3200.0
+382,2025-11-01,7,7,2,0.0,Pix,650.0,1300.0,11,2025,Cliente 007,Betim,55,Mesa,Móveis,650.0
+383,2025-02-08,81,1,1,0.0,Cartão de crédito,3200.0,3200.0,2,2025,Cliente 081,Ribeirão das Neves,63,Notebook,Eletrônicos,3200.0
+384,2025-01-19,83,20,4,0.0,Pix,310.0,1240.0,1,2025,Cliente 083,Belo Horizonte,41,Headset,Eletrônicos,310.0
+385,2025-05-28,72,15,1,0.0,Cartão de crédito,160.0,160.0,5,2025,Cliente 072,Belo Horizonte,22,Moletom,Vestuário,160.0
+386,2025-12-04,65,5,3,0.0,Cartão de débito,220.0,660.0,12,2025,Cliente 065,Contagem,38,Fone Bluetooth,Eletrônicos,220.0
+387,2025-09-09,75,4,2,0.0,Cartão de crédito,950.0,1900.0,9,2025,Cliente 075,Nova Lima,51,Monitor,Eletrônicos,950.0
+388,2025-02-06,79,2,1,0.1,Cartão de crédito,65.0,58.5,2,2025,Cliente 079,Ibirité,61,Mouse,Eletrônicos,65.0
+389,2025-11-02,91,10,1,0.0,Pix,180.0,180.0,11,2025,Cliente 091,Ibirité,50,Mochila,Acessórios,180.0
+390,2025-11-04,43,16,4,0.0,Pix,290.0,1160.0,11,2025,Cliente 043,Nova Lima,31,Tênis,Vestuário,290.0
+391,2025-10-20,46,12,2,0.0,Pix,18.0,36.0,10,2025,Cliente 046,Ribeirão das Neves,58,Caneta (kit),Papelaria,18.0
+392,2025-11-26,64,18,2,0.15,Cartão de débito,110.0,187.0,11,2025,Cliente 064,Ribeirão das Neves,37,Suporte notebook,Acessórios,110.0
+393,2025-03-29,20,7,3,0.05,Cartão de débito,650.0,1852.5,3,2025,Cliente 020,Ibirité,23,Mesa,Móveis,650.0
+394,2025-12-24,86,6,1,0.05,Pix,780.0,741.0,12,2025,Cliente 086,Nova Lima,39,Cadeira,Móveis,780.0
+395,2025-04-28,78,10,3,0.15,Pix,180.0,459.0,4,2025,Cliente 078,Belo Horizonte,25,Mochila,Acessórios,180.0
+396,2025-10-20,64,5,2,0.0,Pix,220.0,440.0,10,2025,Cliente 064,Ribeirão das Neves,37,Fone Bluetooth,Eletrônicos,220.0
+397,2025-07-31,31,20,3,0.15,Cartão de crédito,310.0,790.5,7,2025,Cliente 031,Ibirité,45,Headset,Eletrônicos,310.0
+398,2025-10-12,35,4,1,0.0,Cartão de crédito,950.0,950.0,10,2025,Cliente 035,Ribeirão das Neves,56,Monitor,Eletrônicos,950.0
+399,2025-08-18,44,10,4,0.05,Cartão de crédito,180.0,684.0,8,2025,Cliente 044,Contagem,37,Mochila,Acessórios,180.0
+400,2025-08-23,67,11,1,0.0,Cartão de débito,28.0,28.0,8,2025,Cliente 067,Ribeirão das Neves,33,Caderno,Papelaria,28.0
+401,2025-08-13,78,2,3,0.0,Pix,65.0,195.0,8,2025,Cliente 078,Belo Horizonte,25,Mouse,Eletrônicos,65.0
+402,2025-10-12,68,10,3,0.1,Cartão de crédito,180.0,486.0,10,2025,Cliente 068,Contagem,26,Mochila,Acessórios,180.0
+403,2025-09-27,93,10,2,0.0,Cartão de crédito,180.0,360.0,9,2025,Cliente 093,Sabará,47,Mochila,Acessórios,180.0
+404,2025-02-19,97,6,1,0.15,Pix,780.0,663.0,2,2025,Cliente 097,Belo Horizonte,34,Cadeira,Móveis,780.0
+405,2025-10-29,71,3,2,0.0,Cartão de débito,150.0,300.0,10,2025,Cliente 071,Sabará,23,Teclado,Eletrônicos,150.0
+406,2025-07-15,38,1,4,0.05,Pix,3200.0,12160.0,7,2025,Cliente 038,Sabará,19,Notebook,Eletrônicos,3200.0
+407,2025-04-28,60,1,4,0.15,Cartão de crédito,3200.0,10880.0,4,2025,Cliente 060,Nova Lima,55,Notebook,Eletrônicos,3200.0
+408,2025-07-07,43,10,4,0.0,Cartão de crédito,180.0,720.0,7,2025,Cliente 043,Nova Lima,31,Mochila,Acessórios,180.0
+409,2025-12-19,63,2,1,0.1,Cartão de débito,65.0,58.5,12,2025,Cliente 063,Contagem,37,Mouse,Eletrônicos,65.0
+410,2025-11-10,82,20,3,0.0,Cartão de crédito,310.0,930.0,11,2025,Cliente 082,Ibirité,25,Headset,Eletrônicos,310.0
+411,2025-11-01,37,5,1,0.05,Pix,220.0,209.0,11,2025,Cliente 037,Ribeirão das Neves,46,Fone Bluetooth,Eletrônicos,220.0
+412,2025-06-18,51,14,3,0.0,Cartão de débito,75.0,225.0,6,2025,Cliente 051,Sabará,59,Camiseta,Vestuário,75.0
+413,2025-10-14,5,14,2,0.0,Cartão de débito,75.0,150.0,10,2025,Cliente 005,Ibirité,56,Camiseta,Vestuário,75.0
+414,2025-05-21,74,10,3,0.05,Cartão de crédito,180.0,513.0,5,2025,Cliente 074,Betim,52,Mochila,Acessórios,180.0
+415,2025-09-08,49,18,3,0.0,Cartão de débito,110.0,330.0,9,2025,Cliente 049,Nova Lima,57,Suporte notebook,Acessórios,110.0
+416,2025-08-22,46,3,4,0.0,Pix,150.0,600.0,8,2025,Cliente 046,Ribeirão das Neves,58,Teclado,Eletrônicos,150.0
+417,2025-04-02,54,5,2,0.0,Cartão de crédito,220.0,440.0,4,2025,Cliente 054,Ibirité,32,Fone Bluetooth,Eletrônicos,220.0
+418,2025-04-08,22,6,2,0.1,Cartão de débito,780.0,1404.0,4,2025,Cliente 022,Contagem,50,Cadeira,Móveis,780.0
+419,2025-01-23,60,3,3,0.0,Pix,150.0,450.0,1,2025,Cliente 060,Nova Lima,55,Teclado,Eletrônicos,150.0
+420,2025-02-21,75,6,1,0.05,Cartão de crédito,780.0,741.0,2,2025,Cliente 075,Nova Lima,51,Cadeira,Móveis,780.0
+421,2025-06-08,35,7,1,0.15,Dinheiro,650.0,552.5,6,2025,Cliente 035,Ribeirão das Neves,56,Mesa,Móveis,650.0
+422,2025-06-24,14,16,3,0.0,Cartão de débito,290.0,870.0,6,2025,Cliente 014,Sabará,40,Tênis,Vestuário,290.0
+423,2025-03-02,39,7,4,0.0,Cartão de débito,650.0,2600.0,3,2025,Cliente 039,Belo Horizonte,34,Mesa,Móveis,650.0
+424,2025-06-02,20,18,3,0.05,Cartão de crédito,110.0,313.5,6,2025,Cliente 020,Ibirité,23,Suporte notebook,Acessórios,110.0
+425,2025-08-09,38,16,4,0.0,Dinheiro,290.0,1160.0,8,2025,Cliente 038,Sabará,19,Tênis,Vestuário,290.0
+426,2025-03-26,63,19,1,0.0,Pix,260.0,260.0,3,2025,Cliente 063,Contagem,37,Webcam,Eletrônicos,260.0
+427,2025-05-04,12,3,2,0.05,Cartão de crédito,150.0,285.0,5,2025,Cliente 012,Ribeirão das Neves,55,Teclado,Eletrônicos,150.0
+428,2025-05-15,75,20,3,0.0,Cartão de crédito,310.0,930.0,5,2025,Cliente 075,Nova Lima,51,Headset,Eletrônicos,310.0
+429,2025-07-04,23,13,2,0.0,Cartão de débito,45.0,90.0,7,2025,Cliente 023,Belo Horizonte,49,Agenda,Papelaria,45.0
+430,2025-05-14,90,20,1,0.05,Cartão de débito,310.0,294.5,5,2025,Cliente 090,Sabará,32,Headset,Eletrônicos,310.0
+431,2025-09-26,74,8,1,0.0,Cartão de crédito,95.0,95.0,9,2025,Cliente 074,Betim,52,Luminária,Casa,95.0
+432,2025-04-30,28,20,4,0.0,Cartão de crédito,310.0,1240.0,4,2025,Cliente 028,Sabará,54,Headset,Eletrônicos,310.0
+433,2025-06-08,57,12,3,0.0,Cartão de crédito,18.0,54.0,6,2025,Cliente 057,Ibirité,24,Caneta (kit),Papelaria,18.0
+434,2025-05-19,12,2,2,0.1,Cartão de crédito,65.0,117.0,5,2025,Cliente 012,Ribeirão das Neves,55,Mouse,Eletrônicos,65.0
+435,2025-03-08,10,9,2,0.05,Cartão de crédito,80.0,152.0,3,2025,Cliente 010,Betim,51,Garrafa térmica,Casa,80.0
+436,2025-09-08,96,3,1,0.0,Pix,150.0,150.0,9,2025,Cliente 096,Contagem,22,Teclado,Eletrônicos,150.0
+437,2025-03-27,81,19,4,0.0,Cartão de crédito,260.0,1040.0,3,2025,Cliente 081,Ribeirão das Neves,63,Webcam,Eletrônicos,260.0
+438,2025-04-19,16,7,1,0.0,Cartão de débito,650.0,650.0,4,2025,Cliente 016,Sabará,45,Mesa,Móveis,650.0
+439,2025-10-17,29,5,4,0.0,Cartão de crédito,220.0,880.0,10,2025,Cliente 029,Ibirité,45,Fone Bluetooth,Eletrônicos,220.0
+440,2025-12-13,20,12,1,0.0,Cartão de débito,18.0,18.0,12,2025,Cliente 020,Ibirité,23,Caneta (kit),Papelaria,18.0
+441,2025-09-02,40,9,2,0.15,Cartão de crédito,80.0,136.0,9,2025,Cliente 040,Nova Lima,38,Garrafa térmica,Casa,80.0
+442,2025-12-01,30,2,2,0.0,Cartão de crédito,65.0,130.0,12,2025,Cliente 030,Ibirité,48,Mouse,Eletrônicos,65.0
+443,2025-11-08,33,17,4,0.1,Pix,540.0,1944.0,11,2025,Cliente 033,Betim,22,Smartwatch,Eletrônicos,540.0
+444,2025-06-25,53,17,1,0.0,Cartão de crédito,540.0,540.0,6,2025,Cliente 053,Contagem,62,Smartwatch,Eletrônicos,540.0
+445,2025-10-09,19,15,2,0.0,Cartão de crédito,160.0,320.0,10,2025,Cliente 019,Sabará,29,Moletom,Vestuário,160.0
+446,2025-04-30,89,13,2,0.0,Pix,45.0,90.0,4,2025,Cliente 089,Sabará,29,Agenda,Papelaria,45.0
+447,2025-06-18,73,9,2,0.0,Pix,80.0,160.0,6,2025,Cliente 073,Ibirité,55,Garrafa térmica,Casa,80.0
+448,2025-07-15,77,11,1,0.05,Cartão de crédito,28.0,26.6,7,2025,Cliente 077,Contagem,52,Caderno,Papelaria,28.0
+449,2025-12-17,17,11,4,0.15,Cartão de crédito,28.0,95.2,12,2025,Cliente 017,Ibirité,19,Caderno,Papelaria,28.0
+450,2025-11-06,71,4,2,0.1,Cartão de crédito,950.0,1710.0,11,2025,Cliente 071,Sabará,23,Monitor,Eletrônicos,950.0
+451,2025-06-28,84,2,2,0.0,Pix,65.0,130.0,6,2025,Cliente 084,Sabará,51,Mouse,Eletrônicos,65.0
+452,2025-08-27,18,6,2,0.05,Cartão de crédito,780.0,1482.0,8,2025,Cliente 018,Betim,24,Cadeira,Móveis,780.0
+453,2025-03-15,76,10,4,0.0,Cartão de crédito,180.0,720.0,3,2025,Cliente 076,Ibirité,40,Mochila,Acessórios,180.0
+454,2025-10-21,36,4,2,0.1,Cartão de crédito,950.0,1710.0,10,2025,Cliente 036,Betim,32,Monitor,Eletrônicos,950.0
+455,2025-07-21,79,3,2,0.0,Cartão de crédito,150.0,300.0,7,2025,Cliente 079,Ibirité,61,Teclado,Eletrônicos,150.0
+456,2025-07-14,48,18,2,0.0,Pix,110.0,220.0,7,2025,Cliente 048,Ribeirão das Neves,29,Suporte notebook,Acessórios,110.0
+457,2025-10-07,81,8,2,0.0,Cartão de débito,95.0,190.0,10,2025,Cliente 081,Ribeirão das Neves,63,Luminária,Casa,95.0
+458,2025-08-20,15,12,1,0.0,Pix,18.0,18.0,8,2025,Cliente 015,Sabará,42,Caneta (kit),Papelaria,18.0
+459,2025-01-27,39,11,3,0.0,Cartão de crédito,28.0,84.0,1,2025,Cliente 039,Belo Horizonte,34,Caderno,Papelaria,28.0
+460,2025-04-16,28,15,1,0.1,Pix,160.0,144.0,4,2025,Cliente 028,Sabará,54,Moletom,Vestuário,160.0
+461,2025-03-06,25,15,1,0.05,Cartão de crédito,160.0,152.0,3,2025,Cliente 025,Sabará,59,Moletom,Vestuário,160.0
+462,2025-09-26,31,6,1,0.15,Pix,780.0,663.0,9,2025,Cliente 031,Ibirité,45,Cadeira,Móveis,780.0
+463,2025-01-13,39,17,2,0.0,Cartão de débito,540.0,1080.0,1,2025,Cliente 039,Belo Horizonte,34,Smartwatch,Eletrônicos,540.0
+464,2025-03-15,13,8,4,0.0,Cartão de crédito,95.0,380.0,3,2025,Cliente 013,Sabará,44,Luminária,Casa,95.0
+465,2025-08-07,71,17,3,0.0,Cartão de crédito,540.0,1620.0,8,2025,Cliente 071,Sabará,23,Smartwatch,Eletrônicos,540.0
+466,2025-09-11,56,9,4,0.0,Pix,80.0,320.0,9,2025,Cliente 056,Betim,49,Garrafa térmica,Casa,80.0
+467,2025-07-03,83,3,2,0.0,Pix,150.0,300.0,7,2025,Cliente 083,Belo Horizonte,41,Teclado,Eletrônicos,150.0
+468,2025-11-11,71,16,4,0.0,Cartão de crédito,290.0,1160.0,11,2025,Cliente 071,Sabará,23,Tênis,Vestuário,290.0
+469,2025-12-02,15,1,1,0.0,Cartão de crédito,3200.0,3200.0,12,2025,Cliente 015,Sabará,42,Notebook,Eletrônicos,3200.0
+470,2025-02-18,7,16,3,0.0,Cartão de crédito,290.0,870.0,2,2025,Cliente 007,Betim,55,Tênis,Vestuário,290.0
+471,2025-12-14,43,1,4,0.0,Dinheiro,3200.0,12800.0,12,2025,Cliente 043,Nova Lima,31,Notebook,Eletrônicos,3200.0
+472,2025-08-13,49,5,3,0.05,Cartão de crédito,220.0,627.0,8,2025,Cliente 049,Nova Lima,57,Fone Bluetooth,Eletrônicos,220.0
+473,2025-08-21,25,13,4,0.0,Dinheiro,45.0,180.0,8,2025,Cliente 025,Sabará,59,Agenda,Papelaria,45.0
+474,2025-02-04,79,19,2,0.1,Pix,260.0,468.0,2,2025,Cliente 079,Ibirité,61,Webcam,Eletrônicos,260.0
+475,2025-08-15,59,9,1,0.0,Cartão de débito,80.0,80.0,8,2025,Cliente 059,Sabará,42,Garrafa térmica,Casa,80.0
+476,2025-09-22,75,3,4,0.1,Cartão de crédito,150.0,540.0,9,2025,Cliente 075,Nova Lima,51,Teclado,Eletrônicos,150.0
+477,2025-07-31,11,5,1,0.05,Cartão de crédito,220.0,209.0,7,2025,Cliente 011,Ibirité,31,Fone Bluetooth,Eletrônicos,220.0
+478,2025-01-31,82,18,4,0.05,Dinheiro,110.0,418.0,1,2025,Cliente 082,Ibirité,25,Suporte notebook,Acessórios,110.0
+479,2025-07-10,21,15,3,0.05,Cartão de crédito,160.0,456.0,7,2025,Cliente 021,Ibirité,39,Moletom,Vestuário,160.0
+480,2025-12-08,45,3,4,0.1,Cartão de débito,150.0,540.0,12,2025,Cliente 045,Betim,65,Teclado,Eletrônicos,150.0
+481,2025-09-22,44,8,2,0.05,Cartão de crédito,95.0,180.5,9,2025,Cliente 044,Contagem,37,Luminária,Casa,95.0
+482,2025-02-20,83,6,4,0.0,Pix,780.0,3120.0,2,2025,Cliente 083,Belo Horizonte,41,Cadeira,Móveis,780.0
+483,2025-12-17,28,4,1,0.0,Cartão de crédito,950.0,950.0,12,2025,Cliente 028,Sabará,54,Monitor,Eletrônicos,950.0
+484,2025-12-16,25,17,2,0.05,Cartão de crédito,540.0,1026.0,12,2025,Cliente 025,Sabará,59,Smartwatch,Eletrônicos,540.0
+485,2025-03-03,34,13,1,0.0,Cartão de débito,45.0,45.0,3,2025,Cliente 034,Ibirité,44,Agenda,Papelaria,45.0
+486,2025-10-20,37,4,4,0.0,Cartão de débito,950.0,3800.0,10,2025,Cliente 037,Ribeirão das Neves,46,Monitor,Eletrônicos,950.0
+487,2025-05-29,19,14,3,0.0,Pix,75.0,225.0,5,2025,Cliente 019,Sabará,29,Camiseta,Vestuário,75.0
+488,2025-08-05,18,9,4,0.0,Pix,80.0,320.0,8,2025,Cliente 018,Betim,24,Garrafa térmica,Casa,80.0
+489,2025-06-12,24,2,4,0.0,Pix,65.0,260.0,6,2025,Cliente 024,Ribeirão das Neves,40,Mouse,Eletrônicos,65.0
+490,2025-10-13,47,9,2,0.05,Cartão de crédito,80.0,152.0,10,2025,Cliente 047,Ibirité,19,Garrafa térmica,Casa,80.0
+491,2025-12-30,35,4,1,0.05,Pix,950.0,902.5,12,2025,Cliente 035,Ribeirão das Neves,56,Monitor,Eletrônicos,950.0
+492,2025-10-18,40,5,4,0.1,Cartão de crédito,220.0,792.0,10,2025,Cliente 040,Nova Lima,38,Fone Bluetooth,Eletrônicos,220.0
+493,2025-12-06,72,18,2,0.0,Cartão de crédito,110.0,220.0,12,2025,Cliente 072,Belo Horizonte,22,Suporte notebook,Acessórios,110.0
+494,2025-12-12,25,15,1,0.0,Cartão de débito,160.0,160.0,12,2025,Cliente 025,Sabará,59,Moletom,Vestuário,160.0
+495,2025-02-02,91,3,4,0.0,Pix,150.0,600.0,2,2025,Cliente 091,Ibirité,50,Teclado,Eletrônicos,150.0
+496,2025-04-03,76,18,4,0.0,Cartão de crédito,110.0,440.0,4,2025,Cliente 076,Ibirité,40,Suporte notebook,Acessórios,110.0
+497,2025-09-21,18,12,2,0.05,Pix,18.0,34.2,9,2025,Cliente 018,Betim,24,Caneta (kit),Papelaria,18.0
+498,2025-08-04,32,18,4,0.0,Cartão de débito,110.0,440.0,8,2025,Cliente 032,Belo Horizonte,44,Suporte notebook,Acessórios,110.0
+499,2025-01-19,19,15,1,0.15,Pix,160.0,136.0,1,2025,Cliente 019,Sabará,29,Moletom,Vestuário,160.0
+500,2025-02-04,28,7,1,0.0,Pix,650.0,650.0,2,2025,Cliente 028,Sabará,54,Mesa,Móveis,650.0
+501,2025-07-09,37,11,2,0.1,Pix,28.0,50.4,7,2025,Cliente 037,Ribeirão das Neves,46,Caderno,Papelaria,28.0
+502,2025-08-13,14,11,3,0.0,Cartão de débito,28.0,84.0,8,2025,Cliente 014,Sabará,40,Caderno,Papelaria,28.0
+503,2025-03-03,2,15,1,0.0,Pix,160.0,160.0,3,2025,Cliente 002,Sabará,27,Moletom,Vestuário,160.0
+504,2025-03-04,44,5,1,0.05,Cartão de crédito,220.0,209.0,3,2025,Cliente 044,Contagem,37,Fone Bluetooth,Eletrônicos,220.0
+505,2025-02-17,71,7,3,0.0,Cartão de crédito,650.0,1950.0,2,2025,Cliente 071,Sabará,23,Mesa,Móveis,650.0
+506,2025-07-26,31,5,4,0.05,Cartão de débito,220.0,836.0,7,2025,Cliente 031,Ibirité,45,Fone Bluetooth,Eletrônicos,220.0
+507,2025-01-03,87,6,3,0.0,Pix,780.0,2340.0,1,2025,Cliente 087,Betim,25,Cadeira,Móveis,780.0
+508,2025-07-28,37,4,4,0.0,Pix,950.0,3800.0,7,2025,Cliente 037,Ribeirão das Neves,46,Monitor,Eletrônicos,950.0
+509,2025-06-23,91,1,4,0.0,Cartão de crédito,3200.0,12800.0,6,2025,Cliente 091,Ibirité,50,Notebook,Eletrônicos,3200.0
+510,2025-06-20,24,19,3,0.05,Pix,260.0,741.0,6,2025,Cliente 024,Ribeirão das Neves,40,Webcam,Eletrônicos,260.0
+511,2025-09-05,54,2,3,0.0,Cartão de crédito,65.0,195.0,9,2025,Cliente 054,Ibirité,32,Mouse,Eletrônicos,65.0
+512,2025-07-10,77,18,4,0.1,Cartão de crédito,110.0,396.0,7,2025,Cliente 077,Contagem,52,Suporte notebook,Acessórios,110.0
+513,2025-09-23,6,1,2,0.05,Cartão de crédito,3200.0,6080.0,9,2025,Cliente 006,Ribeirão das Neves,55,Notebook,Eletrônicos,3200.0
+514,2025-10-06,94,16,1,0.05,Pix,290.0,275.5,10,2025,Cliente 094,Contagem,35,Tênis,Vestuário,290.0
+515,2025-12-02,37,7,4,0.0,Cartão de crédito,650.0,2600.0,12,2025,Cliente 037,Ribeirão das Neves,46,Mesa,Móveis,650.0
+516,2025-10-19,50,11,2,0.05,Pix,28.0,53.2,10,2025,Cliente 050,Sabará,20,Caderno,Papelaria,28.0
+517,2025-07-08,63,6,4,0.1,Cartão de crédito,780.0,2808.0,7,2025,Cliente 063,Contagem,37,Cadeira,Móveis,780.0
+518,2025-06-29,65,10,2,0.0,Pix,180.0,360.0,6,2025,Cliente 065,Contagem,38,Mochila,Acessórios,180.0
+519,2025-03-28,3,10,4,0.0,Dinheiro,180.0,720.0,3,2025,Cliente 003,Nova Lima,56,Mochila,Acessórios,180.0
+520,2025-08-07,87,11,1,0.0,Cartão de crédito,28.0,28.0,8,2025,Cliente 087,Betim,25,Caderno,Papelaria,28.0
+521,2025-02-20,63,8,3,0.0,Pix,95.0,285.0,2,2025,Cliente 063,Contagem,37,Luminária,Casa,95.0
+522,2025-12-06,100,11,2,0.05,Pix,28.0,53.2,12,2025,Cliente 100,Betim,64,Caderno,Papelaria,28.0
+523,2025-11-05,48,17,2,0.0,Pix,540.0,1080.0,11,2025,Cliente 048,Ribeirão das Neves,29,Smartwatch,Eletrônicos,540.0
+524,2025-02-13,62,9,2,0.0,Pix,80.0,160.0,2,2025,Cliente 062,Sabará,49,Garrafa térmica,Casa,80.0
+525,2025-10-14,45,8,4,0.0,Pix,95.0,380.0,10,2025,Cliente 045,Betim,65,Luminária,Casa,95.0
+526,2025-02-12,89,3,2,0.0,Cartão de débito,150.0,300.0,2,2025,Cliente 089,Sabará,29,Teclado,Eletrônicos,150.0
+527,2025-09-21,84,8,4,0.0,Cartão de crédito,95.0,380.0,9,2025,Cliente 084,Sabará,51,Luminária,Casa,95.0
+528,2025-02-02,91,3,2,0.1,Pix,150.0,270.0,2,2025,Cliente 091,Ibirité,50,Teclado,Eletrônicos,150.0
+529,2025-06-28,51,4,1,0.05,Cartão de crédito,950.0,902.5,6,2025,Cliente 051,Sabará,59,Monitor,Eletrônicos,950.0
+530,2025-08-29,80,20,4,0.0,Pix,310.0,1240.0,8,2025,Cliente 080,Nova Lima,42,Headset,Eletrônicos,310.0
+531,2025-09-24,36,2,1,0.05,Dinheiro,65.0,61.75,9,2025,Cliente 036,Betim,32,Mouse,Eletrônicos,65.0
+532,2025-06-02,47,10,2,0.0,Pix,180.0,360.0,6,2025,Cliente 047,Ibirité,19,Mochila,Acessórios,180.0
+533,2025-12-03,77,17,4,0.0,Cartão de crédito,540.0,2160.0,12,2025,Cliente 077,Contagem,52,Smartwatch,Eletrônicos,540.0
+534,2025-10-10,9,20,4,0.0,Cartão de débito,310.0,1240.0,10,2025,Cliente 009,Belo Horizonte,40,Headset,Eletrônicos,310.0
+535,2025-03-18,72,3,4,0.15,Pix,150.0,510.0,3,2025,Cliente 072,Belo Horizonte,22,Teclado,Eletrônicos,150.0
+536,2025-09-02,2,4,2,0.05,Pix,950.0,1805.0,9,2025,Cliente 002,Sabará,27,Monitor,Eletrônicos,950.0
+537,2025-09-24,59,8,4,0.05,Cartão de crédito,95.0,361.0,9,2025,Cliente 059,Sabará,42,Luminária,Casa,95.0
+538,2025-05-02,48,12,2,0.0,Cartão de débito,18.0,36.0,5,2025,Cliente 048,Ribeirão das Neves,29,Caneta (kit),Papelaria,18.0
+539,2025-09-27,47,20,3,0.0,Cartão de crédito,310.0,930.0,9,2025,Cliente 047,Ibirité,19,Headset,Eletrônicos,310.0
+540,2025-11-24,50,5,3,0.05,Cartão de crédito,220.0,627.0,11,2025,Cliente 050,Sabará,20,Fone Bluetooth,Eletrônicos,220.0
+541,2025-10-26,50,4,1,0.0,Cartão de débito,950.0,950.0,10,2025,Cliente 050,Sabará,20,Monitor,Eletrônicos,950.0
+542,2025-10-06,41,6,2,0.1,Cartão de débito,780.0,1404.0,10,2025,Cliente 041,Belo Horizonte,65,Cadeira,Móveis,780.0
+543,2025-08-20,46,18,2,0.05,Cartão de crédito,110.0,209.0,8,2025,Cliente 046,Ribeirão das Neves,58,Suporte notebook,Acessórios,110.0
+544,2025-04-09,57,1,2,0.0,Cartão de crédito,3200.0,6400.0,4,2025,Cliente 057,Ibirité,24,Notebook,Eletrônicos,3200.0
+545,2025-10-18,77,8,2,0.05,Cartão de crédito,95.0,180.5,10,2025,Cliente 077,Contagem,52,Luminária,Casa,95.0
+546,2025-05-13,56,3,3,0.15,Pix,150.0,382.5,5,2025,Cliente 056,Betim,49,Teclado,Eletrônicos,150.0
+547,2025-07-14,65,4,1,0.0,Cartão de débito,950.0,950.0,7,2025,Cliente 065,Contagem,38,Monitor,Eletrônicos,950.0
+548,2025-04-25,84,19,1,0.05,Pix,260.0,247.0,4,2025,Cliente 084,Sabará,51,Webcam,Eletrônicos,260.0
+549,2025-04-25,99,1,4,0.1,Pix,3200.0,11520.0,4,2025,Cliente 099,Nova Lima,34,Notebook,Eletrônicos,3200.0
+550,2025-02-27,11,7,2,0.0,Cartão de débito,650.0,1300.0,2,2025,Cliente 011,Ibirité,31,Mesa,Móveis,650.0
+551,2025-12-17,72,19,3,0.1,Pix,260.0,702.0,12,2025,Cliente 072,Belo Horizonte,22,Webcam,Eletrônicos,260.0
+552,2025-02-23,23,13,3,0.0,Pix,45.0,135.0,2,2025,Cliente 023,Belo Horizonte,49,Agenda,Papelaria,45.0
+553,2025-02-01,20,2,3,0.05,Pix,65.0,185.25,2,2025,Cliente 020,Ibirité,23,Mouse,Eletrônicos,65.0
+554,2025-12-08,80,10,2,0.05,Cartão de crédito,180.0,342.0,12,2025,Cliente 080,Nova Lima,42,Mochila,Acessórios,180.0
+555,2025-07-22,7,20,2,0.05,Cartão de débito,310.0,589.0,7,2025,Cliente 007,Betim,55,Headset,Eletrônicos,310.0
+556,2025-06-09,85,9,4,0.0,Pix,80.0,320.0,6,2025,Cliente 085,Nova Lima,41,Garrafa térmica,Casa,80.0
+557,2025-09-27,78,11,4,0.05,Pix,28.0,106.4,9,2025,Cliente 078,Belo Horizonte,25,Caderno,Papelaria,28.0
+558,2025-05-20,100,11,2,0.0,Cartão de crédito,28.0,56.0,5,2025,Cliente 100,Betim,64,Caderno,Papelaria,28.0
+559,2025-02-16,67,14,3,0.0,Dinheiro,75.0,225.0,2,2025,Cliente 067,Ribeirão das Neves,33,Camiseta,Vestuário,75.0
+560,2025-09-24,88,4,4,0.0,Pix,950.0,3800.0,9,2025,Cliente 088,Contagem,36,Monitor,Eletrônicos,950.0
+561,2025-03-06,12,17,1,0.0,Dinheiro,540.0,540.0,3,2025,Cliente 012,Ribeirão das Neves,55,Smartwatch,Eletrônicos,540.0
+562,2025-07-21,89,20,4,0.0,Cartão de débito,310.0,1240.0,7,2025,Cliente 089,Sabará,29,Headset,Eletrônicos,310.0
+563,2025-12-13,17,3,2,0.0,Pix,150.0,300.0,12,2025,Cliente 017,Ibirité,19,Teclado,Eletrônicos,150.0
+564,2025-12-08,32,17,4,0.1,Cartão de débito,540.0,1944.0,12,2025,Cliente 032,Belo Horizonte,44,Smartwatch,Eletrônicos,540.0
+565,2025-05-12,13,17,3,0.0,Cartão de crédito,540.0,1620.0,5,2025,Cliente 013,Sabará,44,Smartwatch,Eletrônicos,540.0
+566,2025-10-12,41,15,4,0.0,Cartão de crédito,160.0,640.0,10,2025,Cliente 041,Belo Horizonte,65,Moletom,Vestuário,160.0
+567,2025-08-12,75,8,1,0.0,Cartão de crédito,95.0,95.0,8,2025,Cliente 075,Nova Lima,51,Luminária,Casa,95.0
+568,2025-06-24,27,10,1,0.0,Cartão de débito,180.0,180.0,6,2025,Cliente 027,Contagem,21,Mochila,Acessórios,180.0
+569,2025-02-21,83,17,4,0.05,Cartão de débito,540.0,2052.0,2,2025,Cliente 083,Belo Horizonte,41,Smartwatch,Eletrônicos,540.0
+570,2025-05-18,61,4,3,0.0,Cartão de débito,950.0,2850.0,5,2025,Cliente 061,Ribeirão das Neves,65,Monitor,Eletrônicos,950.0
+571,2025-08-26,63,17,3,0.0,Dinheiro,540.0,1620.0,8,2025,Cliente 063,Contagem,37,Smartwatch,Eletrônicos,540.0
+572,2025-12-27,94,19,1,0.15,Cartão de crédito,260.0,221.0,12,2025,Cliente 094,Contagem,35,Webcam,Eletrônicos,260.0
+573,2025-01-02,44,14,1,0.1,Cartão de débito,75.0,67.5,1,2025,Cliente 044,Contagem,37,Camiseta,Vestuário,75.0
+574,2025-09-19,35,7,4,0.05,Cartão de débito,650.0,2470.0,9,2025,Cliente 035,Ribeirão das Neves,56,Mesa,Móveis,650.0
+575,2025-11-05,100,12,2,0.1,Pix,18.0,32.4,11,2025,Cliente 100,Betim,64,Caneta (kit),Papelaria,18.0
+576,2025-12-14,56,2,3,0.1,Pix,65.0,175.5,12,2025,Cliente 056,Betim,49,Mouse,Eletrônicos,65.0
+577,2025-06-04,62,19,2,0.0,Cartão de crédito,260.0,520.0,6,2025,Cliente 062,Sabará,49,Webcam,Eletrônicos,260.0
+578,2025-02-13,30,7,2,0.05,Cartão de débito,650.0,1235.0,2,2025,Cliente 030,Ibirité,48,Mesa,Móveis,650.0
+579,2025-04-09,22,2,1,0.05,Pix,65.0,61.75,4,2025,Cliente 022,Contagem,50,Mouse,Eletrônicos,65.0
+580,2025-11-07,17,16,4,0.0,Cartão de crédito,290.0,1160.0,11,2025,Cliente 017,Ibirité,19,Tênis,Vestuário,290.0
+581,2025-11-17,23,14,4,0.0,Pix,75.0,300.0,11,2025,Cliente 023,Belo Horizonte,49,Camiseta,Vestuário,75.0
+582,2025-08-21,20,13,1,0.0,Cartão de crédito,45.0,45.0,8,2025,Cliente 020,Ibirité,23,Agenda,Papelaria,45.0
+583,2025-02-14,75,2,2,0.05,Cartão de crédito,65.0,123.5,2,2025,Cliente 075,Nova Lima,51,Mouse,Eletrônicos,65.0
+584,2025-02-14,6,16,3,0.05,Pix,290.0,826.5,2,2025,Cliente 006,Ribeirão das Neves,55,Tênis,Vestuário,290.0
+585,2025-06-24,63,13,2,0.05,Cartão de débito,45.0,85.5,6,2025,Cliente 063,Contagem,37,Agenda,Papelaria,45.0
+586,2025-08-03,95,16,3,0.0,Pix,290.0,870.0,8,2025,Cliente 095,Ribeirão das Neves,64,Tênis,Vestuário,290.0
+587,2025-01-12,77,17,2,0.0,Cartão de débito,540.0,1080.0,1,2025,Cliente 077,Contagem,52,Smartwatch,Eletrônicos,540.0
+588,2025-09-08,41,5,1,0.0,Pix,220.0,220.0,9,2025,Cliente 041,Belo Horizonte,65,Fone Bluetooth,Eletrônicos,220.0
+589,2025-07-18,6,5,2,0.0,Dinheiro,220.0,440.0,7,2025,Cliente 006,Ribeirão das Neves,55,Fone Bluetooth,Eletrônicos,220.0
+590,2025-01-05,84,19,3,0.1,Cartão de crédito,260.0,702.0,1,2025,Cliente 084,Sabará,51,Webcam,Eletrônicos,260.0
+591,2025-02-04,1,11,1,0.1,Pix,28.0,25.2,2,2025,Cliente 001,Betim,57,Caderno,Papelaria,28.0
+592,2025-06-15,69,9,4,0.1,Pix,80.0,288.0,6,2025,Cliente 069,Betim,34,Garrafa térmica,Casa,80.0
+593,2025-09-21,68,6,1,0.1,Pix,780.0,702.0,9,2025,Cliente 068,Contagem,26,Cadeira,Móveis,780.0
+594,2025-10-29,20,13,1,0.15,Cartão de crédito,45.0,38.25,10,2025,Cliente 020,Ibirité,23,Agenda,Papelaria,45.0
+595,2025-06-07,74,16,3,0.0,Cartão de débito,290.0,870.0,6,2025,Cliente 074,Betim,52,Tênis,Vestuário,290.0
+596,2025-04-18,18,1,3,0.0,Cartão de crédito,3200.0,9600.0,4,2025,Cliente 018,Betim,24,Notebook,Eletrônicos,3200.0
+597,2025-12-20,23,12,2,0.0,Cartão de crédito,18.0,36.0,12,2025,Cliente 023,Belo Horizonte,49,Caneta (kit),Papelaria,18.0
+598,2025-06-17,82,20,2,0.0,Cartão de crédito,310.0,620.0,6,2025,Cliente 082,Ibirité,25,Headset,Eletrônicos,310.0
+599,2025-04-26,98,6,1,0.0,Cartão de crédito,780.0,780.0,4,2025,Cliente 098,Nova Lima,23,Cadeira,Móveis,780.0
+600,2025-06-11,27,6,3,0.0,Cartão de crédito,780.0,2340.0,6,2025,Cliente 027,Contagem,21,Cadeira,Móveis,780.0
+601,2025-01-05,93,18,2,0.15,Cartão de crédito,110.0,187.0,1,2025,Cliente 093,Sabará,47,Suporte notebook,Acessórios,110.0
+602,2025-04-21,92,2,1,0.0,Cartão de crédito,65.0,65.0,4,2025,Cliente 092,Sabará,48,Mouse,Eletrônicos,65.0
+603,2025-07-08,77,8,2,0.15,Dinheiro,95.0,161.5,7,2025,Cliente 077,Contagem,52,Luminária,Casa,95.0
+604,2025-12-02,15,10,4,0.05,Cartão de crédito,180.0,684.0,12,2025,Cliente 015,Sabará,42,Mochila,Acessórios,180.0
+605,2025-09-27,30,16,2,0.05,Pix,290.0,551.0,9,2025,Cliente 030,Ibirité,48,Tênis,Vestuário,290.0
+606,2025-10-13,68,3,4,0.05,Pix,150.0,570.0,10,2025,Cliente 068,Contagem,26,Teclado,Eletrônicos,150.0
+607,2025-07-18,100,9,2,0.0,Cartão de crédito,80.0,160.0,7,2025,Cliente 100,Betim,64,Garrafa térmica,Casa,80.0
+608,2025-02-10,82,4,1,0.05,Pix,950.0,902.5,2,2025,Cliente 082,Ibirité,25,Monitor,Eletrônicos,950.0
+609,2025-05-23,43,16,2,0.0,Cartão de débito,290.0,580.0,5,2025,Cliente 043,Nova Lima,31,Tênis,Vestuário,290.0
+610,2025-12-30,24,13,2,0.1,Cartão de crédito,45.0,81.0,12,2025,Cliente 024,Ribeirão das Neves,40,Agenda,Papelaria,45.0
+611,2025-01-17,97,10,1,0.0,Cartão de crédito,180.0,180.0,1,2025,Cliente 097,Belo Horizonte,34,Mochila,Acessórios,180.0
+612,2025-11-17,28,8,3,0.0,Cartão de débito,95.0,285.0,11,2025,Cliente 028,Sabará,54,Luminária,Casa,95.0
+613,2025-09-07,35,4,2,0.05,Pix,950.0,1805.0,9,2025,Cliente 035,Ribeirão das Neves,56,Monitor,Eletrônicos,950.0
+614,2025-04-14,97,19,3,0.05,Cartão de débito,260.0,741.0,4,2025,Cliente 097,Belo Horizonte,34,Webcam,Eletrônicos,260.0
+615,2025-10-11,57,13,2,0.0,Pix,45.0,90.0,10,2025,Cliente 057,Ibirité,24,Agenda,Papelaria,45.0
+616,2025-11-02,27,7,2,0.05,Cartão de crédito,650.0,1235.0,11,2025,Cliente 027,Contagem,21,Mesa,Móveis,650.0
+617,2025-01-16,1,9,2,0.0,Cartão de débito,80.0,160.0,1,2025,Cliente 001,Betim,57,Garrafa térmica,Casa,80.0
+618,2025-02-08,43,15,1,0.05,Cartão de débito,160.0,152.0,2,2025,Cliente 043,Nova Lima,31,Moletom,Vestuário,160.0
+619,2025-08-31,99,15,3,0.0,Cartão de débito,160.0,480.0,8,2025,Cliente 099,Nova Lima,34,Moletom,Vestuário,160.0
+620,2025-12-31,44,10,1,0.0,Cartão de crédito,180.0,180.0,12,2025,Cliente 044,Contagem,37,Mochila,Acessórios,180.0
+621,2025-01-09,70,7,3,0.0,Cartão de débito,650.0,1950.0,1,2025,Cliente 070,Ibirité,19,Mesa,Móveis,650.0
+622,2025-08-31,26,14,4,0.0,Cartão de crédito,75.0,300.0,8,2025,Cliente 026,Nova Lima,45,Camiseta,Vestuário,75.0
+623,2025-02-19,78,14,4,0.0,Cartão de crédito,75.0,300.0,2,2025,Cliente 078,Belo Horizonte,25,Camiseta,Vestuário,75.0
+624,2025-08-26,78,12,2,0.0,Pix,18.0,36.0,8,2025,Cliente 078,Belo Horizonte,25,Caneta (kit),Papelaria,18.0
+625,2025-08-16,61,2,2,0.0,Pix,65.0,130.0,8,2025,Cliente 061,Ribeirão das Neves,65,Mouse,Eletrônicos,65.0
+626,2025-02-03,78,10,4,0.0,Cartão de crédito,180.0,720.0,2,2025,Cliente 078,Belo Horizonte,25,Mochila,Acessórios,180.0
+627,2025-09-06,58,13,2,0.0,Pix,45.0,90.0,9,2025,Cliente 058,Belo Horizonte,44,Agenda,Papelaria,45.0
+628,2025-11-24,38,20,2,0.0,Cartão de crédito,310.0,620.0,11,2025,Cliente 038,Sabará,19,Headset,Eletrônicos,310.0
+629,2025-11-12,74,11,4,0.05,Cartão de débito,28.0,106.4,11,2025,Cliente 074,Betim,52,Caderno,Papelaria,28.0
+630,2025-01-11,84,7,4,0.1,Cartão de débito,650.0,2340.0,1,2025,Cliente 084,Sabará,51,Mesa,Móveis,650.0
+631,2025-03-31,85,12,4,0.0,Pix,18.0,72.0,3,2025,Cliente 085,Nova Lima,41,Caneta (kit),Papelaria,18.0
+632,2025-03-29,22,4,1,0.1,Cartão de débito,950.0,855.0,3,2025,Cliente 022,Contagem,50,Monitor,Eletrônicos,950.0
+633,2025-06-15,68,2,4,0.0,Pix,65.0,260.0,6,2025,Cliente 068,Contagem,26,Mouse,Eletrônicos,65.0
+634,2025-02-22,1,14,1,0.0,Cartão de crédito,75.0,75.0,2,2025,Cliente 001,Betim,57,Camiseta,Vestuário,75.0
+635,2025-11-08,58,20,3,0.05,Cartão de débito,310.0,883.5,11,2025,Cliente 058,Belo Horizonte,44,Headset,Eletrônicos,310.0
+636,2025-10-11,58,17,4,0.05,Pix,540.0,2052.0,10,2025,Cliente 058,Belo Horizonte,44,Smartwatch,Eletrônicos,540.0
+637,2025-10-23,37,12,3,0.1,Pix,18.0,48.6,10,2025,Cliente 037,Ribeirão das Neves,46,Caneta (kit),Papelaria,18.0
+638,2025-03-14,100,1,4,0.0,Pix,3200.0,12800.0,3,2025,Cliente 100,Betim,64,Notebook,Eletrônicos,3200.0
+639,2025-01-06,89,20,2,0.05,Cartão de crédito,310.0,589.0,1,2025,Cliente 089,Sabará,29,Headset,Eletrônicos,310.0
+640,2025-11-29,4,9,2,0.0,Cartão de débito,80.0,160.0,11,2025,Cliente 004,Ibirité,18,Garrafa térmica,Casa,80.0
+641,2025-04-16,21,6,2,0.0,Pix,780.0,1560.0,4,2025,Cliente 021,Ibirité,39,Cadeira,Móveis,780.0
+642,2025-08-28,21,18,2,0.0,Pix,110.0,220.0,8,2025,Cliente 021,Ibirité,39,Suporte notebook,Acessórios,110.0
+643,2025-11-28,90,15,3,0.15,Cartão de crédito,160.0,408.0,11,2025,Cliente 090,Sabará,32,Moletom,Vestuário,160.0
+644,2025-01-14,52,15,2,0.0,Pix,160.0,320.0,1,2025,Cliente 052,Belo Horizonte,31,Moletom,Vestuário,160.0
+645,2025-01-02,73,6,3,0.1,Cartão de crédito,780.0,2106.0,1,2025,Cliente 073,Ibirité,55,Cadeira,Móveis,780.0
+646,2025-01-02,81,20,2,0.05,Cartão de débito,310.0,589.0,1,2025,Cliente 081,Ribeirão das Neves,63,Headset,Eletrônicos,310.0
+647,2025-02-27,77,10,2,0.05,Cartão de débito,180.0,342.0,2,2025,Cliente 077,Contagem,52,Mochila,Acessórios,180.0
+648,2025-01-19,9,11,1,0.05,Cartão de débito,28.0,26.6,1,2025,Cliente 009,Belo Horizonte,40,Caderno,Papelaria,28.0
+649,2025-10-27,15,16,3,0.1,Cartão de crédito,290.0,783.0,10,2025,Cliente 015,Sabará,42,Tênis,Vestuário,290.0
+650,2025-08-10,40,14,4,0.0,Cartão de débito,75.0,300.0,8,2025,Cliente 040,Nova Lima,38,Camiseta,Vestuário,75.0
+651,2025-12-24,34,4,4,0.0,Pix,950.0,3800.0,12,2025,Cliente 034,Ibirité,44,Monitor,Eletrônicos,950.0
+652,2025-10-20,75,7,2,0.0,Pix,650.0,1300.0,10,2025,Cliente 075,Nova Lima,51,Mesa,Móveis,650.0
+653,2025-12-18,16,8,2,0.0,Cartão de crédito,95.0,190.0,12,2025,Cliente 016,Sabará,45,Luminária,Casa,95.0
+654,2025-03-29,38,19,3,0.0,Pix,260.0,780.0,3,2025,Cliente 038,Sabará,19,Webcam,Eletrônicos,260.0
+655,2025-04-16,24,15,3,0.0,Cartão de débito,160.0,480.0,4,2025,Cliente 024,Ribeirão das Neves,40,Moletom,Vestuário,160.0
+656,2025-11-07,19,8,1,0.0,Cartão de crédito,95.0,95.0,11,2025,Cliente 019,Sabará,29,Luminária,Casa,95.0
+657,2025-03-31,18,15,3,0.0,Dinheiro,160.0,480.0,3,2025,Cliente 018,Betim,24,Moletom,Vestuário,160.0
+658,2025-01-21,20,15,1,0.0,Pix,160.0,160.0,1,2025,Cliente 020,Ibirité,23,Moletom,Vestuário,160.0
+659,2025-09-02,57,8,1,0.1,Cartão de crédito,95.0,85.5,9,2025,Cliente 057,Ibirité,24,Luminária,Casa,95.0
+660,2025-10-20,42,9,3,0.0,Cartão de crédito,80.0,240.0,10,2025,Cliente 042,Sabará,28,Garrafa térmica,Casa,80.0
+661,2025-12-20,44,18,1,0.15,Pix,110.0,93.5,12,2025,Cliente 044,Contagem,37,Suporte notebook,Acessórios,110.0
+662,2025-12-05,48,12,2,0.15,Cartão de crédito,18.0,30.6,12,2025,Cliente 048,Ribeirão das Neves,29,Caneta (kit),Papelaria,18.0
+663,2025-02-13,75,3,3,0.0,Cartão de crédito,150.0,450.0,2,2025,Cliente 075,Nova Lima,51,Teclado,Eletrônicos,150.0
+664,2025-10-09,87,15,3,0.05,Dinheiro,160.0,456.0,10,2025,Cliente 087,Betim,25,Moletom,Vestuário,160.0
+665,2025-11-05,53,12,2,0.05,Cartão de crédito,18.0,34.2,11,2025,Cliente 053,Contagem,62,Caneta (kit),Papelaria,18.0
+666,2025-09-12,65,11,1,0.05,Pix,28.0,26.6,9,2025,Cliente 065,Contagem,38,Caderno,Papelaria,28.0
+667,2025-10-27,74,15,4,0.0,Cartão de crédito,160.0,640.0,10,2025,Cliente 074,Betim,52,Moletom,Vestuário,160.0
+668,2025-11-02,70,19,4,0.0,Cartão de crédito,260.0,1040.0,11,2025,Cliente 070,Ibirité,19,Webcam,Eletrônicos,260.0
+669,2025-06-12,14,7,4,0.0,Pix,650.0,2600.0,6,2025,Cliente 014,Sabará,40,Mesa,Móveis,650.0
+670,2025-01-15,99,9,3,0.05,Cartão de crédito,80.0,228.0,1,2025,Cliente 099,Nova Lima,34,Garrafa térmica,Casa,80.0
+671,2025-06-16,17,4,2,0.15,Pix,950.0,1615.0,6,2025,Cliente 017,Ibirité,19,Monitor,Eletrônicos,950.0
+672,2025-03-15,42,13,4,0.05,Pix,45.0,171.0,3,2025,Cliente 042,Sabará,28,Agenda,Papelaria,45.0
+673,2025-02-11,66,9,2,0.05,Cartão de crédito,80.0,152.0,2,2025,Cliente 066,Contagem,57,Garrafa térmica,Casa,80.0
+674,2025-02-15,41,7,1,0.15,Pix,650.0,552.5,2,2025,Cliente 041,Belo Horizonte,65,Mesa,Móveis,650.0
+675,2025-09-12,25,14,4,0.05,Cartão de crédito,75.0,285.0,9,2025,Cliente 025,Sabará,59,Camiseta,Vestuário,75.0
+676,2025-07-04,93,9,2,0.0,Pix,80.0,160.0,7,2025,Cliente 093,Sabará,47,Garrafa térmica,Casa,80.0
+677,2025-07-17,8,10,4,0.1,Cartão de crédito,180.0,648.0,7,2025,Cliente 008,Nova Lima,49,Mochila,Acessórios,180.0
+678,2025-09-29,25,9,2,0.0,Pix,80.0,160.0,9,2025,Cliente 025,Sabará,59,Garrafa térmica,Casa,80.0
+679,2025-07-20,100,6,4,0.0,Cartão de débito,780.0,3120.0,7,2025,Cliente 100,Betim,64,Cadeira,Móveis,780.0
+680,2025-08-18,73,3,3,0.0,Pix,150.0,450.0,8,2025,Cliente 073,Ibirité,55,Teclado,Eletrônicos,150.0
+681,2025-02-01,9,17,2,0.1,Cartão de crédito,540.0,972.0,2,2025,Cliente 009,Belo Horizonte,40,Smartwatch,Eletrônicos,540.0
+682,2025-11-07,76,2,2,0.0,Pix,65.0,130.0,11,2025,Cliente 076,Ibirité,40,Mouse,Eletrônicos,65.0
+683,2025-06-13,97,7,4,0.0,Pix,650.0,2600.0,6,2025,Cliente 097,Belo Horizonte,34,Mesa,Móveis,650.0
+684,2025-02-26,10,14,1,0.0,Cartão de crédito,75.0,75.0,2,2025,Cliente 010,Betim,51,Camiseta,Vestuário,75.0
+685,2025-10-24,42,3,2,0.0,Cartão de débito,150.0,300.0,10,2025,Cliente 042,Sabará,28,Teclado,Eletrônicos,150.0
+686,2025-09-26,47,14,2,0.0,Cartão de débito,75.0,150.0,9,2025,Cliente 047,Ibirité,19,Camiseta,Vestuário,75.0
+687,2025-01-20,14,15,3,0.05,Pix,160.0,456.0,1,2025,Cliente 014,Sabará,40,Moletom,Vestuário,160.0
+688,2025-03-12,21,14,2,0.1,Pix,75.0,135.0,3,2025,Cliente 021,Ibirité,39,Camiseta,Vestuário,75.0
+689,2025-01-06,18,7,3,0.0,Cartão de crédito,650.0,1950.0,1,2025,Cliente 018,Betim,24,Mesa,Móveis,650.0
+690,2025-04-09,19,1,2,0.0,Cartão de crédito,3200.0,6400.0,4,2025,Cliente 019,Sabará,29,Notebook,Eletrônicos,3200.0
+691,2025-02-06,41,18,1,0.0,Pix,110.0,110.0,2,2025,Cliente 041,Belo Horizonte,65,Suporte notebook,Acessórios,110.0
+692,2025-09-17,47,7,1,0.0,Cartão de débito,650.0,650.0,9,2025,Cliente 047,Ibirité,19,Mesa,Móveis,650.0
+693,2025-07-10,24,17,3,0.0,Cartão de crédito,540.0,1620.0,7,2025,Cliente 024,Ribeirão das Neves,40,Smartwatch,Eletrônicos,540.0
+694,2025-12-24,29,4,2,0.05,Cartão de crédito,950.0,1805.0,12,2025,Cliente 029,Ibirité,45,Monitor,Eletrônicos,950.0
+695,2025-10-01,20,4,2,0.05,Cartão de crédito,950.0,1805.0,10,2025,Cliente 020,Ibirité,23,Monitor,Eletrônicos,950.0
+696,2025-08-12,80,16,3,0.0,Cartão de crédito,290.0,870.0,8,2025,Cliente 080,Nova Lima,42,Tênis,Vestuário,290.0
+697,2025-07-05,22,19,2,0.0,Pix,260.0,520.0,7,2025,Cliente 022,Contagem,50,Webcam,Eletrônicos,260.0
+698,2025-01-20,91,18,2,0.0,Cartão de débito,110.0,220.0,1,2025,Cliente 091,Ibirité,50,Suporte notebook,Acessórios,110.0
+699,2025-01-26,54,16,1,0.0,Pix,290.0,290.0,1,2025,Cliente 054,Ibirité,32,Tênis,Vestuário,290.0
+700,2025-08-13,81,5,2,0.1,Cartão de débito,220.0,396.0,8,2025,Cliente 081,Ribeirão das Neves,63,Fone Bluetooth,Eletrônicos,220.0
+701,2025-01-02,64,19,3,0.05,Cartão de débito,260.0,741.0,1,2025,Cliente 064,Ribeirão das Neves,37,Webcam,Eletrônicos,260.0
+702,2025-01-16,27,14,3,0.1,Cartão de crédito,75.0,202.5,1,2025,Cliente 027,Contagem,21,Camiseta,Vestuário,75.0
+703,2025-03-21,61,4,4,0.1,Pix,950.0,3420.0,3,2025,Cliente 061,Ribeirão das Neves,65,Monitor,Eletrônicos,950.0
+704,2025-11-19,28,3,4,0.05,Pix,150.0,570.0,11,2025,Cliente 028,Sabará,54,Teclado,Eletrônicos,150.0
+705,2025-06-17,12,18,1,0.1,Cartão de crédito,110.0,99.0,6,2025,Cliente 012,Ribeirão das Neves,55,Suporte notebook,Acessórios,110.0
+706,2025-09-16,26,6,2,0.0,Cartão de crédito,780.0,1560.0,9,2025,Cliente 026,Nova Lima,45,Cadeira,Móveis,780.0
+707,2025-05-31,28,16,2,0.0,Cartão de débito,290.0,580.0,5,2025,Cliente 028,Sabará,54,Tênis,Vestuário,290.0
+708,2025-03-05,14,3,3,0.0,Cartão de crédito,150.0,450.0,3,2025,Cliente 014,Sabará,40,Teclado,Eletrônicos,150.0
+709,2025-05-16,3,6,2,0.0,Cartão de débito,780.0,1560.0,5,2025,Cliente 003,Nova Lima,56,Cadeira,Móveis,780.0
+710,2025-02-03,95,6,4,0.0,Pix,780.0,3120.0,2,2025,Cliente 095,Ribeirão das Neves,64,Cadeira,Móveis,780.0
+711,2025-10-09,52,6,2,0.0,Cartão de crédito,780.0,1560.0,10,2025,Cliente 052,Belo Horizonte,31,Cadeira,Móveis,780.0
+712,2025-03-08,41,14,3,0.05,Pix,75.0,213.75,3,2025,Cliente 041,Belo Horizonte,65,Camiseta,Vestuário,75.0
+713,2025-05-18,93,19,1,0.05,Cartão de crédito,260.0,247.0,5,2025,Cliente 093,Sabará,47,Webcam,Eletrônicos,260.0
+714,2025-12-24,23,19,4,0.0,Pix,260.0,1040.0,12,2025,Cliente 023,Belo Horizonte,49,Webcam,Eletrônicos,260.0
+715,2025-08-05,41,15,4,0.0,Pix,160.0,640.0,8,2025,Cliente 041,Belo Horizonte,65,Moletom,Vestuário,160.0
+716,2025-06-17,85,5,4,0.05,Cartão de débito,220.0,836.0,6,2025,Cliente 085,Nova Lima,41,Fone Bluetooth,Eletrônicos,220.0
+717,2025-07-18,64,20,2,0.0,Cartão de crédito,310.0,620.0,7,2025,Cliente 064,Ribeirão das Neves,37,Headset,Eletrônicos,310.0
+718,2025-10-14,40,11,1,0.0,Pix,28.0,28.0,10,2025,Cliente 040,Nova Lima,38,Caderno,Papelaria,28.0
+719,2025-04-03,26,11,3,0.0,Pix,28.0,84.0,4,2025,Cliente 026,Nova Lima,45,Caderno,Papelaria,28.0
+720,2025-08-21,4,15,2,0.0,Cartão de crédito,160.0,320.0,8,2025,Cliente 004,Ibirité,18,Moletom,Vestuário,160.0
+721,2025-11-15,9,16,4,0.0,Pix,290.0,1160.0,11,2025,Cliente 009,Belo Horizonte,40,Tênis,Vestuário,290.0
+722,2025-07-28,17,20,3,0.1,Pix,310.0,837.0,7,2025,Cliente 017,Ibirité,19,Headset,Eletrônicos,310.0
+723,2025-06-12,79,12,3,0.05,Cartão de crédito,18.0,51.3,6,2025,Cliente 079,Ibirité,61,Caneta (kit),Papelaria,18.0
+724,2025-02-22,64,13,4,0.05,Pix,45.0,171.0,2,2025,Cliente 064,Ribeirão das Neves,37,Agenda,Papelaria,45.0
+725,2025-04-01,44,15,4,0.0,Cartão de crédito,160.0,640.0,4,2025,Cliente 044,Contagem,37,Moletom,Vestuário,160.0
+726,2025-12-12,79,6,2,0.1,Cartão de crédito,780.0,1404.0,12,2025,Cliente 079,Ibirité,61,Cadeira,Móveis,780.0
+727,2025-07-17,17,7,1,0.05,Pix,650.0,617.5,7,2025,Cliente 017,Ibirité,19,Mesa,Móveis,650.0
+728,2025-04-20,22,13,1,0.0,Pix,45.0,45.0,4,2025,Cliente 022,Contagem,50,Agenda,Papelaria,45.0
+729,2025-06-02,40,2,2,0.05,Pix,65.0,123.5,6,2025,Cliente 040,Nova Lima,38,Mouse,Eletrônicos,65.0
+730,2025-07-30,92,7,3,0.0,Pix,650.0,1950.0,7,2025,Cliente 092,Sabará,48,Mesa,Móveis,650.0
+731,2025-07-16,62,15,1,0.0,Pix,160.0,160.0,7,2025,Cliente 062,Sabará,49,Moletom,Vestuário,160.0
+732,2025-09-13,86,20,1,0.0,Cartão de débito,310.0,310.0,9,2025,Cliente 086,Nova Lima,39,Headset,Eletrônicos,310.0
+733,2025-04-04,25,11,3,0.0,Cartão de débito,28.0,84.0,4,2025,Cliente 025,Sabará,59,Caderno,Papelaria,28.0
+734,2025-08-25,85,8,4,0.0,Cartão de crédito,95.0,380.0,8,2025,Cliente 085,Nova Lima,41,Luminária,Casa,95.0
+735,2025-06-11,8,9,1,0.0,Cartão de crédito,80.0,80.0,6,2025,Cliente 008,Nova Lima,49,Garrafa térmica,Casa,80.0
+736,2025-12-10,23,14,3,0.0,Cartão de crédito,75.0,225.0,12,2025,Cliente 023,Belo Horizonte,49,Camiseta,Vestuário,75.0
+737,2025-02-27,53,11,1,0.15,Cartão de débito,28.0,23.8,2,2025,Cliente 053,Contagem,62,Caderno,Papelaria,28.0
+738,2025-02-24,6,1,3,0.0,Pix,3200.0,9600.0,2,2025,Cliente 006,Ribeirão das Neves,55,Notebook,Eletrônicos,3200.0
+739,2025-06-18,86,11,4,0.0,Pix,28.0,112.0,6,2025,Cliente 086,Nova Lima,39,Caderno,Papelaria,28.0
+740,2025-07-05,87,9,4,0.0,Pix,80.0,320.0,7,2025,Cliente 087,Betim,25,Garrafa térmica,Casa,80.0
+741,2025-09-10,55,15,3,0.1,Pix,160.0,432.0,9,2025,Cliente 055,Ibirité,38,Moletom,Vestuário,160.0
+742,2025-05-28,31,18,3,0.0,Pix,110.0,330.0,5,2025,Cliente 031,Ibirité,45,Suporte notebook,Acessórios,110.0
+743,2025-11-30,10,20,4,0.1,Cartão de débito,310.0,1116.0,11,2025,Cliente 010,Betim,51,Headset,Eletrônicos,310.0
+744,2025-06-23,62,13,3,0.0,Cartão de débito,45.0,135.0,6,2025,Cliente 062,Sabará,49,Agenda,Papelaria,45.0
+745,2025-02-17,54,8,2,0.0,Pix,95.0,190.0,2,2025,Cliente 054,Ibirité,32,Luminária,Casa,95.0
+746,2025-02-13,76,9,4,0.0,Cartão de crédito,80.0,320.0,2,2025,Cliente 076,Ibirité,40,Garrafa térmica,Casa,80.0
+747,2025-12-22,61,4,3,0.0,Cartão de crédito,950.0,2850.0,12,2025,Cliente 061,Ribeirão das Neves,65,Monitor,Eletrônicos,950.0
+748,2025-02-18,13,19,4,0.1,Cartão de crédito,260.0,936.0,2,2025,Cliente 013,Sabará,44,Webcam,Eletrônicos,260.0
+749,2025-12-12,13,17,3,0.1,Cartão de crédito,540.0,1458.0,12,2025,Cliente 013,Sabará,44,Smartwatch,Eletrônicos,540.0
+750,2025-04-12,79,18,4,0.0,Pix,110.0,440.0,4,2025,Cliente 079,Ibirité,61,Suporte notebook,Acessórios,110.0
+751,2025-02-04,16,7,1,0.15,Cartão de débito,650.0,552.5,2,2025,Cliente 016,Sabará,45,Mesa,Móveis,650.0
+752,2025-04-22,94,7,1,0.0,Dinheiro,650.0,650.0,4,2025,Cliente 094,Contagem,35,Mesa,Móveis,650.0
+753,2025-08-13,11,18,1,0.0,Cartão de crédito,110.0,110.0,8,2025,Cliente 011,Ibirité,31,Suporte notebook,Acessórios,110.0
+754,2025-06-06,73,11,3,0.0,Cartão de crédito,28.0,84.0,6,2025,Cliente 073,Ibirité,55,Caderno,Papelaria,28.0
+755,2025-10-14,98,15,3,0.0,Cartão de crédito,160.0,480.0,10,2025,Cliente 098,Nova Lima,23,Moletom,Vestuário,160.0
+756,2025-08-12,45,10,1,0.1,Pix,180.0,162.0,8,2025,Cliente 045,Betim,65,Mochila,Acessórios,180.0
+757,2025-05-27,6,9,1,0.0,Pix,80.0,80.0,5,2025,Cliente 006,Ribeirão das Neves,55,Garrafa térmica,Casa,80.0
+758,2025-08-20,88,13,4,0.0,Cartão de crédito,45.0,180.0,8,2025,Cliente 088,Contagem,36,Agenda,Papelaria,45.0
+759,2025-12-21,19,17,4,0.0,Pix,540.0,2160.0,12,2025,Cliente 019,Sabará,29,Smartwatch,Eletrônicos,540.0
+760,2025-05-31,53,7,3,0.0,Cartão de débito,650.0,1950.0,5,2025,Cliente 053,Contagem,62,Mesa,Móveis,650.0
+761,2025-02-26,99,17,2,0.0,Cartão de crédito,540.0,1080.0,2,2025,Cliente 099,Nova Lima,34,Smartwatch,Eletrônicos,540.0
+762,2025-05-30,75,5,2,0.05,Cartão de crédito,220.0,418.0,5,2025,Cliente 075,Nova Lima,51,Fone Bluetooth,Eletrônicos,220.0
+763,2025-11-03,5,9,1,0.0,Pix,80.0,80.0,11,2025,Cliente 005,Ibirité,56,Garrafa térmica,Casa,80.0
+764,2025-03-21,83,19,1,0.0,Dinheiro,260.0,260.0,3,2025,Cliente 083,Belo Horizonte,41,Webcam,Eletrônicos,260.0
+765,2025-12-13,17,20,4,0.0,Pix,310.0,1240.0,12,2025,Cliente 017,Ibirité,19,Headset,Eletrônicos,310.0
+766,2025-08-03,75,19,2,0.0,Pix,260.0,520.0,8,2025,Cliente 075,Nova Lima,51,Webcam,Eletrônicos,260.0
+767,2025-08-08,63,7,3,0.0,Pix,650.0,1950.0,8,2025,Cliente 063,Contagem,37,Mesa,Móveis,650.0
+768,2025-04-26,29,17,3,0.05,Cartão de crédito,540.0,1539.0,4,2025,Cliente 029,Ibirité,45,Smartwatch,Eletrônicos,540.0
+769,2025-12-02,43,19,2,0.15,Dinheiro,260.0,442.0,12,2025,Cliente 043,Nova Lima,31,Webcam,Eletrônicos,260.0
+770,2025-01-14,12,20,1,0.0,Pix,310.0,310.0,1,2025,Cliente 012,Ribeirão das Neves,55,Headset,Eletrônicos,310.0
+771,2025-04-20,99,1,3,0.15,Cartão de débito,3200.0,8160.0,4,2025,Cliente 099,Nova Lima,34,Notebook,Eletrônicos,3200.0
+772,2025-06-02,24,15,1,0.0,Pix,160.0,160.0,6,2025,Cliente 024,Ribeirão das Neves,40,Moletom,Vestuário,160.0
+773,2025-06-24,31,20,2,0.05,Cartão de crédito,310.0,589.0,6,2025,Cliente 031,Ibirité,45,Headset,Eletrônicos,310.0
+774,2025-06-23,51,16,4,0.05,Pix,290.0,1102.0,6,2025,Cliente 051,Sabará,59,Tênis,Vestuário,290.0
+775,2025-02-23,68,5,3,0.05,Cartão de crédito,220.0,627.0,2,2025,Cliente 068,Contagem,26,Fone Bluetooth,Eletrônicos,220.0
+776,2025-03-24,51,16,4,0.1,Cartão de crédito,290.0,1044.0,3,2025,Cliente 051,Sabará,59,Tênis,Vestuário,290.0
+777,2025-02-04,51,3,1,0.0,Cartão de crédito,150.0,150.0,2,2025,Cliente 051,Sabará,59,Teclado,Eletrônicos,150.0
+778,2025-07-28,59,10,1,0.0,Pix,180.0,180.0,7,2025,Cliente 059,Sabará,42,Mochila,Acessórios,180.0
+779,2025-05-09,86,13,2,0.0,Cartão de débito,45.0,90.0,5,2025,Cliente 086,Nova Lima,39,Agenda,Papelaria,45.0
+780,2025-07-26,40,10,2,0.0,Dinheiro,180.0,360.0,7,2025,Cliente 040,Nova Lima,38,Mochila,Acessórios,180.0
+781,2025-08-04,84,14,1,0.05,Cartão de crédito,75.0,71.25,8,2025,Cliente 084,Sabará,51,Camiseta,Vestuário,75.0
+782,2025-09-14,79,5,4,0.0,Cartão de crédito,220.0,880.0,9,2025,Cliente 079,Ibirité,61,Fone Bluetooth,Eletrônicos,220.0
+783,2025-07-19,97,13,1,0.0,Cartão de débito,45.0,45.0,7,2025,Cliente 097,Belo Horizonte,34,Agenda,Papelaria,45.0
+784,2025-08-25,92,13,3,0.0,Pix,45.0,135.0,8,2025,Cliente 092,Sabará,48,Agenda,Papelaria,45.0
+785,2025-08-03,80,13,3,0.0,Cartão de débito,45.0,135.0,8,2025,Cliente 080,Nova Lima,42,Agenda,Papelaria,45.0
+786,2025-08-27,25,6,3,0.05,Pix,780.0,2223.0,8,2025,Cliente 025,Sabará,59,Cadeira,Móveis,780.0
+787,2025-08-14,78,7,1,0.05,Cartão de débito,650.0,617.5,8,2025,Cliente 078,Belo Horizonte,25,Mesa,Móveis,650.0
+788,2025-04-26,74,6,2,0.0,Pix,780.0,1560.0,4,2025,Cliente 074,Betim,52,Cadeira,Móveis,780.0
+789,2025-03-31,29,10,3,0.0,Pix,180.0,540.0,3,2025,Cliente 029,Ibirité,45,Mochila,Acessórios,180.0
+790,2025-10-15,68,12,2,0.0,Cartão de crédito,18.0,36.0,10,2025,Cliente 068,Contagem,26,Caneta (kit),Papelaria,18.0
+791,2025-05-06,26,8,3,0.0,Cartão de crédito,95.0,285.0,5,2025,Cliente 026,Nova Lima,45,Luminária,Casa,95.0
+792,2025-07-20,53,9,1,0.05,Cartão de débito,80.0,76.0,7,2025,Cliente 053,Contagem,62,Garrafa térmica,Casa,80.0
+793,2025-03-13,80,6,1,0.0,Dinheiro,780.0,780.0,3,2025,Cliente 080,Nova Lima,42,Cadeira,Móveis,780.0
+794,2025-06-07,19,5,3,0.0,Pix,220.0,660.0,6,2025,Cliente 019,Sabará,29,Fone Bluetooth,Eletrônicos,220.0
+795,2025-07-13,34,14,3,0.0,Pix,75.0,225.0,7,2025,Cliente 034,Ibirité,44,Camiseta,Vestuário,75.0
+796,2025-08-17,80,17,1,0.15,Cartão de crédito,540.0,459.0,8,2025,Cliente 080,Nova Lima,42,Smartwatch,Eletrônicos,540.0
+797,2025-07-12,46,6,4,0.05,Cartão de crédito,780.0,2964.0,7,2025,Cliente 046,Ribeirão das Neves,58,Cadeira,Móveis,780.0
+798,2025-05-12,97,18,1,0.0,Cartão de crédito,110.0,110.0,5,2025,Cliente 097,Belo Horizonte,34,Suporte notebook,Acessórios,110.0
+799,2025-12-18,1,12,4,0.0,Cartão de débito,18.0,72.0,12,2025,Cliente 001,Betim,57,Caneta (kit),Papelaria,18.0
+800,2025-07-07,73,4,3,0.0,Cartão de débito,950.0,2850.0,7,2025,Cliente 073,Ibirité,55,Monitor,Eletrônicos,950.0
+801,2025-10-23,82,8,4,0.1,Pix,95.0,342.0,10,2025,Cliente 082,Ibirité,25,Luminária,Casa,95.0
+802,2025-09-26,92,1,4,0.0,Cartão de crédito,3200.0,12800.0,9,2025,Cliente 092,Sabará,48,Notebook,Eletrônicos,3200.0
+803,2025-07-23,16,1,2,0.0,Cartão de crédito,3200.0,6400.0,7,2025,Cliente 016,Sabará,45,Notebook,Eletrônicos,3200.0
+804,2025-11-20,99,7,4,0.15,Cartão de crédito,650.0,2210.0,11,2025,Cliente 099,Nova Lima,34,Mesa,Móveis,650.0
+805,2025-02-16,40,10,1,0.05,Pix,180.0,171.0,2,2025,Cliente 040,Nova Lima,38,Mochila,Acessórios,180.0
+806,2025-12-03,36,16,2,0.0,Cartão de crédito,290.0,580.0,12,2025,Cliente 036,Betim,32,Tênis,Vestuário,290.0
+807,2025-11-07,36,3,1,0.0,Cartão de crédito,150.0,150.0,11,2025,Cliente 036,Betim,32,Teclado,Eletrônicos,150.0
+808,2025-07-03,64,17,2,0.0,Pix,540.0,1080.0,7,2025,Cliente 064,Ribeirão das Neves,37,Smartwatch,Eletrônicos,540.0
+809,2025-09-25,66,5,4,0.0,Cartão de débito,220.0,880.0,9,2025,Cliente 066,Contagem,57,Fone Bluetooth,Eletrônicos,220.0
+810,2025-07-09,48,3,2,0.0,Pix,150.0,300.0,7,2025,Cliente 048,Ribeirão das Neves,29,Teclado,Eletrônicos,150.0
+811,2025-04-09,8,14,1,0.1,Cartão de crédito,75.0,67.5,4,2025,Cliente 008,Nova Lima,49,Camiseta,Vestuário,75.0
+812,2025-10-19,99,16,2,0.1,Cartão de crédito,290.0,522.0,10,2025,Cliente 099,Nova Lima,34,Tênis,Vestuário,290.0
+813,2025-03-31,23,13,4,0.0,Cartão de débito,45.0,180.0,3,2025,Cliente 023,Belo Horizonte,49,Agenda,Papelaria,45.0
+814,2025-04-25,10,3,3,0.05,Pix,150.0,427.5,4,2025,Cliente 010,Betim,51,Teclado,Eletrônicos,150.0
+815,2025-07-09,60,3,3,0.0,Pix,150.0,450.0,7,2025,Cliente 060,Nova Lima,55,Teclado,Eletrônicos,150.0
+816,2025-11-02,42,8,2,0.0,Pix,95.0,190.0,11,2025,Cliente 042,Sabará,28,Luminária,Casa,95.0
+817,2025-05-21,62,10,2,0.05,Cartão de crédito,180.0,342.0,5,2025,Cliente 062,Sabará,49,Mochila,Acessórios,180.0
+818,2025-06-30,88,20,3,0.0,Pix,310.0,930.0,6,2025,Cliente 088,Contagem,36,Headset,Eletrônicos,310.0
+819,2025-01-16,10,6,3,0.0,Cartão de débito,780.0,2340.0,1,2025,Cliente 010,Betim,51,Cadeira,Móveis,780.0
+820,2025-02-12,29,4,4,0.0,Pix,950.0,3800.0,2,2025,Cliente 029,Ibirité,45,Monitor,Eletrônicos,950.0
+821,2025-01-21,52,19,3,0.0,Pix,260.0,780.0,1,2025,Cliente 052,Belo Horizonte,31,Webcam,Eletrônicos,260.0
+822,2025-01-27,79,4,4,0.0,Cartão de crédito,950.0,3800.0,1,2025,Cliente 079,Ibirité,61,Monitor,Eletrônicos,950.0
+823,2025-11-14,61,1,4,0.05,Cartão de débito,3200.0,12160.0,11,2025,Cliente 061,Ribeirão das Neves,65,Notebook,Eletrônicos,3200.0
+824,2025-11-04,39,9,1,0.1,Cartão de débito,80.0,72.0,11,2025,Cliente 039,Belo Horizonte,34,Garrafa térmica,Casa,80.0
+825,2025-10-27,62,9,2,0.05,Cartão de crédito,80.0,152.0,10,2025,Cliente 062,Sabará,49,Garrafa térmica,Casa,80.0
+826,2025-01-21,98,13,2,0.1,Cartão de crédito,45.0,81.0,1,2025,Cliente 098,Nova Lima,23,Agenda,Papelaria,45.0
+827,2025-01-29,49,18,1,0.0,Cartão de crédito,110.0,110.0,1,2025,Cliente 049,Nova Lima,57,Suporte notebook,Acessórios,110.0
+828,2025-04-13,89,19,1,0.1,Cartão de crédito,260.0,234.0,4,2025,Cliente 089,Sabará,29,Webcam,Eletrônicos,260.0
+829,2025-07-26,78,6,4,0.0,Pix,780.0,3120.0,7,2025,Cliente 078,Belo Horizonte,25,Cadeira,Móveis,780.0
+830,2025-05-02,31,20,2,0.0,Cartão de crédito,310.0,620.0,5,2025,Cliente 031,Ibirité,45,Headset,Eletrônicos,310.0
+831,2025-06-27,25,13,1,0.1,Cartão de débito,45.0,40.5,6,2025,Cliente 025,Sabará,59,Agenda,Papelaria,45.0
+832,2025-03-05,78,2,2,0.0,Pix,65.0,130.0,3,2025,Cliente 078,Belo Horizonte,25,Mouse,Eletrônicos,65.0
+833,2025-09-24,21,19,2,0.0,Cartão de crédito,260.0,520.0,9,2025,Cliente 021,Ibirité,39,Webcam,Eletrônicos,260.0
+834,2025-04-25,34,3,1,0.0,Cartão de crédito,150.0,150.0,4,2025,Cliente 034,Ibirité,44,Teclado,Eletrônicos,150.0
+835,2025-01-25,24,12,1,0.0,Cartão de crédito,18.0,18.0,1,2025,Cliente 024,Ribeirão das Neves,40,Caneta (kit),Papelaria,18.0
+836,2025-09-29,61,16,4,0.0,Pix,290.0,1160.0,9,2025,Cliente 061,Ribeirão das Neves,65,Tênis,Vestuário,290.0
+837,2025-11-26,30,5,4,0.0,Cartão de crédito,220.0,880.0,11,2025,Cliente 030,Ibirité,48,Fone Bluetooth,Eletrônicos,220.0
+838,2025-01-06,66,6,2,0.1,Cartão de débito,780.0,1404.0,1,2025,Cliente 066,Contagem,57,Cadeira,Móveis,780.0
+839,2025-06-09,94,10,3,0.0,Pix,180.0,540.0,6,2025,Cliente 094,Contagem,35,Mochila,Acessórios,180.0
+840,2025-10-29,83,18,4,0.0,Cartão de crédito,110.0,440.0,10,2025,Cliente 083,Belo Horizonte,41,Suporte notebook,Acessórios,110.0
+841,2025-09-15,95,5,4,0.0,Pix,220.0,880.0,9,2025,Cliente 095,Ribeirão das Neves,64,Fone Bluetooth,Eletrônicos,220.0
+842,2025-11-09,3,14,1,0.1,Pix,75.0,67.5,11,2025,Cliente 003,Nova Lima,56,Camiseta,Vestuário,75.0
+843,2025-06-01,46,10,4,0.0,Dinheiro,180.0,720.0,6,2025,Cliente 046,Ribeirão das Neves,58,Mochila,Acessórios,180.0
+844,2025-05-16,23,3,1,0.0,Cartão de crédito,150.0,150.0,5,2025,Cliente 023,Belo Horizonte,49,Teclado,Eletrônicos,150.0
+845,2025-09-16,92,15,1,0.0,Cartão de crédito,160.0,160.0,9,2025,Cliente 092,Sabará,48,Moletom,Vestuário,160.0
+846,2025-02-26,72,17,2,0.05,Pix,540.0,1026.0,2,2025,Cliente 072,Belo Horizonte,22,Smartwatch,Eletrônicos,540.0
+847,2025-03-29,33,12,3,0.05,Dinheiro,18.0,51.3,3,2025,Cliente 033,Betim,22,Caneta (kit),Papelaria,18.0
+848,2025-08-08,57,4,1,0.0,Pix,950.0,950.0,8,2025,Cliente 057,Ibirité,24,Monitor,Eletrônicos,950.0
+849,2025-09-01,61,4,2,0.05,Cartão de crédito,950.0,1805.0,9,2025,Cliente 061,Ribeirão das Neves,65,Monitor,Eletrônicos,950.0
+850,2025-02-13,50,9,2,0.0,Pix,80.0,160.0,2,2025,Cliente 050,Sabará,20,Garrafa térmica,Casa,80.0
+851,2025-07-05,48,11,2,0.0,Pix,28.0,56.0,7,2025,Cliente 048,Ribeirão das Neves,29,Caderno,Papelaria,28.0
+852,2025-05-14,6,12,4,0.0,Cartão de crédito,18.0,72.0,5,2025,Cliente 006,Ribeirão das Neves,55,Caneta (kit),Papelaria,18.0
+853,2025-07-03,46,5,2,0.0,Pix,220.0,440.0,7,2025,Cliente 046,Ribeirão das Neves,58,Fone Bluetooth,Eletrônicos,220.0
+854,2025-12-16,35,11,1,0.0,Cartão de crédito,28.0,28.0,12,2025,Cliente 035,Ribeirão das Neves,56,Caderno,Papelaria,28.0
+855,2025-01-28,82,6,1,0.0,Pix,780.0,780.0,1,2025,Cliente 082,Ibirité,25,Cadeira,Móveis,780.0
+856,2025-12-30,87,14,1,0.0,Cartão de crédito,75.0,75.0,12,2025,Cliente 087,Betim,25,Camiseta,Vestuário,75.0
+857,2025-06-14,76,16,1,0.0,Cartão de débito,290.0,290.0,6,2025,Cliente 076,Ibirité,40,Tênis,Vestuário,290.0
+858,2025-10-09,4,14,3,0.0,Cartão de crédito,75.0,225.0,10,2025,Cliente 004,Ibirité,18,Camiseta,Vestuário,75.0
+859,2025-06-04,85,1,2,0.05,Pix,3200.0,6080.0,6,2025,Cliente 085,Nova Lima,41,Notebook,Eletrônicos,3200.0
+860,2025-04-24,40,20,2,0.05,Cartão de crédito,310.0,589.0,4,2025,Cliente 040,Nova Lima,38,Headset,Eletrônicos,310.0
+861,2025-10-09,42,1,4,0.0,Dinheiro,3200.0,12800.0,10,2025,Cliente 042,Sabará,28,Notebook,Eletrônicos,3200.0
+862,2025-09-08,95,20,3,0.0,Pix,310.0,930.0,9,2025,Cliente 095,Ribeirão das Neves,64,Headset,Eletrônicos,310.0
+863,2025-02-22,87,1,1,0.0,Pix,3200.0,3200.0,2,2025,Cliente 087,Betim,25,Notebook,Eletrônicos,3200.0
+864,2025-09-15,6,11,2,0.0,Cartão de débito,28.0,56.0,9,2025,Cliente 006,Ribeirão das Neves,55,Caderno,Papelaria,28.0
+865,2025-10-02,36,3,2,0.0,Pix,150.0,300.0,10,2025,Cliente 036,Betim,32,Teclado,Eletrônicos,150.0
+866,2025-05-22,75,2,4,0.0,Cartão de crédito,65.0,260.0,5,2025,Cliente 075,Nova Lima,51,Mouse,Eletrônicos,65.0
+867,2025-12-04,54,14,2,0.05,Cartão de débito,75.0,142.5,12,2025,Cliente 054,Ibirité,32,Camiseta,Vestuário,75.0
+868,2025-08-22,26,15,1,0.05,Pix,160.0,152.0,8,2025,Cliente 026,Nova Lima,45,Moletom,Vestuário,160.0
+869,2025-05-02,53,3,3,0.0,Cartão de crédito,150.0,450.0,5,2025,Cliente 053,Contagem,62,Teclado,Eletrônicos,150.0
+870,2025-01-04,87,20,2,0.0,Cartão de crédito,310.0,620.0,1,2025,Cliente 087,Betim,25,Headset,Eletrônicos,310.0
+871,2025-09-04,23,7,1,0.1,Pix,650.0,585.0,9,2025,Cliente 023,Belo Horizonte,49,Mesa,Móveis,650.0
+872,2025-03-18,75,7,3,0.0,Cartão de débito,650.0,1950.0,3,2025,Cliente 075,Nova Lima,51,Mesa,Móveis,650.0
+873,2025-10-04,74,6,1,0.1,Pix,780.0,702.0,10,2025,Cliente 074,Betim,52,Cadeira,Móveis,780.0
+874,2025-07-11,89,10,4,0.0,Cartão de crédito,180.0,720.0,7,2025,Cliente 089,Sabará,29,Mochila,Acessórios,180.0
+875,2025-06-20,30,4,4,0.0,Cartão de débito,950.0,3800.0,6,2025,Cliente 030,Ibirité,48,Monitor,Eletrônicos,950.0
+876,2025-03-01,22,9,2,0.0,Pix,80.0,160.0,3,2025,Cliente 022,Contagem,50,Garrafa térmica,Casa,80.0
+877,2025-09-17,55,5,3,0.0,Cartão de débito,220.0,660.0,9,2025,Cliente 055,Ibirité,38,Fone Bluetooth,Eletrônicos,220.0
+878,2025-03-02,54,2,3,0.1,Pix,65.0,175.5,3,2025,Cliente 054,Ibirité,32,Mouse,Eletrônicos,65.0
+879,2025-06-02,41,8,3,0.0,Cartão de crédito,95.0,285.0,6,2025,Cliente 041,Belo Horizonte,65,Luminária,Casa,95.0
+880,2025-11-02,78,14,1,0.15,Pix,75.0,63.75,11,2025,Cliente 078,Belo Horizonte,25,Camiseta,Vestuário,75.0
+881,2025-12-02,80,16,2,0.0,Cartão de crédito,290.0,580.0,12,2025,Cliente 080,Nova Lima,42,Tênis,Vestuário,290.0
+882,2025-12-28,25,8,1,0.1,Cartão de débito,95.0,85.5,12,2025,Cliente 025,Sabará,59,Luminária,Casa,95.0
+883,2025-12-16,80,7,3,0.1,Cartão de débito,650.0,1755.0,12,2025,Cliente 080,Nova Lima,42,Mesa,Móveis,650.0
+884,2025-07-22,24,16,1,0.0,Dinheiro,290.0,290.0,7,2025,Cliente 024,Ribeirão das Neves,40,Tênis,Vestuário,290.0
+885,2025-03-15,41,14,3,0.0,Cartão de crédito,75.0,225.0,3,2025,Cliente 041,Belo Horizonte,65,Camiseta,Vestuário,75.0
+886,2025-11-03,3,17,3,0.05,Cartão de débito,540.0,1539.0,11,2025,Cliente 003,Nova Lima,56,Smartwatch,Eletrônicos,540.0
+887,2025-10-20,35,19,4,0.0,Cartão de crédito,260.0,1040.0,10,2025,Cliente 035,Ribeirão das Neves,56,Webcam,Eletrônicos,260.0
+888,2025-12-28,96,17,2,0.1,Cartão de débito,540.0,972.0,12,2025,Cliente 096,Contagem,22,Smartwatch,Eletrônicos,540.0
+889,2025-08-26,45,19,1,0.0,Cartão de crédito,260.0,260.0,8,2025,Cliente 045,Betim,65,Webcam,Eletrônicos,260.0
+890,2025-02-21,72,9,3,0.0,Cartão de débito,80.0,240.0,2,2025,Cliente 072,Belo Horizonte,22,Garrafa térmica,Casa,80.0
+891,2025-07-03,11,8,1,0.0,Pix,95.0,95.0,7,2025,Cliente 011,Ibirité,31,Luminária,Casa,95.0
+892,2025-06-13,64,7,1,0.05,Cartão de crédito,650.0,617.5,6,2025,Cliente 064,Ribeirão das Neves,37,Mesa,Móveis,650.0
+893,2025-11-04,38,5,4,0.15,Cartão de crédito,220.0,748.0,11,2025,Cliente 038,Sabará,19,Fone Bluetooth,Eletrônicos,220.0
+894,2025-05-24,75,15,4,0.0,Pix,160.0,640.0,5,2025,Cliente 075,Nova Lima,51,Moletom,Vestuário,160.0
+895,2025-04-30,93,15,3,0.05,Pix,160.0,456.0,4,2025,Cliente 093,Sabará,47,Moletom,Vestuário,160.0
+896,2025-01-30,54,17,4,0.1,Dinheiro,540.0,1944.0,1,2025,Cliente 054,Ibirité,32,Smartwatch,Eletrônicos,540.0
+897,2025-11-01,11,4,1,0.0,Cartão de crédito,950.0,950.0,11,2025,Cliente 011,Ibirité,31,Monitor,Eletrônicos,950.0
+898,2025-10-03,48,10,1,0.0,Pix,180.0,180.0,10,2025,Cliente 048,Ribeirão das Neves,29,Mochila,Acessórios,180.0
+899,2025-01-16,13,5,2,0.05,Pix,220.0,418.0,1,2025,Cliente 013,Sabará,44,Fone Bluetooth,Eletrônicos,220.0
+900,2025-06-08,45,18,1,0.05,Cartão de crédito,110.0,104.5,6,2025,Cliente 045,Betim,65,Suporte notebook,Acessórios,110.0
+901,2025-06-25,7,6,4,0.0,Cartão de crédito,780.0,3120.0,6,2025,Cliente 007,Betim,55,Cadeira,Móveis,780.0
+902,2025-06-21,65,3,1,0.1,Cartão de débito,150.0,135.0,6,2025,Cliente 065,Contagem,38,Teclado,Eletrônicos,150.0
+903,2025-12-02,32,12,3,0.0,Dinheiro,18.0,54.0,12,2025,Cliente 032,Belo Horizonte,44,Caneta (kit),Papelaria,18.0
+904,2025-02-24,21,18,4,0.1,Cartão de crédito,110.0,396.0,2,2025,Cliente 021,Ibirité,39,Suporte notebook,Acessórios,110.0
+905,2025-04-22,2,19,3,0.1,Cartão de crédito,260.0,702.0,4,2025,Cliente 002,Sabará,27,Webcam,Eletrônicos,260.0
+906,2025-03-08,89,2,1,0.1,Pix,65.0,58.5,3,2025,Cliente 089,Sabará,29,Mouse,Eletrônicos,65.0
+907,2025-03-31,84,7,2,0.0,Cartão de débito,650.0,1300.0,3,2025,Cliente 084,Sabará,51,Mesa,Móveis,650.0
+908,2025-11-28,82,4,3,0.0,Pix,950.0,2850.0,11,2025,Cliente 082,Ibirité,25,Monitor,Eletrônicos,950.0
+909,2025-12-10,6,7,4,0.0,Pix,650.0,2600.0,12,2025,Cliente 006,Ribeirão das Neves,55,Mesa,Móveis,650.0
+910,2025-01-17,35,11,2,0.0,Dinheiro,28.0,56.0,1,2025,Cliente 035,Ribeirão das Neves,56,Caderno,Papelaria,28.0
+911,2025-08-19,98,6,2,0.05,Cartão de débito,780.0,1482.0,8,2025,Cliente 098,Nova Lima,23,Cadeira,Móveis,780.0
+912,2025-03-26,58,2,4,0.0,Pix,65.0,260.0,3,2025,Cliente 058,Belo Horizonte,44,Mouse,Eletrônicos,65.0
+913,2025-03-12,13,11,4,0.0,Cartão de crédito,28.0,112.0,3,2025,Cliente 013,Sabará,44,Caderno,Papelaria,28.0
+914,2025-04-17,15,2,2,0.0,Cartão de crédito,65.0,130.0,4,2025,Cliente 015,Sabará,42,Mouse,Eletrônicos,65.0
+915,2025-03-12,27,5,1,0.0,Pix,220.0,220.0,3,2025,Cliente 027,Contagem,21,Fone Bluetooth,Eletrônicos,220.0
+916,2025-06-28,98,1,3,0.0,Pix,3200.0,9600.0,6,2025,Cliente 098,Nova Lima,23,Notebook,Eletrônicos,3200.0
+917,2025-12-30,17,2,4,0.05,Pix,65.0,247.0,12,2025,Cliente 017,Ibirité,19,Mouse,Eletrônicos,65.0
+918,2025-08-03,91,9,4,0.05,Cartão de crédito,80.0,304.0,8,2025,Cliente 091,Ibirité,50,Garrafa térmica,Casa,80.0
+919,2025-09-21,68,18,2,0.0,Cartão de crédito,110.0,220.0,9,2025,Cliente 068,Contagem,26,Suporte notebook,Acessórios,110.0
+920,2025-06-30,93,16,1,0.1,Cartão de crédito,290.0,261.0,6,2025,Cliente 093,Sabará,47,Tênis,Vestuário,290.0
+921,2025-01-06,83,2,3,0.1,Pix,65.0,175.5,1,2025,Cliente 083,Belo Horizonte,41,Mouse,Eletrônicos,65.0
+922,2025-01-31,34,1,4,0.0,Cartão de débito,3200.0,12800.0,1,2025,Cliente 034,Ibirité,44,Notebook,Eletrônicos,3200.0
+923,2025-04-09,83,7,4,0.05,Cartão de crédito,650.0,2470.0,4,2025,Cliente 083,Belo Horizonte,41,Mesa,Móveis,650.0
+924,2025-03-30,17,14,1,0.0,Cartão de débito,75.0,75.0,3,2025,Cliente 017,Ibirité,19,Camiseta,Vestuário,75.0
+925,2025-11-03,30,15,2,0.0,Pix,160.0,320.0,11,2025,Cliente 030,Ibirité,48,Moletom,Vestuário,160.0
+926,2025-11-04,22,17,2,0.0,Cartão de crédito,540.0,1080.0,11,2025,Cliente 022,Contagem,50,Smartwatch,Eletrônicos,540.0
+927,2025-11-08,14,7,1,0.0,Cartão de débito,650.0,650.0,11,2025,Cliente 014,Sabará,40,Mesa,Móveis,650.0
+928,2025-08-21,10,4,4,0.1,Pix,950.0,3420.0,8,2025,Cliente 010,Betim,51,Monitor,Eletrônicos,950.0
+929,2025-07-23,19,1,1,0.1,Pix,3200.0,2880.0,7,2025,Cliente 019,Sabará,29,Notebook,Eletrônicos,3200.0
+930,2025-08-25,13,3,3,0.1,Pix,150.0,405.0,8,2025,Cliente 013,Sabará,44,Teclado,Eletrônicos,150.0
+931,2025-05-29,39,2,4,0.0,Pix,65.0,260.0,5,2025,Cliente 039,Belo Horizonte,34,Mouse,Eletrônicos,65.0
+932,2025-09-02,8,18,3,0.0,Cartão de crédito,110.0,330.0,9,2025,Cliente 008,Nova Lima,49,Suporte notebook,Acessórios,110.0
+933,2025-10-17,7,6,4,0.15,Pix,780.0,2652.0,10,2025,Cliente 007,Betim,55,Cadeira,Móveis,780.0
+934,2025-10-06,99,17,2,0.0,Pix,540.0,1080.0,10,2025,Cliente 099,Nova Lima,34,Smartwatch,Eletrônicos,540.0
+935,2025-08-13,9,12,4,0.0,Cartão de crédito,18.0,72.0,8,2025,Cliente 009,Belo Horizonte,40,Caneta (kit),Papelaria,18.0
+936,2025-01-22,8,11,2,0.0,Pix,28.0,56.0,1,2025,Cliente 008,Nova Lima,49,Caderno,Papelaria,28.0
+937,2025-09-22,4,10,1,0.0,Pix,180.0,180.0,9,2025,Cliente 004,Ibirité,18,Mochila,Acessórios,180.0
+938,2025-05-14,14,17,2,0.0,Cartão de crédito,540.0,1080.0,5,2025,Cliente 014,Sabará,40,Smartwatch,Eletrônicos,540.0
+939,2025-09-29,53,1,2,0.0,Pix,3200.0,6400.0,9,2025,Cliente 053,Contagem,62,Notebook,Eletrônicos,3200.0
+940,2025-07-16,83,2,3,0.0,Pix,65.0,195.0,7,2025,Cliente 083,Belo Horizonte,41,Mouse,Eletrônicos,65.0
+941,2025-11-18,74,9,2,0.0,Pix,80.0,160.0,11,2025,Cliente 074,Betim,52,Garrafa térmica,Casa,80.0
+942,2025-05-04,59,8,2,0.0,Pix,95.0,190.0,5,2025,Cliente 059,Sabará,42,Luminária,Casa,95.0
+943,2025-12-06,9,11,2,0.0,Cartão de crédito,28.0,56.0,12,2025,Cliente 009,Belo Horizonte,40,Caderno,Papelaria,28.0
+944,2025-11-05,78,15,2,0.0,Pix,160.0,320.0,11,2025,Cliente 078,Belo Horizonte,25,Moletom,Vestuário,160.0
+945,2025-05-01,4,12,3,0.1,Pix,18.0,48.6,5,2025,Cliente 004,Ibirité,18,Caneta (kit),Papelaria,18.0
+946,2025-06-26,64,6,2,0.0,Dinheiro,780.0,1560.0,6,2025,Cliente 064,Ribeirão das Neves,37,Cadeira,Móveis,780.0
+947,2025-07-13,41,7,4,0.05,Cartão de débito,650.0,2470.0,7,2025,Cliente 041,Belo Horizonte,65,Mesa,Móveis,650.0
+948,2025-10-08,89,16,2,0.05,Pix,290.0,551.0,10,2025,Cliente 089,Sabará,29,Tênis,Vestuário,290.0
+949,2025-09-09,31,5,4,0.0,Pix,220.0,880.0,9,2025,Cliente 031,Ibirité,45,Fone Bluetooth,Eletrônicos,220.0
+950,2025-11-07,64,11,2,0.1,Cartão de crédito,28.0,50.4,11,2025,Cliente 064,Ribeirão das Neves,37,Caderno,Papelaria,28.0
+951,2025-05-16,44,11,1,0.05,Cartão de débito,28.0,26.6,5,2025,Cliente 044,Contagem,37,Caderno,Papelaria,28.0
+952,2025-07-04,53,16,1,0.0,Cartão de débito,290.0,290.0,7,2025,Cliente 053,Contagem,62,Tênis,Vestuário,290.0
+953,2025-06-07,94,15,4,0.0,Pix,160.0,640.0,6,2025,Cliente 094,Contagem,35,Moletom,Vestuário,160.0
+954,2025-11-28,72,10,4,0.0,Pix,180.0,720.0,11,2025,Cliente 072,Belo Horizonte,22,Mochila,Acessórios,180.0
+955,2025-04-22,42,7,1,0.15,Cartão de crédito,650.0,552.5,4,2025,Cliente 042,Sabará,28,Mesa,Móveis,650.0
+956,2025-08-03,45,8,3,0.05,Cartão de débito,95.0,270.75,8,2025,Cliente 045,Betim,65,Luminária,Casa,95.0
+957,2025-02-13,71,9,3,0.1,Cartão de débito,80.0,216.0,2,2025,Cliente 071,Sabará,23,Garrafa térmica,Casa,80.0
+958,2025-11-07,35,5,1,0.1,Pix,220.0,198.0,11,2025,Cliente 035,Ribeirão das Neves,56,Fone Bluetooth,Eletrônicos,220.0
+959,2025-05-21,17,13,2,0.0,Cartão de crédito,45.0,90.0,5,2025,Cliente 017,Ibirité,19,Agenda,Papelaria,45.0
+960,2025-05-05,47,5,3,0.05,Pix,220.0,627.0,5,2025,Cliente 047,Ibirité,19,Fone Bluetooth,Eletrônicos,220.0
+961,2025-08-01,7,13,4,0.0,Cartão de crédito,45.0,180.0,8,2025,Cliente 007,Betim,55,Agenda,Papelaria,45.0
+962,2025-07-02,17,16,4,0.05,Cartão de débito,290.0,1102.0,7,2025,Cliente 017,Ibirité,19,Tênis,Vestuário,290.0
+963,2025-11-06,43,20,1,0.0,Cartão de crédito,310.0,310.0,11,2025,Cliente 043,Nova Lima,31,Headset,Eletrônicos,310.0
+964,2025-07-13,80,3,1,0.0,Pix,150.0,150.0,7,2025,Cliente 080,Nova Lima,42,Teclado,Eletrônicos,150.0
+965,2025-07-08,79,16,2,0.05,Cartão de crédito,290.0,551.0,7,2025,Cliente 079,Ibirité,61,Tênis,Vestuário,290.0
+966,2025-02-08,27,2,1,0.05,Cartão de crédito,65.0,61.75,2,2025,Cliente 027,Contagem,21,Mouse,Eletrônicos,65.0
+967,2025-01-09,43,7,3,0.05,Cartão de débito,650.0,1852.5,1,2025,Cliente 043,Nova Lima,31,Mesa,Móveis,650.0
+968,2025-05-26,16,4,1,0.0,Pix,950.0,950.0,5,2025,Cliente 016,Sabará,45,Monitor,Eletrônicos,950.0
+969,2025-12-31,76,4,1,0.0,Cartão de débito,950.0,950.0,12,2025,Cliente 076,Ibirité,40,Monitor,Eletrônicos,950.0
+970,2025-12-01,25,4,1,0.15,Pix,950.0,807.5,12,2025,Cliente 025,Sabará,59,Monitor,Eletrônicos,950.0
+971,2025-08-18,80,1,2,0.0,Pix,3200.0,6400.0,8,2025,Cliente 080,Nova Lima,42,Notebook,Eletrônicos,3200.0
+972,2025-08-19,85,17,4,0.0,Pix,540.0,2160.0,8,2025,Cliente 085,Nova Lima,41,Smartwatch,Eletrônicos,540.0
+973,2025-05-23,69,2,1,0.0,Pix,65.0,65.0,5,2025,Cliente 069,Betim,34,Mouse,Eletrônicos,65.0
+974,2025-03-06,34,8,4,0.0,Pix,95.0,380.0,3,2025,Cliente 034,Ibirité,44,Luminária,Casa,95.0
+975,2025-01-04,96,14,2,0.0,Cartão de crédito,75.0,150.0,1,2025,Cliente 096,Contagem,22,Camiseta,Vestuário,75.0
+976,2025-05-04,69,20,1,0.0,Pix,310.0,310.0,5,2025,Cliente 069,Betim,34,Headset,Eletrônicos,310.0
+977,2025-04-26,65,18,2,0.1,Pix,110.0,198.0,4,2025,Cliente 065,Contagem,38,Suporte notebook,Acessórios,110.0
+978,2025-03-11,86,3,3,0.1,Pix,150.0,405.0,3,2025,Cliente 086,Nova Lima,39,Teclado,Eletrônicos,150.0
+979,2025-04-05,89,20,1,0.1,Pix,310.0,279.0,4,2025,Cliente 089,Sabará,29,Headset,Eletrônicos,310.0
+980,2025-01-10,8,14,1,0.0,Cartão de débito,75.0,75.0,1,2025,Cliente 008,Nova Lima,49,Camiseta,Vestuário,75.0
+981,2025-08-10,89,4,4,0.0,Cartão de débito,950.0,3800.0,8,2025,Cliente 089,Sabará,29,Monitor,Eletrônicos,950.0
+982,2025-12-05,77,9,3,0.05,Pix,80.0,228.0,12,2025,Cliente 077,Contagem,52,Garrafa térmica,Casa,80.0
+983,2025-09-10,21,19,2,0.1,Cartão de débito,260.0,468.0,9,2025,Cliente 021,Ibirité,39,Webcam,Eletrônicos,260.0
+984,2025-06-13,31,8,4,0.0,Cartão de crédito,95.0,380.0,6,2025,Cliente 031,Ibirité,45,Luminária,Casa,95.0
+985,2025-06-03,76,4,4,0.05,Dinheiro,950.0,3610.0,6,2025,Cliente 076,Ibirité,40,Monitor,Eletrônicos,950.0
+986,2025-04-23,22,18,2,0.05,Pix,110.0,209.0,4,2025,Cliente 022,Contagem,50,Suporte notebook,Acessórios,110.0
+987,2025-02-21,46,20,3,0.05,Pix,310.0,883.5,2,2025,Cliente 046,Ribeirão das Neves,58,Headset,Eletrônicos,310.0
+988,2025-08-07,69,20,1,0.05,Cartão de crédito,310.0,294.5,8,2025,Cliente 069,Betim,34,Headset,Eletrônicos,310.0
+989,2025-07-26,66,20,2,0.0,Cartão de débito,310.0,620.0,7,2025,Cliente 066,Contagem,57,Headset,Eletrônicos,310.0
+990,2025-01-03,91,18,3,0.0,Cartão de crédito,110.0,330.0,1,2025,Cliente 091,Ibirité,50,Suporte notebook,Acessórios,110.0
+991,2025-06-01,12,10,1,0.0,Cartão de crédito,180.0,180.0,6,2025,Cliente 012,Ribeirão das Neves,55,Mochila,Acessórios,180.0
+992,2025-04-12,30,4,4,0.0,Pix,950.0,3800.0,4,2025,Cliente 030,Ibirité,48,Monitor,Eletrônicos,950.0
+993,2025-03-04,99,13,4,0.1,Cartão de crédito,45.0,162.0,3,2025,Cliente 099,Nova Lima,34,Agenda,Papelaria,45.0
+994,2025-09-14,57,5,2,0.05,Cartão de débito,220.0,418.0,9,2025,Cliente 057,Ibirité,24,Fone Bluetooth,Eletrônicos,220.0
+995,2025-07-11,25,10,2,0.0,Cartão de crédito,180.0,360.0,7,2025,Cliente 025,Sabará,59,Mochila,Acessórios,180.0
+996,2025-08-20,29,14,1,0.1,Cartão de crédito,75.0,67.5,8,2025,Cliente 029,Ibirité,45,Camiseta,Vestuário,75.0
+997,2025-09-18,34,19,3,0.05,Cartão de crédito,260.0,741.0,9,2025,Cliente 034,Ibirité,44,Webcam,Eletrônicos,260.0
+998,2025-12-25,56,6,1,0.05,Cartão de crédito,780.0,741.0,12,2025,Cliente 056,Betim,49,Cadeira,Móveis,780.0
+999,2025-10-21,29,6,2,0.0,Cartão de crédito,780.0,1560.0,10,2025,Cliente 029,Ibirité,45,Cadeira,Móveis,780.0
+1000,2025-08-15,63,15,3,0.1,Cartão de débito,160.0,432.0,8,2025,Cliente 063,Contagem,37,Moletom,Vestuário,160.0
+1001,2025-11-17,45,1,3,0.0,Dinheiro,3200.0,9600.0,11,2025,Cliente 045,Betim,65,Notebook,Eletrônicos,3200.0
+1002,2025-06-24,62,12,3,0.0,Cartão de crédito,18.0,54.0,6,2025,Cliente 062,Sabará,49,Caneta (kit),Papelaria,18.0
+1003,2025-12-26,16,15,1,0.0,Pix,160.0,160.0,12,2025,Cliente 016,Sabará,45,Moletom,Vestuário,160.0
+1004,2025-10-05,63,12,4,0.05,Cartão de crédito,18.0,68.4,10,2025,Cliente 063,Contagem,37,Caneta (kit),Papelaria,18.0
+1005,2025-08-26,93,8,3,0.05,Pix,95.0,270.75,8,2025,Cliente 093,Sabará,47,Luminária,Casa,95.0
+1006,2025-11-26,14,17,4,0.0,Pix,540.0,2160.0,11,2025,Cliente 014,Sabará,40,Smartwatch,Eletrônicos,540.0
+1007,2025-07-08,33,8,2,0.0,Pix,95.0,190.0,7,2025,Cliente 033,Betim,22,Luminária,Casa,95.0
+1008,2025-09-21,70,15,4,0.1,Cartão de crédito,160.0,576.0,9,2025,Cliente 070,Ibirité,19,Moletom,Vestuário,160.0
+1009,2025-04-14,62,10,2,0.05,Pix,180.0,342.0,4,2025,Cliente 062,Sabará,49,Mochila,Acessórios,180.0
+1010,2025-12-18,68,1,4,0.0,Pix,3200.0,12800.0,12,2025,Cliente 068,Contagem,26,Notebook,Eletrônicos,3200.0
+1011,2025-08-16,56,11,1,0.15,Cartão de débito,28.0,23.8,8,2025,Cliente 056,Betim,49,Caderno,Papelaria,28.0
+1012,2025-10-13,69,1,1,0.05,Pix,3200.0,3040.0,10,2025,Cliente 069,Betim,34,Notebook,Eletrônicos,3200.0
+1013,2025-06-18,61,19,3,0.15,Cartão de crédito,260.0,663.0,6,2025,Cliente 061,Ribeirão das Neves,65,Webcam,Eletrônicos,260.0
+1014,2025-11-13,8,13,3,0.15,Cartão de débito,45.0,114.75,11,2025,Cliente 008,Nova Lima,49,Agenda,Papelaria,45.0
+1015,2025-01-28,76,8,3,0.1,Cartão de crédito,95.0,256.5,1,2025,Cliente 076,Ibirité,40,Luminária,Casa,95.0
+1016,2025-02-11,45,10,2,0.05,Pix,180.0,342.0,2,2025,Cliente 045,Betim,65,Mochila,Acessórios,180.0
+1017,2025-07-05,6,13,4,0.05,Pix,45.0,171.0,7,2025,Cliente 006,Ribeirão das Neves,55,Agenda,Papelaria,45.0
+1018,2025-09-25,41,6,2,0.0,Cartão de crédito,780.0,1560.0,9,2025,Cliente 041,Belo Horizonte,65,Cadeira,Móveis,780.0
+1019,2025-10-23,44,6,3,0.0,Cartão de crédito,780.0,2340.0,10,2025,Cliente 044,Contagem,37,Cadeira,Móveis,780.0
+1020,2025-06-10,9,9,4,0.05,Pix,80.0,304.0,6,2025,Cliente 009,Belo Horizonte,40,Garrafa térmica,Casa,80.0
+1021,2025-08-26,100,6,3,0.0,Cartão de crédito,780.0,2340.0,8,2025,Cliente 100,Betim,64,Cadeira,Móveis,780.0
+1022,2025-07-21,23,16,3,0.1,Cartão de crédito,290.0,783.0,7,2025,Cliente 023,Belo Horizonte,49,Tênis,Vestuário,290.0
+1023,2025-12-17,34,3,4,0.0,Pix,150.0,600.0,12,2025,Cliente 034,Ibirité,44,Teclado,Eletrônicos,150.0
+1024,2025-08-27,45,17,4,0.0,Cartão de crédito,540.0,2160.0,8,2025,Cliente 045,Betim,65,Smartwatch,Eletrônicos,540.0
+1025,2025-06-02,84,7,2,0.0,Pix,650.0,1300.0,6,2025,Cliente 084,Sabará,51,Mesa,Móveis,650.0
+1026,2025-12-20,75,12,2,0.0,Pix,18.0,36.0,12,2025,Cliente 075,Nova Lima,51,Caneta (kit),Papelaria,18.0
+1027,2025-02-09,78,4,1,0.0,Cartão de débito,950.0,950.0,2,2025,Cliente 078,Belo Horizonte,25,Monitor,Eletrônicos,950.0
+1028,2025-12-26,24,8,3,0.0,Pix,95.0,285.0,12,2025,Cliente 024,Ribeirão das Neves,40,Luminária,Casa,95.0
+1029,2025-02-26,85,16,4,0.1,Cartão de crédito,290.0,1044.0,2,2025,Cliente 085,Nova Lima,41,Tênis,Vestuário,290.0
+1030,2025-04-16,83,6,2,0.0,Cartão de crédito,780.0,1560.0,4,2025,Cliente 083,Belo Horizonte,41,Cadeira,Móveis,780.0
+1031,2025-10-27,47,3,2,0.0,Pix,150.0,300.0,10,2025,Cliente 047,Ibirité,19,Teclado,Eletrônicos,150.0
+1032,2025-09-25,55,11,1,0.0,Cartão de débito,28.0,28.0,9,2025,Cliente 055,Ibirité,38,Caderno,Papelaria,28.0
+1033,2025-12-21,4,4,2,0.0,Pix,950.0,1900.0,12,2025,Cliente 004,Ibirité,18,Monitor,Eletrônicos,950.0
+1034,2025-10-01,77,7,1,0.0,Pix,650.0,650.0,10,2025,Cliente 077,Contagem,52,Mesa,Móveis,650.0
+1035,2025-08-21,97,10,4,0.05,Cartão de débito,180.0,684.0,8,2025,Cliente 097,Belo Horizonte,34,Mochila,Acessórios,180.0
+1036,2025-05-07,48,12,3,0.05,Cartão de crédito,18.0,51.3,5,2025,Cliente 048,Ribeirão das Neves,29,Caneta (kit),Papelaria,18.0
+1037,2025-01-02,55,13,1,0.0,Cartão de crédito,45.0,45.0,1,2025,Cliente 055,Ibirité,38,Agenda,Papelaria,45.0
+1038,2025-02-15,50,14,1,0.0,Pix,75.0,75.0,2,2025,Cliente 050,Sabará,20,Camiseta,Vestuário,75.0
+1039,2025-04-19,9,17,4,0.0,Pix,540.0,2160.0,4,2025,Cliente 009,Belo Horizonte,40,Smartwatch,Eletrônicos,540.0
+1040,2025-01-15,62,2,4,0.0,Cartão de crédito,65.0,260.0,1,2025,Cliente 062,Sabará,49,Mouse,Eletrônicos,65.0
+1041,2025-07-05,73,8,4,0.1,Pix,95.0,342.0,7,2025,Cliente 073,Ibirité,55,Luminária,Casa,95.0
+1042,2025-10-11,93,1,1,0.0,Pix,3200.0,3200.0,10,2025,Cliente 093,Sabará,47,Notebook,Eletrônicos,3200.0
+1043,2025-12-18,93,1,1,0.1,Cartão de débito,3200.0,2880.0,12,2025,Cliente 093,Sabará,47,Notebook,Eletrônicos,3200.0
+1044,2025-06-28,50,5,1,0.0,Pix,220.0,220.0,6,2025,Cliente 050,Sabará,20,Fone Bluetooth,Eletrônicos,220.0
+1045,2025-11-16,96,12,4,0.0,Pix,18.0,72.0,11,2025,Cliente 096,Contagem,22,Caneta (kit),Papelaria,18.0
+1046,2025-12-26,53,18,4,0.0,Pix,110.0,440.0,12,2025,Cliente 053,Contagem,62,Suporte notebook,Acessórios,110.0
+1047,2025-11-10,65,16,4,0.0,Cartão de crédito,290.0,1160.0,11,2025,Cliente 065,Contagem,38,Tênis,Vestuário,290.0
+1048,2025-06-19,61,13,1,0.15,Cartão de crédito,45.0,38.25,6,2025,Cliente 061,Ribeirão das Neves,65,Agenda,Papelaria,45.0
+1049,2025-04-29,100,16,1,0.0,Cartão de débito,290.0,290.0,4,2025,Cliente 100,Betim,64,Tênis,Vestuário,290.0
+1050,2025-12-23,74,4,4,0.1,Pix,950.0,3420.0,12,2025,Cliente 074,Betim,52,Monitor,Eletrônicos,950.0
+1051,2025-03-30,13,17,4,0.1,Pix,540.0,1944.0,3,2025,Cliente 013,Sabará,44,Smartwatch,Eletrônicos,540.0
+1052,2025-05-31,8,18,3,0.0,Cartão de crédito,110.0,330.0,5,2025,Cliente 008,Nova Lima,49,Suporte notebook,Acessórios,110.0
+1053,2025-01-28,41,2,1,0.0,Cartão de crédito,65.0,65.0,1,2025,Cliente 041,Belo Horizonte,65,Mouse,Eletrônicos,65.0
+1054,2025-10-17,52,10,1,0.0,Cartão de crédito,180.0,180.0,10,2025,Cliente 052,Belo Horizonte,31,Mochila,Acessórios,180.0
+1055,2025-08-26,67,17,1,0.0,Cartão de débito,540.0,540.0,8,2025,Cliente 067,Ribeirão das Neves,33,Smartwatch,Eletrônicos,540.0
+1056,2025-01-31,49,10,3,0.05,Cartão de crédito,180.0,513.0,1,2025,Cliente 049,Nova Lima,57,Mochila,Acessórios,180.0
+1057,2025-03-23,52,17,4,0.0,Cartão de crédito,540.0,2160.0,3,2025,Cliente 052,Belo Horizonte,31,Smartwatch,Eletrônicos,540.0
+1058,2025-07-22,93,19,3,0.1,Dinheiro,260.0,702.0,7,2025,Cliente 093,Sabará,47,Webcam,Eletrônicos,260.0
+1059,2025-07-17,34,10,2,0.05,Pix,180.0,342.0,7,2025,Cliente 034,Ibirité,44,Mochila,Acessórios,180.0
+1060,2025-10-20,50,2,4,0.0,Cartão de débito,65.0,260.0,10,2025,Cliente 050,Sabará,20,Mouse,Eletrônicos,65.0
+1061,2025-04-08,56,7,1,0.05,Cartão de crédito,650.0,617.5,4,2025,Cliente 056,Betim,49,Mesa,Móveis,650.0
+1062,2025-12-04,47,5,4,0.0,Cartão de crédito,220.0,880.0,12,2025,Cliente 047,Ibirité,19,Fone Bluetooth,Eletrônicos,220.0
+1063,2025-06-12,97,10,4,0.1,Cartão de débito,180.0,648.0,6,2025,Cliente 097,Belo Horizonte,34,Mochila,Acessórios,180.0
+1064,2025-10-28,97,12,3,0.0,Cartão de crédito,18.0,54.0,10,2025,Cliente 097,Belo Horizonte,34,Caneta (kit),Papelaria,18.0
+1065,2025-03-29,52,10,4,0.15,Cartão de crédito,180.0,612.0,3,2025,Cliente 052,Belo Horizonte,31,Mochila,Acessórios,180.0
+1066,2025-01-14,46,4,3,0.1,Pix,950.0,2565.0,1,2025,Cliente 046,Ribeirão das Neves,58,Monitor,Eletrônicos,950.0
+1067,2025-01-21,59,7,2,0.1,Cartão de crédito,650.0,1170.0,1,2025,Cliente 059,Sabará,42,Mesa,Móveis,650.0
+1068,2025-05-17,19,14,2,0.0,Cartão de crédito,75.0,150.0,5,2025,Cliente 019,Sabará,29,Camiseta,Vestuário,75.0
+1069,2025-12-14,43,1,4,0.1,Pix,3200.0,11520.0,12,2025,Cliente 043,Nova Lima,31,Notebook,Eletrônicos,3200.0
+1070,2025-01-18,22,5,3,0.0,Cartão de crédito,220.0,660.0,1,2025,Cliente 022,Contagem,50,Fone Bluetooth,Eletrônicos,220.0
+1071,2025-05-15,15,18,1,0.05,Cartão de crédito,110.0,104.5,5,2025,Cliente 015,Sabará,42,Suporte notebook,Acessórios,110.0
+1072,2025-02-09,10,2,4,0.0,Cartão de crédito,65.0,260.0,2,2025,Cliente 010,Betim,51,Mouse,Eletrônicos,65.0
+1073,2025-12-07,59,9,1,0.0,Pix,80.0,80.0,12,2025,Cliente 059,Sabará,42,Garrafa térmica,Casa,80.0
+1074,2025-09-04,1,5,3,0.0,Cartão de crédito,220.0,660.0,9,2025,Cliente 001,Betim,57,Fone Bluetooth,Eletrônicos,220.0
+1075,2025-10-06,65,3,1,0.0,Pix,150.0,150.0,10,2025,Cliente 065,Contagem,38,Teclado,Eletrônicos,150.0
+1076,2025-09-18,44,9,3,0.0,Pix,80.0,240.0,9,2025,Cliente 044,Contagem,37,Garrafa térmica,Casa,80.0
+1077,2025-08-28,37,11,2,0.1,Cartão de crédito,28.0,50.4,8,2025,Cliente 037,Ribeirão das Neves,46,Caderno,Papelaria,28.0
+1078,2025-10-10,77,4,2,0.0,Pix,950.0,1900.0,10,2025,Cliente 077,Contagem,52,Monitor,Eletrônicos,950.0
+1079,2025-01-03,54,2,3,0.05,Pix,65.0,185.25,1,2025,Cliente 054,Ibirité,32,Mouse,Eletrônicos,65.0
+1080,2025-11-12,74,3,4,0.0,Cartão de crédito,150.0,600.0,11,2025,Cliente 074,Betim,52,Teclado,Eletrônicos,150.0
+1081,2025-09-28,71,14,2,0.05,Pix,75.0,142.5,9,2025,Cliente 071,Sabará,23,Camiseta,Vestuário,75.0
+1082,2025-09-27,4,18,4,0.05,Dinheiro,110.0,418.0,9,2025,Cliente 004,Ibirité,18,Suporte notebook,Acessórios,110.0
+1083,2025-05-24,22,4,2,0.0,Cartão de débito,950.0,1900.0,5,2025,Cliente 022,Contagem,50,Monitor,Eletrônicos,950.0
+1084,2025-10-20,57,7,1,0.05,Cartão de crédito,650.0,617.5,10,2025,Cliente 057,Ibirité,24,Mesa,Móveis,650.0
+1085,2025-05-20,98,7,1,0.1,Dinheiro,650.0,585.0,5,2025,Cliente 098,Nova Lima,23,Mesa,Móveis,650.0
+1086,2025-01-18,16,8,1,0.1,Cartão de débito,95.0,85.5,1,2025,Cliente 016,Sabará,45,Luminária,Casa,95.0
+1087,2025-11-28,11,5,3,0.0,Pix,220.0,660.0,11,2025,Cliente 011,Ibirité,31,Fone Bluetooth,Eletrônicos,220.0
+1088,2025-03-27,95,2,3,0.0,Cartão de crédito,65.0,195.0,3,2025,Cliente 095,Ribeirão das Neves,64,Mouse,Eletrônicos,65.0
+1089,2025-02-07,97,11,2,0.05,Pix,28.0,53.2,2,2025,Cliente 097,Belo Horizonte,34,Caderno,Papelaria,28.0
+1090,2025-08-15,17,8,2,0.0,Cartão de crédito,95.0,190.0,8,2025,Cliente 017,Ibirité,19,Luminária,Casa,95.0
+1091,2025-03-27,41,7,4,0.1,Cartão de crédito,650.0,2340.0,3,2025,Cliente 041,Belo Horizonte,65,Mesa,Móveis,650.0
+1092,2025-11-10,63,6,3,0.0,Pix,780.0,2340.0,11,2025,Cliente 063,Contagem,37,Cadeira,Móveis,780.0
+1093,2025-06-11,20,19,1,0.1,Pix,260.0,234.0,6,2025,Cliente 020,Ibirité,23,Webcam,Eletrônicos,260.0
+1094,2025-01-02,33,13,1,0.0,Dinheiro,45.0,45.0,1,2025,Cliente 033,Betim,22,Agenda,Papelaria,45.0
+1095,2025-12-14,40,9,2,0.0,Pix,80.0,160.0,12,2025,Cliente 040,Nova Lima,38,Garrafa térmica,Casa,80.0
+1096,2025-07-07,65,5,2,0.15,Pix,220.0,374.0,7,2025,Cliente 065,Contagem,38,Fone Bluetooth,Eletrônicos,220.0
+1097,2025-04-06,31,17,4,0.1,Pix,540.0,1944.0,4,2025,Cliente 031,Ibirité,45,Smartwatch,Eletrônicos,540.0
+1098,2025-09-05,42,18,3,0.1,Cartão de crédito,110.0,297.0,9,2025,Cliente 042,Sabará,28,Suporte notebook,Acessórios,110.0
+1099,2025-07-13,29,1,4,0.15,Cartão de débito,3200.0,10880.0,7,2025,Cliente 029,Ibirité,45,Notebook,Eletrônicos,3200.0
+1100,2025-01-11,76,19,3,0.0,Cartão de débito,260.0,780.0,1,2025,Cliente 076,Ibirité,40,Webcam,Eletrônicos,260.0
+1101,2025-10-05,16,14,2,0.0,Cartão de crédito,75.0,150.0,10,2025,Cliente 016,Sabará,45,Camiseta,Vestuário,75.0
+1102,2025-05-27,24,2,3,0.0,Pix,65.0,195.0,5,2025,Cliente 024,Ribeirão das Neves,40,Mouse,Eletrônicos,65.0
+1103,2025-09-13,25,16,3,0.0,Pix,290.0,870.0,9,2025,Cliente 025,Sabará,59,Tênis,Vestuário,290.0
+1104,2025-11-23,91,3,3,0.0,Cartão de crédito,150.0,450.0,11,2025,Cliente 091,Ibirité,50,Teclado,Eletrônicos,150.0
+1105,2025-08-11,95,2,1,0.1,Cartão de débito,65.0,58.5,8,2025,Cliente 095,Ribeirão das Neves,64,Mouse,Eletrônicos,65.0
+1106,2025-09-03,51,3,3,0.0,Cartão de crédito,150.0,450.0,9,2025,Cliente 051,Sabará,59,Teclado,Eletrônicos,150.0
+1107,2025-04-03,16,10,2,0.0,Cartão de crédito,180.0,360.0,4,2025,Cliente 016,Sabará,45,Mochila,Acessórios,180.0
+1108,2025-03-28,76,13,4,0.0,Cartão de crédito,45.0,180.0,3,2025,Cliente 076,Ibirité,40,Agenda,Papelaria,45.0
+1109,2025-06-01,50,9,4,0.0,Cartão de crédito,80.0,320.0,6,2025,Cliente 050,Sabará,20,Garrafa térmica,Casa,80.0
+1110,2025-11-08,85,3,3,0.0,Cartão de crédito,150.0,450.0,11,2025,Cliente 085,Nova Lima,41,Teclado,Eletrônicos,150.0
+1111,2025-07-11,36,4,4,0.05,Cartão de crédito,950.0,3610.0,7,2025,Cliente 036,Betim,32,Monitor,Eletrônicos,950.0
+1112,2025-05-08,100,18,3,0.0,Cartão de crédito,110.0,330.0,5,2025,Cliente 100,Betim,64,Suporte notebook,Acessórios,110.0
+1113,2025-10-12,81,20,1,0.05,Cartão de crédito,310.0,294.5,10,2025,Cliente 081,Ribeirão das Neves,63,Headset,Eletrônicos,310.0
+1114,2025-11-08,23,16,3,0.1,Cartão de débito,290.0,783.0,11,2025,Cliente 023,Belo Horizonte,49,Tênis,Vestuário,290.0
+1115,2025-11-26,73,3,4,0.05,Cartão de crédito,150.0,570.0,11,2025,Cliente 073,Ibirité,55,Teclado,Eletrônicos,150.0
+1116,2025-04-20,29,17,1,0.05,Pix,540.0,513.0,4,2025,Cliente 029,Ibirité,45,Smartwatch,Eletrônicos,540.0
+1117,2025-09-17,35,14,1,0.0,Pix,75.0,75.0,9,2025,Cliente 035,Ribeirão das Neves,56,Camiseta,Vestuário,75.0
+1118,2025-08-04,26,11,2,0.0,Cartão de crédito,28.0,56.0,8,2025,Cliente 026,Nova Lima,45,Caderno,Papelaria,28.0
+1119,2025-06-13,69,3,4,0.0,Cartão de crédito,150.0,600.0,6,2025,Cliente 069,Betim,34,Teclado,Eletrônicos,150.0
+1120,2025-05-25,27,20,3,0.15,Cartão de crédito,310.0,790.5,5,2025,Cliente 027,Contagem,21,Headset,Eletrônicos,310.0
+1121,2025-02-11,64,9,4,0.05,Cartão de crédito,80.0,304.0,2,2025,Cliente 064,Ribeirão das Neves,37,Garrafa térmica,Casa,80.0
+1122,2025-04-11,59,1,4,0.0,Pix,3200.0,12800.0,4,2025,Cliente 059,Sabará,42,Notebook,Eletrônicos,3200.0
+1123,2025-07-20,76,5,3,0.0,Cartão de crédito,220.0,660.0,7,2025,Cliente 076,Ibirité,40,Fone Bluetooth,Eletrônicos,220.0
+1124,2025-11-20,100,9,3,0.1,Cartão de crédito,80.0,216.0,11,2025,Cliente 100,Betim,64,Garrafa térmica,Casa,80.0
+1125,2025-11-13,1,2,2,0.05,Cartão de crédito,65.0,123.5,11,2025,Cliente 001,Betim,57,Mouse,Eletrônicos,65.0
+1126,2025-03-10,100,7,1,0.0,Cartão de crédito,650.0,650.0,3,2025,Cliente 100,Betim,64,Mesa,Móveis,650.0
+1127,2025-09-05,11,10,2,0.1,Pix,180.0,324.0,9,2025,Cliente 011,Ibirité,31,Mochila,Acessórios,180.0
+1128,2025-01-31,53,19,3,0.05,Cartão de crédito,260.0,741.0,1,2025,Cliente 053,Contagem,62,Webcam,Eletrônicos,260.0
+1129,2025-09-04,35,2,1,0.05,Cartão de débito,65.0,61.75,9,2025,Cliente 035,Ribeirão das Neves,56,Mouse,Eletrônicos,65.0
+1130,2025-05-05,64,12,1,0.0,Cartão de débito,18.0,18.0,5,2025,Cliente 064,Ribeirão das Neves,37,Caneta (kit),Papelaria,18.0
+1131,2025-06-14,73,19,1,0.0,Cartão de crédito,260.0,260.0,6,2025,Cliente 073,Ibirité,55,Webcam,Eletrônicos,260.0
+1132,2025-09-19,86,17,3,0.15,Pix,540.0,1377.0,9,2025,Cliente 086,Nova Lima,39,Smartwatch,Eletrônicos,540.0
+1133,2025-06-05,41,19,4,0.0,Cartão de crédito,260.0,1040.0,6,2025,Cliente 041,Belo Horizonte,65,Webcam,Eletrônicos,260.0
+1134,2025-10-22,94,4,4,0.0,Cartão de crédito,950.0,3800.0,10,2025,Cliente 094,Contagem,35,Monitor,Eletrônicos,950.0
+1135,2025-07-14,33,17,2,0.0,Pix,540.0,1080.0,7,2025,Cliente 033,Betim,22,Smartwatch,Eletrônicos,540.0
+1136,2025-12-31,21,20,3,0.0,Cartão de débito,310.0,930.0,12,2025,Cliente 021,Ibirité,39,Headset,Eletrônicos,310.0
+1137,2025-08-21,38,7,4,0.1,Pix,650.0,2340.0,8,2025,Cliente 038,Sabará,19,Mesa,Móveis,650.0
+1138,2025-04-19,53,10,3,0.0,Pix,180.0,540.0,4,2025,Cliente 053,Contagem,62,Mochila,Acessórios,180.0
+1139,2025-10-10,67,11,2,0.1,Pix,28.0,50.4,10,2025,Cliente 067,Ribeirão das Neves,33,Caderno,Papelaria,28.0
+1140,2025-05-29,84,10,2,0.0,Pix,180.0,360.0,5,2025,Cliente 084,Sabará,51,Mochila,Acessórios,180.0
+1141,2025-07-14,23,6,3,0.0,Cartão de débito,780.0,2340.0,7,2025,Cliente 023,Belo Horizonte,49,Cadeira,Móveis,780.0
+1142,2025-02-19,31,20,2,0.0,Cartão de crédito,310.0,620.0,2,2025,Cliente 031,Ibirité,45,Headset,Eletrônicos,310.0
+1143,2025-02-13,94,20,4,0.1,Pix,310.0,1116.0,2,2025,Cliente 094,Contagem,35,Headset,Eletrônicos,310.0
+1144,2025-07-29,44,8,4,0.0,Cartão de crédito,95.0,380.0,7,2025,Cliente 044,Contagem,37,Luminária,Casa,95.0
+1145,2025-03-10,25,17,1,0.0,Cartão de crédito,540.0,540.0,3,2025,Cliente 025,Sabará,59,Smartwatch,Eletrônicos,540.0
+1146,2025-12-31,99,8,3,0.05,Pix,95.0,270.75,12,2025,Cliente 099,Nova Lima,34,Luminária,Casa,95.0
+1147,2025-11-09,45,16,2,0.0,Pix,290.0,580.0,11,2025,Cliente 045,Betim,65,Tênis,Vestuário,290.0
+1148,2025-09-13,99,12,3,0.0,Cartão de crédito,18.0,54.0,9,2025,Cliente 099,Nova Lima,34,Caneta (kit),Papelaria,18.0
+1149,2025-09-26,92,10,2,0.0,Pix,180.0,360.0,9,2025,Cliente 092,Sabará,48,Mochila,Acessórios,180.0
+1150,2025-08-06,91,3,2,0.1,Cartão de débito,150.0,270.0,8,2025,Cliente 091,Ibirité,50,Teclado,Eletrônicos,150.0
+1151,2025-01-23,59,14,2,0.0,Pix,75.0,150.0,1,2025,Cliente 059,Sabará,42,Camiseta,Vestuário,75.0
+1152,2025-05-24,80,7,1,0.0,Cartão de crédito,650.0,650.0,5,2025,Cliente 080,Nova Lima,42,Mesa,Móveis,650.0
+1153,2025-06-30,97,5,4,0.0,Cartão de débito,220.0,880.0,6,2025,Cliente 097,Belo Horizonte,34,Fone Bluetooth,Eletrônicos,220.0
+1154,2025-12-01,27,4,1,0.0,Pix,950.0,950.0,12,2025,Cliente 027,Contagem,21,Monitor,Eletrônicos,950.0
+1155,2025-03-22,4,20,2,0.0,Pix,310.0,620.0,3,2025,Cliente 004,Ibirité,18,Headset,Eletrônicos,310.0
+1156,2025-07-01,33,3,1,0.0,Cartão de débito,150.0,150.0,7,2025,Cliente 033,Betim,22,Teclado,Eletrônicos,150.0
+1157,2025-05-06,64,16,1,0.0,Cartão de crédito,290.0,290.0,5,2025,Cliente 064,Ribeirão das Neves,37,Tênis,Vestuário,290.0
+1158,2025-02-19,55,18,2,0.0,Cartão de crédito,110.0,220.0,2,2025,Cliente 055,Ibirité,38,Suporte notebook,Acessórios,110.0
+1159,2025-02-07,9,1,4,0.1,Pix,3200.0,11520.0,2,2025,Cliente 009,Belo Horizonte,40,Notebook,Eletrônicos,3200.0
+1160,2025-05-14,57,12,4,0.0,Pix,18.0,72.0,5,2025,Cliente 057,Ibirité,24,Caneta (kit),Papelaria,18.0
+1161,2025-01-31,18,12,2,0.0,Cartão de crédito,18.0,36.0,1,2025,Cliente 018,Betim,24,Caneta (kit),Papelaria,18.0
+1162,2025-01-25,51,8,3,0.1,Cartão de débito,95.0,256.5,1,2025,Cliente 051,Sabará,59,Luminária,Casa,95.0
+1163,2025-05-09,58,14,4,0.1,Pix,75.0,270.0,5,2025,Cliente 058,Belo Horizonte,44,Camiseta,Vestuário,75.0
+1164,2025-03-15,64,9,1,0.05,Cartão de débito,80.0,76.0,3,2025,Cliente 064,Ribeirão das Neves,37,Garrafa térmica,Casa,80.0
+1165,2025-07-22,42,9,4,0.0,Cartão de crédito,80.0,320.0,7,2025,Cliente 042,Sabará,28,Garrafa térmica,Casa,80.0
+1166,2025-01-07,41,9,1,0.0,Pix,80.0,80.0,1,2025,Cliente 041,Belo Horizonte,65,Garrafa térmica,Casa,80.0
+1167,2025-04-21,68,17,1,0.0,Pix,540.0,540.0,4,2025,Cliente 068,Contagem,26,Smartwatch,Eletrônicos,540.0
+1168,2025-06-15,75,13,2,0.0,Pix,45.0,90.0,6,2025,Cliente 075,Nova Lima,51,Agenda,Papelaria,45.0
+1169,2025-12-18,81,8,1,0.0,Cartão de crédito,95.0,95.0,12,2025,Cliente 081,Ribeirão das Neves,63,Luminária,Casa,95.0
+1170,2025-08-20,34,19,4,0.0,Cartão de crédito,260.0,1040.0,8,2025,Cliente 034,Ibirité,44,Webcam,Eletrônicos,260.0
+1171,2025-11-18,43,17,4,0.0,Cartão de crédito,540.0,2160.0,11,2025,Cliente 043,Nova Lima,31,Smartwatch,Eletrônicos,540.0
+1172,2025-05-06,34,19,2,0.05,Pix,260.0,494.0,5,2025,Cliente 034,Ibirité,44,Webcam,Eletrônicos,260.0
+1173,2025-06-14,53,15,4,0.0,Cartão de crédito,160.0,640.0,6,2025,Cliente 053,Contagem,62,Moletom,Vestuário,160.0
+1174,2025-06-03,13,8,4,0.0,Cartão de crédito,95.0,380.0,6,2025,Cliente 013,Sabará,44,Luminária,Casa,95.0
+1175,2025-11-20,44,16,4,0.05,Cartão de crédito,290.0,1102.0,11,2025,Cliente 044,Contagem,37,Tênis,Vestuário,290.0
+1176,2025-12-17,19,7,4,0.1,Cartão de crédito,650.0,2340.0,12,2025,Cliente 019,Sabará,29,Mesa,Móveis,650.0
+1177,2025-12-18,54,6,3,0.0,Pix,780.0,2340.0,12,2025,Cliente 054,Ibirité,32,Cadeira,Móveis,780.0
+1178,2025-10-02,86,10,1,0.0,Cartão de crédito,180.0,180.0,10,2025,Cliente 086,Nova Lima,39,Mochila,Acessórios,180.0
+1179,2025-07-03,99,20,4,0.0,Cartão de crédito,310.0,1240.0,7,2025,Cliente 099,Nova Lima,34,Headset,Eletrônicos,310.0
+1180,2025-07-17,45,12,3,0.0,Cartão de crédito,18.0,54.0,7,2025,Cliente 045,Betim,65,Caneta (kit),Papelaria,18.0
+1181,2025-12-24,6,8,4,0.05,Pix,95.0,361.0,12,2025,Cliente 006,Ribeirão das Neves,55,Luminária,Casa,95.0
+1182,2025-04-14,23,10,4,0.0,Cartão de crédito,180.0,720.0,4,2025,Cliente 023,Belo Horizonte,49,Mochila,Acessórios,180.0
+1183,2025-05-07,11,6,1,0.0,Cartão de crédito,780.0,780.0,5,2025,Cliente 011,Ibirité,31,Cadeira,Móveis,780.0
+1184,2025-11-24,76,14,2,0.0,Pix,75.0,150.0,11,2025,Cliente 076,Ibirité,40,Camiseta,Vestuário,75.0
+1185,2025-05-22,99,8,1,0.0,Cartão de débito,95.0,95.0,5,2025,Cliente 099,Nova Lima,34,Luminária,Casa,95.0
+1186,2025-03-27,56,12,1,0.0,Cartão de débito,18.0,18.0,3,2025,Cliente 056,Betim,49,Caneta (kit),Papelaria,18.0
+1187,2025-07-24,18,8,4,0.0,Pix,95.0,380.0,7,2025,Cliente 018,Betim,24,Luminária,Casa,95.0
+1188,2025-04-29,3,7,4,0.15,Cartão de crédito,650.0,2210.0,4,2025,Cliente 003,Nova Lima,56,Mesa,Móveis,650.0
+1189,2025-11-22,98,20,4,0.05,Cartão de crédito,310.0,1178.0,11,2025,Cliente 098,Nova Lima,23,Headset,Eletrônicos,310.0
+1190,2025-11-28,32,7,4,0.0,Dinheiro,650.0,2600.0,11,2025,Cliente 032,Belo Horizonte,44,Mesa,Móveis,650.0
+1191,2025-04-22,12,2,3,0.0,Pix,65.0,195.0,4,2025,Cliente 012,Ribeirão das Neves,55,Mouse,Eletrônicos,65.0
+1192,2025-07-13,18,8,3,0.05,Pix,95.0,270.75,7,2025,Cliente 018,Betim,24,Luminária,Casa,95.0
+1193,2025-12-26,26,11,4,0.0,Cartão de crédito,28.0,112.0,12,2025,Cliente 026,Nova Lima,45,Caderno,Papelaria,28.0
+1194,2025-09-28,66,2,3,0.0,Pix,65.0,195.0,9,2025,Cliente 066,Contagem,57,Mouse,Eletrônicos,65.0
+1195,2025-03-20,90,7,3,0.05,Cartão de crédito,650.0,1852.5,3,2025,Cliente 090,Sabará,32,Mesa,Móveis,650.0
+1196,2025-08-04,28,4,1,0.0,Cartão de crédito,950.0,950.0,8,2025,Cliente 028,Sabará,54,Monitor,Eletrônicos,950.0
+1197,2025-08-15,69,11,3,0.0,Pix,28.0,84.0,8,2025,Cliente 069,Betim,34,Caderno,Papelaria,28.0
+1198,2025-08-27,7,15,4,0.0,Cartão de crédito,160.0,640.0,8,2025,Cliente 007,Betim,55,Moletom,Vestuário,160.0
+1199,2025-01-10,2,20,3,0.0,Cartão de débito,310.0,930.0,1,2025,Cliente 002,Sabará,27,Headset,Eletrônicos,310.0
+1200,2025-04-20,6,8,2,0.0,Cartão de débito,95.0,190.0,4,2025,Cliente 006,Ribeirão das Neves,55,Luminária,Casa,95.0
